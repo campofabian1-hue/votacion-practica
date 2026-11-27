@@ -1,0 +1,7 @@
+{
+  "slug": "catalog-create-order",
+  "name": "IntiQara · Crear pedido",
+  "description": "Crea el pedido pendiente y devuelve los medios de pago.",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": false
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "cerrar-inactivas",
+  "name": "IntiQara · Cerrar conversaciones inactivas",
+  "description": "Cierra conversaciones a los 8 minutos de inactividad.",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": true
+}

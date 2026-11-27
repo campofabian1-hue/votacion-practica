@@ -1,6 +1,7 @@
 {
-  "name": "catalog-search-products",
-  "description": "Busca referencias del catálogo IntiQara (bolsos y morrales) con sinónimos y scoring. Nunca expone cantidades de stock.",
-  "runtime": "cloudflare-worker",
-  "_nota": "Formato de config.json NO verificado (docs.kapso.ai no accesible). Ajustar al esquema real de Kapso antes de desplegar."
+  "slug": "catalog-search-products",
+  "name": "IntiQara · Buscar productos",
+  "description": "Busca en el catálogo IntiQara con sinónimos y scoring.",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": false
 }

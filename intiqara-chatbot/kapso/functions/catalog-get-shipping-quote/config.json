@@ -1,0 +1,7 @@
+{
+  "slug": "catalog-get-shipping-quote",
+  "name": "IntiQara · Cotizar envío",
+  "description": "Tarifa de envío por ciudad (tabla embebida).",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": false
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "catalog-quote-order",
+  "name": "IntiQara · Cotizar pedido",
+  "description": "Valida referencias/colores y calcula total detal o mayor.",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": false
+}

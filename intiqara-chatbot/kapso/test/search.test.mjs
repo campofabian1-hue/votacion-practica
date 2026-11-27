@@ -1,7 +1,7 @@
 // node kapso/functions/catalog-search-products/test.mjs
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-const src = readFileSync(new URL("./index.js", import.meta.url), "utf8");
+const src = readFileSync(new URL("../functions/catalog-search-products/index.js", import.meta.url), "utf8");
 const handler = new Function(src + "; return handler;")();
 const call = async (input, wrap = true) => {
   const r = await handler(new Request("http://x", { method: "POST", body: JSON.stringify(wrap ? { input, execution_context: {} } : input) }));

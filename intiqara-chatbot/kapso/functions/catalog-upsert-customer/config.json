@@ -1,0 +1,7 @@
+{
+  "slug": "catalog-upsert-customer",
+  "name": "IntiQara · Guardar cliente",
+  "description": "Crea o actualiza el cliente (cédula primero, luego teléfono).",
+  "function_type": "cloudflare_worker",
+  "public_endpoint": false
+}
