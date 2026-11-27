@@ -1,15 +1,15 @@
 # Plan de ejecución — Bot IntiQara en Kapso
 
 ## Construido y probado localmente
-- [x] 6 functions (búsqueda, cotización, cliente, pedido, envío, cierre por inactividad) — 9 + 18 pruebas en runtime tipo Worker.
+- [x] 5 functions (búsqueda, cotización, pedido+cliente, envío, cierre por inactividad; tope del plan gratuito) — 9 + 16 pruebas en runtime tipo Worker.
 - [x] Workflow `intiqara-sales-agent`: prompt bloques A–I adaptados (usted, mayorista cotizado y escalado al cerrar, medios de pago, comprobante → handoff).
 - [x] Botones y listas con UI skills nativas de Kapso (no requieren secreto).
 - [x] `deploy.py` idempotente con seguro anti-proyecto ajeno y prefijo `intiqara-` en todos los slugs.
 - [x] Verificado contra la API real de Kapso (solo lectura): modelo `claude-haiku-4-5` y número sandbox resueltos; estructura del agente idéntica a la del agente de La Huerta en producción.
 
-## Pendiente (requiere el proyecto IntiQara en Kapso)
-- [ ] Crear proyecto + API key + sesión sandbox (usted, en el panel; la API no permite crear proyectos).
-- [ ] `python3 kapso/deploy.py` y secreto `KAPSO_API_KEY` de la function de cierre.
+## Desplegado en el proyecto IntiQara (27-nov)
+- [x] Functions, workflow activo, trigger del sandbox y webhook de inactividad (8 min). 14 verificaciones en vivo OK.
+- [ ] Secreto `KAPSO_API_KEY` en la function `IntiQara · Cerrar conversaciones inactivas` (manual: la API no permite leer ni que yo vea la clave).
 - [ ] Pruebas de aceptación en WhatsApp:
   1 saludo con marca + trayectoria · 2 "busco un crossbody negro" → TIKA/QORI/SAM/INTI · 3 color inexistente → alternativas ·
   4 pedido completo (nombre → cédula → ciudad → dirección → pago) con número IQ-… y medios de pago ·

@@ -8,14 +8,18 @@ Modelo `claude-haiku-4-5`, temperatura 0.4, trato de *usted*. Decisiones: `memor
 |---|---|---|
 | Function | `intiqara-catalog-search-products` | Búsqueda con sinónimos (crossbody = manos libres, mochila = morral…) |
 | Function | `intiqara-catalog-quote-order` | Valida referencia/color/cantidad y calcula total detal o mayor (409 si algo no existe) |
-| Function | `intiqara-catalog-upsert-customer` | Cliente en el KV del proyecto (cédula primero, luego teléfono) |
-| Function | `intiqara-catalog-create-order` | Pedido pendiente en KV + medios de pago oficiales |
+| Function | `intiqara-catalog-create-order` | Guarda al cliente en KV (cédula primero, luego teléfono, sin duplicar) + pedido pendiente + medios de pago oficiales |
 | Function | `intiqara-catalog-get-shipping-quote` | Envío por ciudad (tabla `TARIFAS` vacía = "lo confirma un asesor") |
 | Function (pública) | `intiqara-cerrar-inactivas` | Cierra conversaciones a los 8 min (webhook `whatsapp.conversation.inactive` firmado) |
 | Workflow | `intiqara-sales-agent` | Start → Agente IntiQara (tools + botones/listas + handoff a Inbox) |
 | Trigger | inbound_message | Número **Sandbox WhatsApp** del proyecto |
 
 Medios de pago (en `src/catalog-create-order.js`): Bancolombia Ahorro a la Mano 03157861842 / 03166559737 · Nequi 3005053172 · Daviplata 3157240311.
+
+> El plan gratuito de Kapso permite **5 functions**; por eso el alta de cliente vive dentro de `crear_pedido`.
+
+## Estado
+Desplegado y auditado en vivo en el proyecto IntiQara (ver `deploy.state.json`). Para volver a desplegar tras cambios: `python3 kapso/deploy.py`.
 
 ## Desplegar (una vez creado el proyecto IntiQara en Kapso)
 1. Kapso → crear proyecto **IntiQara** → Integrations → API keys → crear clave.

@@ -13,8 +13,7 @@ common = (K / "src" / "_common.js").read_text(encoding="utf-8")
 FUNCIONES = {  # slug -> (nombre visible, descripción)
     "catalog-search-products": ("IntiQara · Buscar productos", "Busca en el catálogo IntiQara con sinónimos y scoring."),
     "catalog-quote-order": ("IntiQara · Cotizar pedido", "Valida referencias/colores y calcula total detal o mayor."),
-    "catalog-upsert-customer": ("IntiQara · Guardar cliente", "Crea o actualiza el cliente (cédula primero, luego teléfono)."),
-    "catalog-create-order": ("IntiQara · Crear pedido", "Crea el pedido pendiente y devuelve los medios de pago."),
+    "catalog-create-order": ("IntiQara · Crear pedido", "Guarda al cliente (cédula primero, luego teléfono), crea el pedido pendiente y devuelve los medios de pago."),
     "catalog-get-shipping-quote": ("IntiQara · Cotizar envío", "Tarifa de envío por ciudad (tabla embebida)."),
     "cerrar-inactivas": ("IntiQara · Cerrar conversaciones inactivas", "Cierra conversaciones a los 8 minutos de inactividad."),
 }

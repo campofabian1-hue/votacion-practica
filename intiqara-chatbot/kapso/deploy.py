@@ -59,7 +59,7 @@ def pub(slug):
 def guard(allow_foreign):
     fns, wfs = all_pages("/functions"), all_pages("/workflows")
     mine_f = {pub(s) for s in build.FUNCIONES}
-    foreign = [f["name"] for f in fns if f.get("slug") not in mine_f] + [w["name"] for w in wfs if w.get("slug") != WF_SLUG]
+    foreign = [f["name"] for f in fns if not f.get("slug", "").startswith("intiqara-")] + [w["name"] for w in wfs if w.get("slug") != WF_SLUG]
     print(f"Proyecto: {len(fns)} functions, {len(wfs)} workflows")
     if foreign and not allow_foreign:
         raise SystemExit("ABORTADO: este proyecto tiene recursos que no son de IntiQara: " + ", ".join(foreign[:10]) +
@@ -121,18 +121,11 @@ TOOLS = {
                 "ref": {"type": "string", "description": "reference exacta devuelta por buscar_productos"},
                 "color": {"type": "string", "description": "Uno de los colores del producto"},
                 "cantidad": {"type": "integer"}}}}}}),
-    "catalog-upsert-customer": ("guardar_cliente",
-        "Crea o actualiza el cliente con sus datos (busca primero por cédula, luego por teléfono). El teléfono de WhatsApp se toma automáticamente.",
-        {"type": "object", "properties": {
-            "name": {"type": "string"}, "identification": {"type": "string", "description": "Cédula"},
-            "email": {"type": "string"}, "city": {"type": "string"}, "shipping_address": {"type": "string"},
-            "phone": {"type": "string", "description": "Teléfono alterno, opcional"}}}),
     "catalog-create-order": ("crear_pedido",
-        "Crea el pedido PENDIENTE solo después de que el cliente confirmó productos, colores, cantidades y sus datos. Devuelve número de pedido, total y medios de pago oficiales. Si responde 409 items_invalidos, el pedido NO se creó.",
+        "Guarda al cliente y crea el pedido PENDIENTE solo después de que el cliente confirmó productos, colores, cantidades y sus datos (el teléfono de WhatsApp se toma solo). Devuelve número de pedido, total y medios de pago oficiales. Si responde 409 items_invalidos, el pedido NO se creó.",
         {"type": "object", "required": ["customer", "tipo", "items"], "properties": {
-            "customer_id": {"type": "string"},
             "customer": {"type": "object", "required": ["name", "identification", "city", "address"], "properties": {
-                "name": {"type": "string"}, "identification": {"type": "string"}, "phone": {"type": "string"},
+                "name": {"type": "string"}, "identification": {"type": "string", "description": "Cédula"}, "phone": {"type": "string", "description": "Teléfono alterno, opcional"},
                 "city": {"type": "string"}, "address": {"type": "string"}}},
             "tipo": {"type": "string", "enum": ["detal", "mayor"]},
             "items": {"type": "array", "items": {"type": "object", "required": ["ref", "cantidad", "color"], "properties": {
@@ -188,6 +181,12 @@ def main():
         print("CHECK OK (no se modificó nada)")
         return
 
+    vigentes = {pub(s) for s in build.FUNCIONES}
+    for f in list(fns):
+        if f.get("slug", "").startswith("intiqara-") and f["slug"] not in vigentes:
+            api("DELETE", f"/functions/{f['id']}")
+            fns.remove(f)
+            print(f"  - function obsoleta eliminada: {f['slug']}")
     fn_ids = {}
     for slug in TOOLS:
         fn_ids[slug] = deploy_function(fns, slug, codes[slug])["id"]

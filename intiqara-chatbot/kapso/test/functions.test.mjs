@@ -33,28 +33,25 @@ assert.equal(r.status, 200); assert.equal(r.body.lineas[0].color_por_confirmar, 
 r = await call(quote, { tipo: "otro", items: [] }); assert.equal(r.status, 400);
 r = await call(quote, "no-json"); assert.equal(r.status, 400); ok("400 en entrada inválida");
 
-// ---------- upsert customer ----------
-const upsert = load("catalog-upsert-customer");
-const env = { KV: new FakeKV() };
-r = await call(upsert, kapso({ name: "Ana Pérez", identification: "1.085.123.456", city: "Pasto" }), env);
-assert.equal(r.status, 200); assert.equal(r.body.created, true); const cid = r.body.customer_id; ok("crea cliente nuevo (teléfono tomado del contexto WhatsApp)");
-r = await call(upsert, kapso({ identification: "1085123456" }, "573119999999"), env);
-assert.equal(r.body.customer_id, cid); assert.equal(r.body.matched_by, "identification"); ok("encuentra primero por cédula");
-r = await call(upsert, kapso({ name: "Ana" }), env);
-assert.equal(r.body.customer_id, cid); assert.equal(r.body.matched_by, "phone"); ok("luego por teléfono, sin duplicar");
-r = await call(upsert, kapso({}), { KV: new FakeKV() }); assert.equal(r.status, 200); // usa teléfono del contexto
-r = await call(upsert, { input: {} }, { KV: new FakeKV() }); assert.equal(r.status, 400); ok("400 sin teléfono ni cédula");
-
 // ---------- create order ----------
 const create = load("catalog-create-order");
+const env = { KV: new FakeKV() };
 const cust = { name: "Ana Pérez", identification: "1085123456", city: "Pasto", address: "Cra 25 # 10-20, Centro" };
-r = await call(create, kapso({ customer_id: cid, customer: cust, tipo: "detal", items: [{ ref: "SAM", color: "rojo", cantidad: 1 }] }), env);
+r = await call(create, kapso({ customer: cust, tipo: "detal", items: [{ ref: "SAM", color: "rojo", cantidad: 1 }] }), env);
+const cid = r.body.customer_id;
+assert.equal(r.body.customer_created, true);
 assert.equal(r.status, 201); assert.match(r.body.number, /^IQ-\d{6}-[0-9A-F]{4}$/); assert.equal(r.body.total, 165000);
 assert.equal(r.body.medios_de_pago.find(m => m.medio === "Nequi").numeros[0], "3005053172");
 const saved = await env.KV.get("order:" + r.body.number, { type: "json" }); assert.equal(saved.status, "pendiente_pago_y_confirmacion");
 assert.equal(saved.whatsapp, "573001234567"); ok("crea pedido, lo guarda en KV y devuelve medios de pago");
+r = await call(create, kapso({ customer: { ...cust, identification: "1.085.123.456" }, tipo: "detal", items: [{ ref: "TIKA", color: "camel", cantidad: 1 }] }, "573119999999"), env);
+assert.equal(r.status, 201); assert.equal(r.body.customer_id, cid); assert.equal(r.body.customer_matched_by, "identification"); ok("cliente: encuentra primero por cédula (sin duplicar)");
+r = await call(create, kapso({ customer: { ...cust, identification: "999" }, tipo: "detal", items: [{ ref: "TIKA", color: "camel", cantidad: 1 }] }), env);
+assert.equal(r.status, 201); assert.equal(r.body.customer_matched_by, "phone"); assert.equal(r.body.customer_id, cid); ok("cliente: luego por teléfono, sin duplicar");
+const antes = (await env.KV.get("orders:index", { type: "json" })).length;
 r = await call(create, kapso({ customer: cust, tipo: "detal", items: [{ ref: "SAM", color: "rojo", cantidad: 1 }, { ref: "KIREL", color: "fucsia", cantidad: 1 }] }), env);
-assert.equal(r.status, 409); assert.equal((await env.KV.get("orders:index", { type: "json" })).length, 1); ok("409 no crea pedido parcial");
+assert.equal((await env.KV.get("orders:index", { type: "json" })).length, antes);
+assert.equal(r.status, 409); assert.equal(r.status, 409); ok("409 no crea pedido parcial");
 r = await call(create, kapso({ customer: { name: "Ana" }, tipo: "detal", items: [{ ref: "SAM", color: "rojo", cantidad: 1 }] }), env);
 assert.equal(r.status, 400); assert.deepEqual(r.body.faltan, ["identification", "city", "address"]); ok("400 si faltan datos del cliente");
 

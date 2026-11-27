@@ -22,6 +22,7 @@ for t in ["send_notification_to_user", "enter_waiting", "complete_task", "handof
     assert t in agent["enabled_default_tools"] and t in prompt
 assert {e["source"] for e in d["edges"]} == {"start"} and d["edges"][0]["target"] == "ai-agent"
 assert set(deploy.TOOLS) | {"cerrar-inactivas"} == set(build.FUNCIONES)
+assert len(build.FUNCIONES) <= 5, "el plan gratuito de Kapso permite máximo 5 functions"
 ref = pathlib.Path("/tmp/claude-0/-home-user-votacion-practica/819a70bb-8fb8-5fcc-8795-9e50a9461d7a/scratchpad/kdocs/lh_def.json")
 if ref.exists():
     lh = [n for n in json.load(open(ref))["data"]["definition"]["nodes"] if n["data"]["node_type"] == "agent"][0]["data"]["config"]

@@ -35,3 +35,5 @@ La ruta principal pasa a ser Kapso (`kapso/`); no mantener dos bots en producci�
 - Function secrets requieren la function **desplegada** antes de crearlos (422 si no).
 - `tool_only` no es aceptado por Sonnet/Opus 5.5 en Kapso; con Haiku 4.5 sí (igual que La Huerta).
 - La API de Kapso no crea proyectos: se crean en el panel.
+- Plan gratuito de Kapso: máximo 5 Cloudflare Workers → `guardar_cliente` se fusionó en `crear_pedido`. `deploy.py` poda functions `intiqara-*` obsoletas.
+- Desplegado el 27-nov en el proyecto IntiQara (workflow `intiqara-sales-agent`, ids en `deploy.state.json`).

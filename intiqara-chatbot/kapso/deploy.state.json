@@ -1,0 +1,11 @@
+{
+  "workflow_id": "be211235-6b70-4888-97f8-8aed11551838",
+  "functions": {
+    "catalog-search-products": "b4d01a62-da50-4e45-846d-a1cdaf391902",
+    "catalog-quote-order": "46cccfdb-0515-466b-a0d0-806a97631954",
+    "catalog-create-order": "17736489-cdfd-4f7f-ba69-4a19742ad85e",
+    "catalog-get-shipping-quote": "e7ccc1fc-861a-4354-8e9f-d82cf7ce2753",
+    "cerrar-inactivas": "79e2bc58-28cc-4efe-a4e9-325a572ee167"
+  },
+  "phone_number_id": "597907523413541"
+}
