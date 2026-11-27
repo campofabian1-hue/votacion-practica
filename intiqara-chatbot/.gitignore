@@ -3,3 +3,4 @@ __pycache__/
 .env
 pedidos.jsonl
 *.json.bak
+bot.sqlite3

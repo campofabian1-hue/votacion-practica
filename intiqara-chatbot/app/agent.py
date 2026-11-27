@@ -1,13 +1,12 @@
 import json
 import anthropic
-from . import config
+from . import config, store
 from .prompt import SYSTEM
 from .tools import TOOLS, ejecutar
 
 _client = None
 MAX_TURNS = 20       # mensajes de historial que se conservan
 MAX_TOOL_LOOPS = 6   # llamadas encadenadas a herramientas por mensaje
-sesiones: dict[str, dict] = {}  # en memoria; para producción usar Redis/DB
 
 
 def _cliente():
@@ -19,7 +18,7 @@ def _cliente():
 
 def responder(telefono: str, texto: str, cliente=None) -> tuple[str, dict]:
     """Devuelve (respuesta, ctx). ctx['handoff'] != '' => avisar al asesor."""
-    s = sesiones.setdefault(telefono, {"msgs": [], "ctx": {"telefono_whatsapp": telefono}})
+    s = store.cargar(telefono)
     s["msgs"].append({"role": "user", "content": texto})
     s["msgs"] = s["msgs"][-MAX_TURNS:]
     while s["msgs"] and s["msgs"][0]["role"] != "user":  # el historial debe empezar con 'user'
@@ -30,9 +29,11 @@ def responder(telefono: str, texto: str, cliente=None) -> tuple[str, dict]:
                               tools=TOOLS, messages=s["msgs"])
         s["msgs"].append({"role": "assistant", "content": [b.model_dump() for b in r.content]})
         if r.stop_reason != "tool_use":
+            store.guardar(telefono, s)
             return "".join(b.text for b in r.content if b.type == "text").strip(), s["ctx"]
         resultados = [{"type": "tool_result", "tool_use_id": b.id,
                        "content": json.dumps(ejecutar(b.name, b.input, s["ctx"]), ensure_ascii=False)}
                       for b in r.content if b.type == "tool_use"]
         s["msgs"].append({"role": "user", "content": resultados})
+    store.guardar(telefono, s)
     return "Déjame pasarte con un asesor para ayudarte mejor.", s["ctx"]
