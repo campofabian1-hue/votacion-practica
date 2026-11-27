@@ -83,7 +83,7 @@ function toProduct(p) {
     material: p.material,
     dimensions_cm: p.medidas_cm,
     description: [p.slogan, p.notas].filter(Boolean).join(". "),
-    image_url: null,
+    image_url: p.foto || null, // foto principal en intiqara.com (HTTPS)
   };
 }
 

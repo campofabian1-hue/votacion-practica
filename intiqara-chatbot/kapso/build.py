@@ -6,7 +6,7 @@ K = pathlib.Path(__file__).resolve().parent
 ROOT = K.parent
 cat = json.loads((ROOT / "data" / "catalogo.json").read_text(encoding="utf-8"))["productos"]
 compact = [{k: p[k] for k in ("ref", "categoria", "linea", "precio_detal", "precio_mayor", "medidas_cm", "colores",
-                              "notas", "slogan", "material", "colores_pendientes")} for p in cat]
+                              "notas", "slogan", "material", "colores_pendientes", "foto")} for p in cat]
 CAT = json.dumps(compact, ensure_ascii=False, indent=1)
 common = (K / "src" / "_common.js").read_text(encoding="utf-8")
 

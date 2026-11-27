@@ -141,6 +141,8 @@ TOOLS = {
 UI_SKILLS = [
     {"key": "botones", "title": "Botones de respuesta", "component_type": "interactive_reply_buttons", "enabled": True, "wait_for_reply": True,
      "instruction": "Úsalo para preguntas con 2 o 3 opciones cortas (máximo 20 caracteres cada una): Bolsos/Morrales/Accesorios, detal o por mayor, confirmar pedido (Sí, continuar / Cambiar algo). Usa ids estables en minúsculas."},
+    {"key": "foto_producto", "title": "Foto del producto", "component_type": "image", "enabled": True, "wait_for_reply": False,
+     "instruction": "Cuando el cliente pida ver un producto o le cotices uno, envía su foto con el image_url que devuelve buscar_productos para ese producto (campo image_url). Usa como caption el nombre y el precio detal en COP, por ejemplo 'TIKA — $138.000'. Nunca escribas una URL tú. Si image_url es null, no envíes foto."},
     {"key": "lista", "title": "Lista de opciones", "component_type": "interactive_list", "enabled": True, "wait_for_reply": True,
      "instruction": "Úsalo para ofrecer de 4 a 10 opciones: productos devueltos por buscar_productos (id = reference, título = referencia + color si aplica, descripción = precio en COP y medidas, máximo 72 caracteres), colores de un producto o medios de pago (Bancolombia, Nequi, Daviplata). No inventes productos ni precios."},
 ]

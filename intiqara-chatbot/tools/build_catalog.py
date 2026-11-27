@@ -46,6 +46,9 @@ items = [
  P("SÚA","bolso para caballero",M,160000,140000,None,[],"Cierre metálico y correa en reata.","Diseño moderno y funcional","cuero 100% genuino",True),
  P("MAKI","bolso para caballero",M,165000,140000,None,[],"Bolsillo trasero con cierre, principal e interno con cierre; cruzado o al hombro.","Diseño, comodidad y funcionalidad","cuero 100% genuino",True),
 ]
+fotos = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data" / "fotos.json").read_text(encoding="utf-8"))["fotos"]
+for it in items:
+    it["foto"] = fotos.get(it["ref"])
 out = pathlib.Path(__file__).resolve().parent.parent / "data" / "catalogo.json"
 out.write_text(json.dumps({"moneda":"COP","marca":"IntiQara","productos":items}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(items), "productos ->", out)

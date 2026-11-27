@@ -20,7 +20,8 @@ const CATALOG = [
   "notas": "Nueva colección. Correas con hebilla y llavero de cuero.",
   "slogan": "Nueva colección",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/05/KIREL-VERDE-FRONT.png"
  },
  {
   "ref": "YURAK",
@@ -39,7 +40,8 @@ const CATALOG = [
   "notas": "Bolsillo frontal con cierre.",
   "slogan": "Capacidad y elegancia",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/YURAK-MOSTAZA-FRONT.png"
  },
  {
   "ref": "KILLARY",
@@ -59,7 +61,8 @@ const CATALOG = [
   "notas": "Correas con hebilla.",
   "slogan": "Cómodo, elegante y versátil",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/KILLARY-CAFE-ENCERADO-FRONT.png"
  },
  {
   "ref": "SHANTI",
@@ -79,7 +82,8 @@ const CATALOG = [
   "notas": "Cierres laterales y correa larga; algunos con detalle floral.",
   "slogan": "Costuras excelentes, calidad garantizada",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/SHANTY-NEW-ROJO2-FRONT.png"
  },
  {
   "ref": "PRIMAVERA",
@@ -97,7 +101,8 @@ const CATALOG = [
   "notas": "Llavero de eslabones de cuero; bolsillo trasero con cierre.",
   "slogan": "Para quien entiende que menos es más… pero mejor",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/PRIMAVERA-NEW-ROJO-FRONT.png"
  },
  {
   "ref": "TIKA",
@@ -119,7 +124,8 @@ const CATALOG = [
   "notas": "Solapa con trenzado en X, correa cruzada.",
   "slogan": "El mejor compañero para el día a día",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png"
  },
  {
   "ref": "INTI",
@@ -136,7 +142,8 @@ const CATALOG = [
   "notas": "Convertible: bolso de mano, mochilita o cruzado.",
   "slogan": "El detalle en cuero que transforma tu look",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/INTI-NEGRO-FRONT.png"
  },
  {
   "ref": "QORI",
@@ -156,7 +163,8 @@ const CATALOG = [
   "notas": "Acolchado en rombos; correa tejida intercambiable en varios diseños.",
   "slogan": "Elegancia en cada paso",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png"
  },
  {
   "ref": "SAM",
@@ -174,7 +182,8 @@ const CATALOG = [
   "notas": "Se usa cruzado o como riñonera (cinturón).",
   "slogan": "Llévalo de la forma que más se adapte a ti",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png"
  },
  {
   "ref": "CANDY",
@@ -190,7 +199,8 @@ const CATALOG = [
   "notas": "Manija y correa decorada.",
   "slogan": "Cada detalle, un tributo al arte en cuero",
   "material": "cuero 100%",
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/07/CANDY-MIEL.png"
  },
  {
   "ref": "KITTY",
@@ -210,7 +220,8 @@ const CATALOG = [
   "notas": "Tipo baúl con asas y correa larga. MINI KITTY aparece en el catálogo sin precio propio.",
   "slogan": "Diseños que desafían el tiempo, no las tendencias",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/MINIKITTY-NEW-AZUL-FRONT.png"
  },
  {
   "ref": "NECESER",
@@ -231,7 +242,8 @@ const CATALOG = [
   "notas": "Asa de mano y cierre superior.",
   "slogan": "Accesorio indispensable",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/NECESER-CAMEL-CAFE-FRONT.png"
  },
  {
   "ref": "COSMETIQUERA",
@@ -256,7 +268,8 @@ const CATALOG = [
   "notas": "Forma hexagonal con muñequera.",
   "slogan": "Funcionalidad y estilo",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png"
  },
  {
   "ref": "LOVER",
@@ -278,7 +291,8 @@ const CATALOG = [
   "notas": "PROMOCIÓN. Aplican términos y condiciones (no detallados).",
   "slogan": "Cada costura, una promesa de durabilidad y distinción",
   "material": null,
-  "colores_pendientes": false
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/LOVER-NEGRO-FRONT.png"
  },
  {
   "ref": "QULLQI",
@@ -291,7 +305,8 @@ const CATALOG = [
   "notas": "Nueva colección.",
   "slogan": "",
   "material": "cuero 100%",
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Negro-Front.png"
  },
  {
   "ref": "QULLQI LONA",
@@ -304,7 +319,8 @@ const CATALOG = [
   "notas": "Versión en lona. Nueva colección.",
   "slogan": "",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Azul-Lona-Front.png"
  },
  {
   "ref": "MUNAY",
@@ -317,7 +333,8 @@ const CATALOG = [
   "notas": "Nueva colección.",
   "slogan": "",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/04/Munay-Camel-Front.png"
  },
  {
   "ref": "ALVIN",
@@ -330,7 +347,8 @@ const CATALOG = [
   "notas": "Una foto del catálogo muestra $265.000: confirmar.",
   "slogan": "Espacio incomparable y diseño exclusivo",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/ALVIN-VERDE-ENCERADO-FRONT.png"
  },
  {
   "ref": "ALVIN LONA",
@@ -343,7 +361,8 @@ const CATALOG = [
   "notas": "Mismo diseño de ALVIN, textura diferente.",
   "slogan": "",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/ALVIN-LONA-NEGRO-FRONT.png"
  },
  {
   "ref": "RAYMI",
@@ -356,7 +375,8 @@ const CATALOG = [
   "notas": "Nueva colección.",
   "slogan": "Diseño y calidad incomparable",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/RAYMI2-NEGRO-FRONT.png"
  },
  {
   "ref": "HUAYNA",
@@ -369,7 +389,8 @@ const CATALOG = [
   "notas": "Nueva colección.",
   "slogan": "Compatible con cualquier estilo",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": null
  },
  {
   "ref": "SUMAK",
@@ -382,7 +403,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "El complemento perfecto",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/SUMAK-NEGROLISO-FRONT.png"
  },
  {
   "ref": "WASI",
@@ -395,7 +417,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Elegancia, comodidad y funcionalidad",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/WASI-NEGRO-FRONT.png"
  },
  {
   "ref": "QUARZO",
@@ -408,7 +431,8 @@ const CATALOG = [
   "notas": "Nueva colección.",
   "slogan": "",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/04/QUARZO-M-E-C-PLACA-PUNTOS-FRONT.png"
  },
  {
   "ref": "DRIVE",
@@ -421,7 +445,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "El favorito de todos",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/11/DRIVE-TELA-CAFE-ENCERADO-FRONT.png"
  },
  {
   "ref": "QUILLA",
@@ -434,7 +459,8 @@ const CATALOG = [
   "notas": "Interior de lona contramarcada.",
   "slogan": "El viaje merece un compañero de piel impecable",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/QUILLA2NEW-MIEL-FRONT.png"
  },
  {
   "ref": "NINA",
@@ -447,7 +473,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Doble funcionalidad, diseño y versatilidad",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/NINA-MIEL-FRONT.png"
  },
  {
   "ref": "QARA",
@@ -460,7 +487,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Un clásico que vuelve y no decepciona",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/11/QARA-CAMEL-MIEL-FRONT.png"
  },
  {
   "ref": "RUMI",
@@ -473,7 +501,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Versátil y exclusivo",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/05/RUMI-BRONCE-FRONT.png"
  },
  {
   "ref": "ISA",
@@ -486,7 +515,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Estilo con cuero de la mejor calidad",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/Isa-Gif.gif"
  },
  {
   "ref": "LIA",
@@ -499,7 +529,8 @@ const CATALOG = [
   "notas": "",
   "slogan": "Cada costura, una promesa de durabilidad y distinción",
   "material": null,
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/LIA-ROJO2-FRONT.png"
  },
  {
   "ref": "SÚA",
@@ -512,7 +543,8 @@ const CATALOG = [
   "notas": "Cierre metálico y correa en reata.",
   "slogan": "Diseño moderno y funcional",
   "material": "cuero 100% genuino",
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/09/SUA-MIEL-ENCERADO-CLARO-FRONT.png"
  },
  {
   "ref": "MAKI",
@@ -525,7 +557,8 @@ const CATALOG = [
   "notas": "Bolsillo trasero con cierre, principal e interno con cierre; cruzado o al hombro.",
   "slogan": "Diseño, comodidad y funcionalidad",
   "material": "cuero 100% genuino",
-  "colores_pendientes": true
+  "colores_pendientes": true,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/09/MAKI-MIEL-CANADIENSE-BABILLA-FRONT.png"
  }
 ];
 
@@ -608,7 +641,7 @@ function toProduct(p) {
     material: p.material,
     dimensions_cm: p.medidas_cm,
     description: [p.slogan, p.notas].filter(Boolean).join(". "),
-    image_url: null,
+    image_url: p.foto || null, // foto principal en intiqara.com (HTTPS)
   };
 }
 

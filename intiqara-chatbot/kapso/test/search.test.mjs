@@ -34,4 +34,8 @@ assert.ok(!("stock" in t) && !("quantity" in t));
 
 assert.equal((await call({})).status, 400);
 assert.equal((await call({ query: "  " })).status, 400);
+r = await call({ query: "tika" });
+assert.match(r.body.products[0].image_url, /^https:\/\/intiqara\.com\/wp-content\/uploads\/.+\.(png|jpe?g|gif)$/i, "TIKA debe traer foto HTTPS");
+r = await call({ query: "huayna" });
+assert.equal(r.body.products[0] && r.body.products[0].image_url, null, "sin foto -> null, nunca inventada");
 console.log("OK: todas las pruebas de catalog-search-products pasaron");
