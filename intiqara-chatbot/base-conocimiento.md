@@ -1,6 +1,6 @@
 # IntiQara® — Base de conocimiento para chatbot de pedidos
 
-Fuente: "Catálogo Bolsos 2026" (PDF de 60 páginas, revisado página por página, con imágenes).
+Fuentes: (1) "Catálogo Bolsos 2026" (PDF de 60 páginas, revisado con imágenes); (2) "Catálogo Morrales en Cuero 2026" (texto extraído de Drive; sin imágenes, por eso faltan colores).
 Pendiente de confirmar: Linktree (no accesible desde este entorno), stock, mínimo mayorista, envíos, pagos, WhatsApp.
 
 ## Marca
@@ -43,8 +43,36 @@ Pendiente de confirmar: Linktree (no accesible desde este entorno), stock, míni
 - Medidas 16 x 21 x 8. Colores: rosado liso, rosado con estampado geométrico (rosa/azul), rosado con estampado azul/amarillo, blanco con osos café, blanco con osos beige, blanco geométrico azul/amarillo, azul marino liso, azul marino con estampado multicolor.
 - La página de PROMOS (p. 53) muestra otros modelos en oferta sin nombre ni precio: mini cruzado rojo, tote amarillo, tote durazno/amarillo, vanity negro, cruzado dorado con cadena, mochila café. Preguntar al dueño si hay que cargarlos.
 
+## Catálogo de MORRALES 2026 (precios COP)
+Medidas tal como aparecen en el texto del catálogo (3 valores en cm; el orden alto/ancho/fondo no está confirmado). Colores: pendientes, falta ver las imágenes del PDF.
+
+| Ref | Detal | Mayor | Medidas (cm) | Notas |
+|---|---|---|---|---|
+| QULLQI (new collection) | $235.000 | $180.000 | 37 / 27 / 11 | Cuero 100% |
+| QULLQI LONA | $210.000 | $155.000 | 37 / 27 / 11 | Versión en lona |
+| MUNAY (new collection) | $280.000 | — (no indicado) | 41 / 29 / 13 | |
+| ALVIN | $275.000 | $210.000 | 44 / 30 / 15 | "Espacio incomparable y diseño exclusivo". Una foto muestra $265.000: confirmar |
+| ALVIN LONA | $255.000 | $195.000 | 44 / 30 / 15 | "Mismo diseño, textura diferente" |
+| RAYMI (new collection) | $290.000 | $220.000 | 40 / 29 / 12 | "Diseño y calidad incomparable" |
+| HUAYNA (new collection) | $275.000 | $220.000 | 40 / 29 / 12 | "Compatible con cualquier estilo" |
+| SUMAK | $255.000 | $190.000 | 41 / 31 / 12 | "El complemento perfecto" |
+| WASI | $260.000 | $195.000 | 42 / 30 / 14 | "Elegancia, comodidad y funcionalidad" |
+| QUARZO (new collection) | $245.000 | $185.000 | 40 / 29 / 11 | |
+| DRIVE | $245.000 | $185.000 | 38 / 27 / 11 | "El favorito de todos" |
+| QUILLA | $275.000 | $210.000 | 40 / 29 / 12 | Para viaje; interior de lona contramarcada |
+| NINA | $205.000 | $165.000 | 34 / 26 / 10 | "Doble funcionalidad, diseño y versatilidad" |
+| QARA | $185.000 | $145.000 | 31 / 25 / 10 | "Un clásico que vuelve" |
+| RUMI | $185.000 | $145.000 | 33 / 30 / 10 (por confirmar) | "Versátil y exclusivo" |
+| ISA | $175.000 | $155.000 | 31 / 24 / 11 | "Estilo con cuero de la mejor calidad" |
+| LIA | $180.000 | $150.000 | 29 / 25 / 10 | |
+| SÚA (caballero) | $160.000 | $140.000 | por confirmar | Bolso de hombre, cuero 100% genuino, cierre metálico, correa en reata |
+| MAKI (caballero) | $165.000 | $140.000 | por confirmar | Cuero 100% genuino; bolsillo trasero con cierre, principal e interno con cierre; cruzado o al hombro |
+
+Orientación: viaje/laptop grande → ALVIN, RAYMI, QUILLA, MUNAY; diario → NINA, QARA, ISA, LIA; hombre → SÚA, MAKI, DRIVE; opción en lona más económica → QULLQI LONA, ALVIN LONA.
+
 ## Datos que faltan (preguntar al dueño)
-1. Stock por referencia y color; tiempos de fabricación/entrega.
+1. Colores de los morrales (enviar el PDF para leer las imágenes) y orden exacto de medidas.
+1b. Stock por referencia y color; tiempos de fabricación/entrega.
 2. Cantidad mínima y reglas del precio mayorista (¿mezclar referencias?). YURAK y LOVER no tienen precio mayor.
 3. Ciudad de despacho, transportadoras, costo y tiempo de envío; ¿envío gratis desde cierto valor?
 4. Medios de pago (transferencia, Nequi/Daviplata, contraentrega, datáfono, link de pago).
