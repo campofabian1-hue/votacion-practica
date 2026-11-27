@@ -1,0 +1,37 @@
+// node kapso/functions/catalog-search-products/test.mjs
+import { readFileSync } from "node:fs";
+import assert from "node:assert/strict";
+const src = readFileSync(new URL("./index.js", import.meta.url), "utf8");
+const handler = new Function(src + "; return handler;")();
+const call = async (input, wrap = true) => {
+  const r = await handler(new Request("http://x", { method: "POST", body: JSON.stringify(wrap ? { input, execution_context: {} } : input) }));
+  return { status: r.status, body: await r.json() };
+};
+
+let r = await call({ query: "busco un crossbody negro" });
+assert.equal(r.status, 200);
+const refs = r.body.products.map(p => p.reference);
+for (const ref of ["TIKA", "QORI", "SAM", "INTI"]) assert.ok(refs.slice(0, 5).includes(ref), "crossbody negro debe traer " + ref + ": " + refs);
+
+r = await call({ query: "bolso con acentos RIÑONERA" }, false); // body sin envolver
+assert.equal(r.status, 200);
+assert.ok(r.body.products.some(p => p.reference === "SAM"), "riñonera -> SAM");
+
+r = await call({ query: "tikaa" }); // sin coincidencias
+assert.equal(r.body.count, 0);
+
+r = await call({ query: "morral para viaje", limit: 999 });
+assert.ok(r.body.products.length <= 30);
+assert.equal(r.body.products[0].reference, "QUILLA");
+
+r = await call({ query: "cosmetiquera rosada" });
+assert.equal(r.body.products[0].reference, "COSMETIQUERA");
+
+r = await call({ query: "tika" });
+const t = r.body.products[0];
+assert.equal(t.price, 138000); assert.equal(t.currency, "COP"); assert.equal(t.in_stock, null);
+assert.ok(!("stock" in t) && !("quantity" in t));
+
+assert.equal((await call({})).status, 400);
+assert.equal((await call({ query: "  " })).status, 400);
+console.log("OK: todas las pruebas de catalog-search-products pasaron");

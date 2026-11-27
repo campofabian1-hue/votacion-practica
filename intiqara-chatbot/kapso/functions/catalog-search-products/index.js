@@ -1,0 +1,663 @@
+// catalog-search-products — IntiQara
+// Kapso Function (Cloudflare Worker). Sin `export`: Kapso invoca handler(request, env).
+// El catálogo está embebido (fuente de verdad: data/catalogo.json -> tools/build_search_function.py).
+
+const CATALOG = [
+ {
+  "ref": "KIREL",
+  "categoria": "bolso de hombro",
+  "linea": "bolsos",
+  "precio_detal": 150000,
+  "precio_mayor": 130000,
+  "medidas_cm": "14 x 27 x 8",
+  "colores": [
+   "lima",
+   "negro",
+   "camel",
+   "azul claro",
+   "blanco"
+  ],
+  "notas": "Nueva colección. Correas con hebilla y llavero de cuero.",
+  "slogan": "Nueva colección",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "YURAK",
+  "categoria": "bolso grande",
+  "linea": "bolsos",
+  "precio_detal": 185000,
+  "precio_mayor": null,
+  "medidas_cm": "25 x 40 x 13",
+  "colores": [
+   "crema",
+   "rojo",
+   "negro",
+   "cognac",
+   "café"
+  ],
+  "notas": "Bolsillo frontal con cierre.",
+  "slogan": "Capacidad y elegancia",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "KILLARY",
+  "categoria": "bolso de hombro",
+  "linea": "bolsos",
+  "precio_detal": 150000,
+  "precio_mayor": 130000,
+  "medidas_cm": "18 x 26 x 9",
+  "colores": [
+   "crema",
+   "rojo",
+   "plateado",
+   "cobre",
+   "rosa cobre",
+   "café oscuro"
+  ],
+  "notas": "Correas con hebilla.",
+  "slogan": "Cómodo, elegante y versátil",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "SHANTI",
+  "categoria": "bolso de mano",
+  "linea": "bolsos",
+  "precio_detal": 165000,
+  "precio_mayor": 140000,
+  "medidas_cm": "23 x 28 x 9.5",
+  "colores": [
+   "beige",
+   "verde menta",
+   "rojo",
+   "rojo envejecido",
+   "negro",
+   "camel"
+  ],
+  "notas": "Cierres laterales y correa larga; algunos con detalle floral.",
+  "slogan": "Costuras excelentes, calidad garantizada",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "PRIMAVERA",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 150000,
+  "precio_mayor": 130000,
+  "medidas_cm": "20 x 21 x 13",
+  "colores": [
+   "crema",
+   "verde menta",
+   "rojo",
+   "negro"
+  ],
+  "notas": "Llavero de eslabones de cuero; bolsillo trasero con cierre.",
+  "slogan": "Para quien entiende que menos es más… pero mejor",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "TIKA",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 138000,
+  "precio_mayor": 115000,
+  "medidas_cm": "16 x 20 x 5.5",
+  "colores": [
+   "rojo",
+   "negro",
+   "azul",
+   "moka con tejido azul",
+   "mostaza",
+   "camel",
+   "taupe",
+   "crema"
+  ],
+  "notas": "Solapa con trenzado en X, correa cruzada.",
+  "slogan": "El mejor compañero para el día a día",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "INTI",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 155000,
+  "precio_mayor": 125000,
+  "medidas_cm": "20 x 19 x 9",
+  "colores": [
+   "rojo",
+   "negro",
+   "camel con taupe"
+  ],
+  "notas": "Convertible: bolso de mano, mochilita o cruzado.",
+  "slogan": "El detalle en cuero que transforma tu look",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "QORI",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 148000,
+  "precio_mayor": 120000,
+  "medidas_cm": "15 x 21 x 6",
+  "colores": [
+   "gris",
+   "café",
+   "negro",
+   "verde menta",
+   "vino",
+   "rojo"
+  ],
+  "notas": "Acolchado en rombos; correa tejida intercambiable en varios diseños.",
+  "slogan": "Elegancia en cada paso",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "SAM",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 165000,
+  "precio_mayor": 135000,
+  "medidas_cm": "15 x 23 x 7",
+  "colores": [
+   "negro",
+   "rojo",
+   "gris",
+   "camel"
+  ],
+  "notas": "Se usa cruzado o como riñonera (cinturón).",
+  "slogan": "Llévalo de la forma que más se adapte a ti",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "CANDY",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 150000,
+  "precio_mayor": 135000,
+  "medidas_cm": "15 x 22 x 8",
+  "colores": [
+   "crema",
+   "rojo"
+  ],
+  "notas": "Manija y correa decorada.",
+  "slogan": "Cada detalle, un tributo al arte en cuero",
+  "material": "cuero 100%",
+  "colores_pendientes": false
+ },
+ {
+  "ref": "KITTY",
+  "categoria": "manos libres",
+  "linea": "bolsos",
+  "precio_detal": 105000,
+  "precio_mayor": 95000,
+  "medidas_cm": "14 x 18 x 10",
+  "colores": [
+   "vino perforado",
+   "amarillo",
+   "verde estampado",
+   "blanco",
+   "rojo",
+   "azul agua"
+  ],
+  "notas": "Tipo baúl con asas y correa larga. MINI KITTY aparece en el catálogo sin precio propio.",
+  "slogan": "Diseños que desafían el tiempo, no las tendencias",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "NECESER",
+  "categoria": "accesorio",
+  "linea": "bolsos",
+  "precio_detal": 120000,
+  "precio_mayor": 95000,
+  "medidas_cm": "14 x 27 x 8",
+  "colores": [
+   "verde militar",
+   "negro",
+   "camel",
+   "beige",
+   "arena",
+   "café",
+   "azul marino"
+  ],
+  "notas": "Asa de mano y cierre superior.",
+  "slogan": "Accesorio indispensable",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "COSMETIQUERA",
+  "categoria": "accesorio",
+  "linea": "bolsos",
+  "precio_detal": 75000,
+  "precio_mayor": 55000,
+  "medidas_cm": "15 x 26",
+  "colores": [
+   "beige",
+   "crema",
+   "negro",
+   "azul claro",
+   "camel",
+   "gris verdoso",
+   "rojo",
+   "topo",
+   "azul acero",
+   "vino",
+   "rosado"
+  ],
+  "notas": "Forma hexagonal con muñequera.",
+  "slogan": "Funcionalidad y estilo",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "LOVER",
+  "categoria": "manos libres (promo)",
+  "linea": "bolsos",
+  "precio_detal": 65000,
+  "precio_mayor": null,
+  "medidas_cm": "16 x 21 x 8",
+  "colores": [
+   "rosado liso",
+   "rosado estampado geométrico",
+   "rosado estampado azul/amarillo",
+   "blanco osos café",
+   "blanco osos beige",
+   "blanco geométrico azul/amarillo",
+   "azul marino liso",
+   "azul marino estampado multicolor"
+  ],
+  "notas": "PROMOCIÓN. Aplican términos y condiciones (no detallados).",
+  "slogan": "Cada costura, una promesa de durabilidad y distinción",
+  "material": null,
+  "colores_pendientes": false
+ },
+ {
+  "ref": "QULLQI",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 235000,
+  "precio_mayor": 180000,
+  "medidas_cm": "37 / 27 / 11",
+  "colores": [],
+  "notas": "Nueva colección.",
+  "slogan": "",
+  "material": "cuero 100%",
+  "colores_pendientes": true
+ },
+ {
+  "ref": "QULLQI LONA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 210000,
+  "precio_mayor": 155000,
+  "medidas_cm": "37 / 27 / 11",
+  "colores": [],
+  "notas": "Versión en lona. Nueva colección.",
+  "slogan": "",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "MUNAY",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 280000,
+  "precio_mayor": null,
+  "medidas_cm": "41 / 29 / 13",
+  "colores": [],
+  "notas": "Nueva colección.",
+  "slogan": "",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "ALVIN",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 275000,
+  "precio_mayor": 210000,
+  "medidas_cm": "44 / 30 / 15",
+  "colores": [],
+  "notas": "Una foto del catálogo muestra $265.000: confirmar.",
+  "slogan": "Espacio incomparable y diseño exclusivo",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "ALVIN LONA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 255000,
+  "precio_mayor": 195000,
+  "medidas_cm": "44 / 30 / 15",
+  "colores": [],
+  "notas": "Mismo diseño de ALVIN, textura diferente.",
+  "slogan": "",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "RAYMI",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 290000,
+  "precio_mayor": 220000,
+  "medidas_cm": "40 / 29 / 12",
+  "colores": [],
+  "notas": "Nueva colección.",
+  "slogan": "Diseño y calidad incomparable",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "HUAYNA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 275000,
+  "precio_mayor": 220000,
+  "medidas_cm": "40 / 29 / 12",
+  "colores": [],
+  "notas": "Nueva colección.",
+  "slogan": "Compatible con cualquier estilo",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "SUMAK",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 255000,
+  "precio_mayor": 190000,
+  "medidas_cm": "41 / 31 / 12",
+  "colores": [],
+  "notas": "",
+  "slogan": "El complemento perfecto",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "WASI",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 260000,
+  "precio_mayor": 195000,
+  "medidas_cm": "42 / 30 / 14",
+  "colores": [],
+  "notas": "",
+  "slogan": "Elegancia, comodidad y funcionalidad",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "QUARZO",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 245000,
+  "precio_mayor": 185000,
+  "medidas_cm": "40 / 29 / 11",
+  "colores": [],
+  "notas": "Nueva colección.",
+  "slogan": "",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "DRIVE",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 245000,
+  "precio_mayor": 185000,
+  "medidas_cm": "38 / 27 / 11",
+  "colores": [],
+  "notas": "",
+  "slogan": "El favorito de todos",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "QUILLA",
+  "categoria": "morral de viaje",
+  "linea": "morrales",
+  "precio_detal": 275000,
+  "precio_mayor": 210000,
+  "medidas_cm": "40 / 29 / 12",
+  "colores": [],
+  "notas": "Interior de lona contramarcada.",
+  "slogan": "El viaje merece un compañero de piel impecable",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "NINA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 205000,
+  "precio_mayor": 165000,
+  "medidas_cm": "34 / 26 / 10",
+  "colores": [],
+  "notas": "",
+  "slogan": "Doble funcionalidad, diseño y versatilidad",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "QARA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 185000,
+  "precio_mayor": 145000,
+  "medidas_cm": "31 / 25 / 10",
+  "colores": [],
+  "notas": "",
+  "slogan": "Un clásico que vuelve y no decepciona",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "RUMI",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 185000,
+  "precio_mayor": 145000,
+  "medidas_cm": "33 / 30 / 10 (por confirmar)",
+  "colores": [],
+  "notas": "",
+  "slogan": "Versátil y exclusivo",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "ISA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 175000,
+  "precio_mayor": 155000,
+  "medidas_cm": "31 / 24 / 11",
+  "colores": [],
+  "notas": "",
+  "slogan": "Estilo con cuero de la mejor calidad",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "LIA",
+  "categoria": "morral",
+  "linea": "morrales",
+  "precio_detal": 180000,
+  "precio_mayor": 150000,
+  "medidas_cm": "29 / 25 / 10",
+  "colores": [],
+  "notas": "",
+  "slogan": "Cada costura, una promesa de durabilidad y distinción",
+  "material": null,
+  "colores_pendientes": true
+ },
+ {
+  "ref": "SÚA",
+  "categoria": "bolso para caballero",
+  "linea": "morrales",
+  "precio_detal": 160000,
+  "precio_mayor": 140000,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "Cierre metálico y correa en reata.",
+  "slogan": "Diseño moderno y funcional",
+  "material": "cuero 100% genuino",
+  "colores_pendientes": true
+ },
+ {
+  "ref": "MAKI",
+  "categoria": "bolso para caballero",
+  "linea": "morrales",
+  "precio_detal": 165000,
+  "precio_mayor": 140000,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "Bolsillo trasero con cierre, principal e interno con cierre; cruzado o al hombro.",
+  "slogan": "Diseño, comodidad y funcionalidad",
+  "material": "cuero 100% genuino",
+  "colores_pendientes": true
+ }
+];
+
+const MAX_LIMIT = 30; // tope defensivo (mismo criterio que con Alegra)
+const DEFAULT_LIMIT = 8;
+
+const STOPWORDS = new Set(["busco","quiero","necesito","un","una","unos","unas","el","la","los","las","de","del","para",
+  "que","con","y","o","en","me","mi","por","favor","algo","tienen","hay","color","modelo","bolso","bolsos"]);
+
+// Grupos de sinónimos del dominio (todo normalizado: minúsculas, sin acentos).
+const SYNONYM_GROUPS = [
+  ["tote","shopper"],
+  ["bandolera","crossbody","messenger","cruzado","cruzada","manos libres","manoslibres"],
+  ["riñonera","waist bag","belt bag","canguro","rinonera"],
+  ["mochila","backpack","morral"],
+  ["cartera","wallet","billetera","monedero"],
+  ["cosmetiquera","neceser","cosmetic bag","necesser"],
+  ["cuero","piel","leather","genuino"],
+  ["sintetico","eco-cuero","ecocuero","pu"],
+  ["lona","canvas"],
+  ["negro","black"],
+  ["cafe","marron","brown","moka","chocolate"],
+  ["rojo","red","coral"],
+  ["azul","blue","marino"],
+  ["blanco","white"],
+  ["camel","cognac","caramelo"],
+  ["verde","green","menta","militar"],
+  ["gris","gray","grey","plateado"],
+  ["rosado","rosa","pink"],
+  ["amarillo","yellow","mostaza"],
+  ["beige","crema","arena","topo","taupe"],
+  ["hombre","caballero"],
+  ["viaje","travel","maleta"],
+];
+
+function normalize(s) {
+  return String(s == null ? "" : s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9\s\-\/]/g, " ").replace(/\s+/g, " ").trim();
+}
+
+const GROUPS = SYNONYM_GROUPS.map(g => g.map(normalize));
+
+function expandTerm(term) {
+  const t = normalize(term);
+  const out = new Set([t]);
+  for (const g of GROUPS) if (g.includes(t)) g.forEach(x => out.add(x));
+  return [...out];
+}
+
+// Une las frases de varias palabras ("manos libres") antes de tokenizar.
+function tokenize(query) {
+  let q = normalize(query);
+  const phrases = [];
+  for (const g of GROUPS) for (const s of g) if (s.includes(" ") && q.includes(s)) { phrases.push(s); q = q.replace(s, " "); }
+  const words = q.split(" ").filter(w => w && !STOPWORDS.has(w));
+  return [...phrases, ...words];
+}
+
+function haystack(p) {
+  return normalize([p.ref, p.categoria, p.linea, p.notas, p.slogan, p.material, (p.colores || []).join(" ")].join(" "));
+}
+
+function hasWord(hay, term) {
+  // coincidencia por palabra completa (evita que "pu" case dentro de "pulsera")
+  const re = new RegExp("(^|[^a-z0-9])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)");
+  return re.test(hay);
+}
+
+function toProduct(p) {
+  return {
+    id: p.ref,
+    name: p.ref + " (" + p.categoria + ")",
+    reference: p.ref,
+    price: p.precio_detal,
+    price_wholesale: p.precio_mayor, // null = el catálogo no trae precio por mayor
+    currency: "COP",
+    in_stock: null, // el catálogo no trae inventario: nunca se inventa stock
+    color: p.colores,
+    colors_pending: !!p.colores_pendientes,
+    material: p.material,
+    dimensions_cm: p.medidas_cm,
+    description: [p.slogan, p.notas].filter(Boolean).join(". "),
+    image_url: null,
+  };
+}
+
+function search(query, limit, includeOutOfStock) {
+  const cap = Math.min(Math.max(parseInt(limit, 10) || DEFAULT_LIMIT, 1), MAX_LIMIT);
+  const phrase = normalize(query);
+  const tokens = tokenize(query);
+  let scored = [];
+
+  for (const p of CATALOG) {
+    const hay = haystack(p);
+    let score = 0;
+    if (phrase && hay.includes(phrase)) score += 100; // frase literal
+    let matched = 0;
+    for (const tok of tokens) {
+      if (expandTerm(tok).some(v => hasWord(hay, v))) matched++;
+    }
+    score += matched * 10;
+    if (tokens.length && matched === tokens.length) score += 5; // cumple todas las palabras
+    if (score > 0) scored.push({ p, score, matched });
+  }
+  if (!tokens.length && !phrase) scored = CATALOG.map(p => ({ p, score: 1, matched: 0 }));
+
+  scored.sort((a, b) => b.score - a.score || a.p.precio_detal - b.p.precio_detal);
+  const all = scored.map(s => toProduct(s.p));
+  const inStock = all.filter(x => x.in_stock !== false);
+  const out = all.filter(x => x.in_stock === false);
+  const visible = includeOutOfStock ? all : inStock;
+  return {
+    count: Math.min(visible.length, cap),
+    products: visible.slice(0, cap),
+    total_matches: all.length,
+    in_stock_count: inStock.length,
+    out_of_stock_count: out.length,
+  };
+}
+
+async function handler(request, env) {
+  let raw;
+  try { raw = await request.json(); } catch (e) {
+    return Response.json({ error: "invalid_json" }, { status: 400 });
+  }
+  const body = raw && raw.input ? raw.input : raw; // Kapso envuelve en {input, execution_context}
+  if (!body || typeof body.query !== "string" || !body.query.trim()) {
+    return Response.json({ error: "query_required" }, { status: 400 });
+  }
+  try {
+    return Response.json(search(body.query, body.limit, !!body.include_out_of_stock), { status: 200 });
+  } catch (e) {
+    return Response.json({ error: "internal_error", message: String(e && e.message || e) }, { status: 500 });
+  }
+}
