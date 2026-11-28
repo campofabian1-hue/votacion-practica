@@ -139,8 +139,10 @@ TOOLS = {
 }
 
 UI_SKILLS = [
+    {"key": "logo_marca", "title": "Logo IntiQara", "component_type": "image", "enabled": True, "wait_for_reply": False,
+     "instruction": "Solo en el primer mensaje de la conversación, ANTES del saludo, envía el logo de la marca con image_url exactamente https://intiqara.com/wp-content/uploads/2025/06/MARCA-INTIQARA-scaled.png y sin caption. Nunca cambies esa URL."},
     {"key": "botones", "title": "Botones de respuesta", "component_type": "interactive_reply_buttons", "enabled": True, "wait_for_reply": True,
-     "instruction": "Úsalo para preguntas con 2 o 3 opciones cortas (máximo 20 caracteres cada una): Bolsos/Morrales/Accesorios, detal o por mayor, confirmar pedido (Sí, continuar / Cambiar algo). Usa ids estables en minúsculas."},
+     "instruction": "Úsalo para preguntas con 2 o 3 opciones cortas (máximo 20 caracteres cada una). Para el menú inicial usa exactamente: '👜 Bolsos' (id bolsos), '🎒 Morrales' (id morrales), '👛 Accesorios' (id accesorios). Para detal o por mayor y para confirmar pedido (Sí, continuar / Cambiar algo) usa ids estables en minúsculas."},
     {"key": "foto_producto", "title": "Foto del producto", "component_type": "image", "enabled": True, "wait_for_reply": False,
      "instruction": "Cuando el cliente pida ver un producto o le cotices uno, envía su foto con el image_url que devuelve buscar_productos para ese producto (campo image_url). Usa como caption el nombre y el precio detal en COP, por ejemplo 'TIKA — $138.000'. Nunca escribas una URL tú. Si image_url es null, no envíes foto."},
     {"key": "lista", "title": "Lista de opciones", "component_type": "interactive_list", "enabled": True, "wait_for_reply": True,

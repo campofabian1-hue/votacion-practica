@@ -15,6 +15,7 @@ assert len(names) == len(set(names)) and all(re.fullmatch(r"[a-z_]{1,64}", n) fo
 for t in agent["flow_agent_function_tools"]:
     assert t["input_schema"]["type"] == "object"
     assert t["name"] in prompt, f"el prompt no menciona {t['name']}"
+assert "send_ui_logo_marca" in prompt and "👜 Bolsos" in prompt
 for sk in agent["ui_skills"]:
     assert re.fullmatch(r"[a-z][a-z0-9_]{0,39}", sk["key"]) and len(sk["instruction"]) <= 4000
     assert f"send_ui_{sk['key']}" in prompt, f"el prompt no menciona send_ui_{sk['key']}"
