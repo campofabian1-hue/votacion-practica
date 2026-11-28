@@ -4,9 +4,12 @@
 // Si algún ítem es inválido responde 409 y NO crea el pedido. Devuelve los medios de pago oficiales.
 //__COMMON__
 const MEDIOS_DE_PAGO = [
-  { medio: "Bancolombia Ahorro a la Mano", numeros: ["03157861842", "03166559737"] },
-  { medio: "Nequi", numeros: ["3005053172"] },
-  { medio: "Daviplata", numeros: ["3157240311"] },
+  { medio: "Bancolombia Ahorro a la Mano", tipo: "transferencia", numeros: ["03157861842", "03166559737"] },
+  { medio: "Nequi", tipo: "transferencia", numeros: ["3005053172"] },
+  { medio: "Daviplata", tipo: "transferencia", numeros: ["3157240311"] },
+  { medio: "Addi", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con Addi." },
+  { medio: "Sistecredito", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con Sistecredito." },
+  { medio: "Tarjeta débito o crédito", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con tarjeta." },
 ];
 
 function cleanId(s) { return String(s || "").replace(/[^0-9A-Za-z]/g, "").toUpperCase(); }

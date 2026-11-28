@@ -130,7 +130,7 @@ TOOLS = {
             "tipo": {"type": "string", "enum": ["detal", "mayor"]},
             "items": {"type": "array", "items": {"type": "object", "required": ["ref", "cantidad", "color"], "properties": {
                 "ref": {"type": "string"}, "color": {"type": "string"}, "cantidad": {"type": "integer"}}}},
-            "payment_method_hint": {"type": "string", "description": "Bancolombia, Nequi o Daviplata"},
+            "payment_method_hint": {"type": "string", "description": "Bancolombia, Nequi, Daviplata, Addi, Sistecredito o Tarjeta débito o crédito"},
             "notes": {"type": "string"}}}),
     "catalog-get-shipping-quote": ("cotizar_envio",
         "Consulta el costo y tiempo de envío a una ciudad. Si shipping_cost es null, el envío lo confirma un asesor: no inventes valores.",

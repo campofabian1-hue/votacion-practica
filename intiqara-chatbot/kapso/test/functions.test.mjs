@@ -42,6 +42,7 @@ const cid = r.body.customer_id;
 assert.equal(r.body.customer_created, true);
 assert.equal(r.status, 201); assert.match(r.body.number, /^IQ-\d{6}-[0-9A-F]{4}$/); assert.equal(r.body.total, 165000);
 assert.equal(r.body.medios_de_pago.find(m => m.medio === "Nequi").numeros[0], "3005053172");
+assert.deepEqual(r.body.medios_de_pago.map(m => m.medio).slice(3), ["Addi", "Sistecredito", "Tarjeta débito o crédito"]);
 const saved = await env.KV.get("order:" + r.body.number, { type: "json" }); assert.equal(saved.status, "pendiente_pago_y_confirmacion");
 assert.equal(saved.whatsapp, "573001234567"); ok("crea pedido, lo guarda en KV y devuelve medios de pago");
 r = await call(create, kapso({ customer: { ...cust, identification: "1.085.123.456" }, tipo: "detal", items: [{ ref: "TIKA", color: "camel", cantidad: 1 }] }, "573119999999"), env);
