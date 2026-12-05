@@ -202,7 +202,12 @@ const CATALOG = [
   "material": null,
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png",
-  "fotos_color": {}
+  "fotos_color": {
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-negro.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-miel.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-gris.jpg",
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-rojo.jpg"
+  }
  },
  {
   "ref": "CANDY",

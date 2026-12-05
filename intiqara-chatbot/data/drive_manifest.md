@@ -11,6 +11,7 @@ ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
 - QUILLA2NEW: cafe-miel, cafe
 - DRIVE: bronce, miel, negro-liso, cafe-encerado, cafe-liso, miel-puntos, negro-puntos2, negro-puntos
 - TIKA: beige, camel, naranja, miel (vistas FRONT; en Drive no hay TIKA negro)
+- SAM: negro, miel, gris, rojo (una foto FRONT por color; Drive tiene 4 FRONT)
 - QORI: café, rojo, negro, gris (una foto por color; Drive tiene 13 FRONT en total, con variantes Café2, Negro2-5, Camel, Camel2-3 y Gris2 que no se usan porque el catálogo no las distingue)
 
 ## Pendiente
