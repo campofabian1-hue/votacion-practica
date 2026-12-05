@@ -14,6 +14,9 @@ ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
 - SAM: negro, miel, gris, rojo (una foto FRONT por color; Drive tiene 4 FRONT)
 - QORI: café, rojo, negro, gris (una foto por color; Drive tiene 13 FRONT en total, con variantes Café2, Negro2-5, Camel, Camel2-3 y Gris2 que no se usan porque el catálogo no las distingue)
 
+## Sin fotos en Drive
+- KIREL: ninguna búsqueda encuentra archivos con 'KIREL' (ni en la carpeta ni en Drive). Verificado con name contains 'KIREL', 'Kirel' y 'Kir'. Las fotos de KIREL que usa el bot salen de intiqara.com (imagen principal, ya revisada). Para fotos por color hace falta que la marca las suba a Drive con ese nombre.
+
 ## Pendiente
 - Resto de familias: QORI, SAM, KIREL, KILLARY, INTI, LOVER, KITTY, SHANTI, PRIMAVERA, YURAK, CANDY, MAKI, SÚA, COSMETIQUERA, NECESER, ALVIN, QULLQI, RAYMI, WASI, SUMAK, QUARZO, NINA, RUMI, ISA, LIA, MUNAY, WAYRA, KANTU, YAKU, IKARI, MISKI, correas, portacelulares, etc.
 - Interiores (INT / LAT / POST) no se usan en el bot todavía.
