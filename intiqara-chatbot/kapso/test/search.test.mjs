@@ -38,4 +38,6 @@ r = await call({ query: "tika" });
 assert.match(r.body.products[0].image_url, /^https:\/\/intiqara\.com\/wp-content\/uploads\/.+\.(png|jpe?g|gif)$/i, "TIKA debe traer foto HTTPS");
 r = await call({ query: "huayna" });
 assert.equal(r.body.products[0] && r.body.products[0].image_url, null, "sin foto -> null, nunca inventada");
+r = await call({ query: "qara" });
+assert.equal(r.body.products[0].fotos_por_color.negro.endsWith("/assets/fotos-color/qara-negro.jpg"), true, "QARA negro debe traer su foto");
 console.log("OK: todas las pruebas de catalog-search-products pasaron");

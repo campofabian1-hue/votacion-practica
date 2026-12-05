@@ -49,6 +49,9 @@ items = [
 fotos = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data" / "fotos.json").read_text(encoding="utf-8"))["fotos"]
 for it in items:
     it["foto"] = fotos.get(it["ref"])
+fc = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data" / "fotos_color.json").read_text(encoding="utf-8"))
+for it in items:
+    it["fotos_color"] = fc.get(it["ref"], {})
 out = pathlib.Path(__file__).resolve().parent.parent / "data" / "catalogo.json"
 out.write_text(json.dumps({"moneda":"COP","marca":"IntiQara","productos":items}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(items), "productos ->", out)

@@ -84,6 +84,7 @@ function toProduct(p) {
     dimensions_cm: p.medidas_cm,
     description: [p.slogan, p.notas].filter(Boolean).join(". "),
     image_url: p.foto || null, // foto principal en intiqara.com (HTTPS)
+    fotos_por_color: p.fotos_color || {}, // foto frontal por color, cuando existe
   };
 }
 

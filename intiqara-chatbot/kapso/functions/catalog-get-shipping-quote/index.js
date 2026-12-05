@@ -21,7 +21,8 @@ const CATALOG = [
   "slogan": "Nueva colección",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/05/KIREL-VERDE-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/05/KIREL-VERDE-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "YURAK",
@@ -41,7 +42,8 @@ const CATALOG = [
   "slogan": "Capacidad y elegancia",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/07/YURAK-MOSTAZA-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/YURAK-MOSTAZA-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "KILLARY",
@@ -62,7 +64,8 @@ const CATALOG = [
   "slogan": "Cómodo, elegante y versátil",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/07/KILLARY-CAFE-ENCERADO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/KILLARY-CAFE-ENCERADO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "SHANTI",
@@ -83,7 +86,8 @@ const CATALOG = [
   "slogan": "Costuras excelentes, calidad garantizada",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/SHANTY-NEW-ROJO2-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/SHANTY-NEW-ROJO2-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "PRIMAVERA",
@@ -102,7 +106,8 @@ const CATALOG = [
   "slogan": "Para quien entiende que menos es más… pero mejor",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/PRIMAVERA-NEW-ROJO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/PRIMAVERA-NEW-ROJO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "TIKA",
@@ -125,7 +130,8 @@ const CATALOG = [
   "slogan": "El mejor compañero para el día a día",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png",
+  "fotos_color": {}
  },
  {
   "ref": "INTI",
@@ -143,7 +149,8 @@ const CATALOG = [
   "slogan": "El detalle en cuero que transforma tu look",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/10/INTI-NEGRO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/INTI-NEGRO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "QORI",
@@ -164,7 +171,8 @@ const CATALOG = [
   "slogan": "Elegancia en cada paso",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png",
+  "fotos_color": {}
  },
  {
   "ref": "SAM",
@@ -183,7 +191,8 @@ const CATALOG = [
   "slogan": "Llévalo de la forma que más se adapte a ti",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png",
+  "fotos_color": {}
  },
  {
   "ref": "CANDY",
@@ -200,7 +209,8 @@ const CATALOG = [
   "slogan": "Cada detalle, un tributo al arte en cuero",
   "material": "cuero 100%",
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/07/CANDY-MIEL.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/07/CANDY-MIEL.png",
+  "fotos_color": {}
  },
  {
   "ref": "KITTY",
@@ -221,7 +231,8 @@ const CATALOG = [
   "slogan": "Diseños que desafían el tiempo, no las tendencias",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/MINIKITTY-NEW-AZUL-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/MINIKITTY-NEW-AZUL-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "NECESER",
@@ -243,7 +254,8 @@ const CATALOG = [
   "slogan": "Accesorio indispensable",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/10/NECESER-CAMEL-CAFE-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/NECESER-CAMEL-CAFE-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "COSMETIQUERA",
@@ -269,7 +281,8 @@ const CATALOG = [
   "slogan": "Funcionalidad y estilo",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "LOVER",
@@ -292,7 +305,8 @@ const CATALOG = [
   "slogan": "Cada costura, una promesa de durabilidad y distinción",
   "material": null,
   "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/LOVER-NEGRO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/LOVER-NEGRO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "QULLQI",
@@ -306,7 +320,8 @@ const CATALOG = [
   "slogan": "",
   "material": "cuero 100%",
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Negro-Front.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Negro-Front.png",
+  "fotos_color": {}
  },
  {
   "ref": "QULLQI LONA",
@@ -320,7 +335,8 @@ const CATALOG = [
   "slogan": "",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Azul-Lona-Front.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Azul-Lona-Front.png",
+  "fotos_color": {}
  },
  {
   "ref": "MUNAY",
@@ -334,7 +350,8 @@ const CATALOG = [
   "slogan": "",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/04/Munay-Camel-Front.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/04/Munay-Camel-Front.png",
+  "fotos_color": {}
  },
  {
   "ref": "ALVIN",
@@ -348,7 +365,8 @@ const CATALOG = [
   "slogan": "Espacio incomparable y diseño exclusivo",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/10/ALVIN-VERDE-ENCERADO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/ALVIN-VERDE-ENCERADO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "ALVIN LONA",
@@ -362,7 +380,8 @@ const CATALOG = [
   "slogan": "",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/ALVIN-LONA-NEGRO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/ALVIN-LONA-NEGRO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "RAYMI",
@@ -376,7 +395,8 @@ const CATALOG = [
   "slogan": "Diseño y calidad incomparable",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/10/RAYMI2-NEGRO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/RAYMI2-NEGRO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "HUAYNA",
@@ -390,7 +410,8 @@ const CATALOG = [
   "slogan": "Compatible con cualquier estilo",
   "material": null,
   "colores_pendientes": true,
-  "foto": null
+  "foto": null,
+  "fotos_color": {}
  },
  {
   "ref": "SUMAK",
@@ -404,7 +425,8 @@ const CATALOG = [
   "slogan": "El complemento perfecto",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/07/SUMAK-NEGROLISO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/SUMAK-NEGROLISO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "WASI",
@@ -418,7 +440,8 @@ const CATALOG = [
   "slogan": "Elegancia, comodidad y funcionalidad",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/07/WASI-NEGRO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/07/WASI-NEGRO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "QUARZO",
@@ -432,7 +455,8 @@ const CATALOG = [
   "slogan": "",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/04/QUARZO-M-E-C-PLACA-PUNTOS-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/04/QUARZO-M-E-C-PLACA-PUNTOS-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "DRIVE",
@@ -446,7 +470,17 @@ const CATALOG = [
   "slogan": "El favorito de todos",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/11/DRIVE-TELA-CAFE-ENCERADO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/11/DRIVE-TELA-CAFE-ENCERADO-FRONT.png",
+  "fotos_color": {
+   "bronce": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-bronce.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-miel.jpg",
+   "negro-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-liso.jpg",
+   "cafe-encerado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-cafe-encerado.jpg",
+   "cafe-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-cafe-liso.jpg",
+   "miel-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-miel-puntos.jpg",
+   "negro-puntos2": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-puntos2.jpg",
+   "negro-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-puntos.jpg"
+  }
  },
  {
   "ref": "QUILLA",
@@ -460,7 +494,11 @@ const CATALOG = [
   "slogan": "El viaje merece un compañero de piel impecable",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/10/QUILLA2NEW-MIEL-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/10/QUILLA2NEW-MIEL-FRONT.png",
+  "fotos_color": {
+   "cafe-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/quilla-cafe-miel.jpg",
+   "cafe": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/quilla-cafe.jpg"
+  }
  },
  {
   "ref": "NINA",
@@ -474,7 +512,8 @@ const CATALOG = [
   "slogan": "Doble funcionalidad, diseño y versatilidad",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/03/NINA-MIEL-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/NINA-MIEL-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "QARA",
@@ -488,7 +527,18 @@ const CATALOG = [
   "slogan": "Un clásico que vuelve y no decepciona",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/11/QARA-CAMEL-MIEL-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/11/QARA-CAMEL-MIEL-FRONT.png",
+  "fotos_color": {
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-rojo.jpg",
+   "rojo-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-rojo-beige.jpg",
+   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-beige.jpg",
+   "beige-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-beige-miel.jpg",
+   "miel-camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel-camel.jpg",
+   "camel-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-camel-miel.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel.jpg",
+   "miel-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel-beige.jpg",
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-negro.jpg"
+  }
  },
  {
   "ref": "RUMI",
@@ -502,7 +552,8 @@ const CATALOG = [
   "slogan": "Versátil y exclusivo",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/05/RUMI-BRONCE-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/05/RUMI-BRONCE-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "ISA",
@@ -516,7 +567,8 @@ const CATALOG = [
   "slogan": "Estilo con cuero de la mejor calidad",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/10/Isa-Gif.gif"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/Isa-Gif.gif",
+  "fotos_color": {}
  },
  {
   "ref": "LIA",
@@ -530,7 +582,8 @@ const CATALOG = [
   "slogan": "Cada costura, una promesa de durabilidad y distinción",
   "material": null,
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2025/10/LIA-ROJO2-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/LIA-ROJO2-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "SÚA",
@@ -544,7 +597,8 @@ const CATALOG = [
   "slogan": "Diseño moderno y funcional",
   "material": "cuero 100% genuino",
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/09/SUA-MIEL-ENCERADO-CLARO-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/09/SUA-MIEL-ENCERADO-CLARO-FRONT.png",
+  "fotos_color": {}
  },
  {
   "ref": "MAKI",
@@ -558,7 +612,8 @@ const CATALOG = [
   "slogan": "Diseño, comodidad y funcionalidad",
   "material": "cuero 100% genuino",
   "colores_pendientes": true,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/09/MAKI-MIEL-CANADIENSE-BABILLA-FRONT.png"
+  "foto": "https://intiqara.com/wp-content/uploads/2026/09/MAKI-MIEL-CANADIENSE-BABILLA-FRONT.png",
+  "fotos_color": {}
  }
 ];
 const MONEDA = "COP";
