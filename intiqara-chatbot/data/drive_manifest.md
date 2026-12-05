@@ -1,0 +1,23 @@
+# Manifiesto de fotos — carpeta Drive "FOTOGRAFIA ALL BAGS"
+ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
+
+## Estado
+- Acceso verificado: el buscador (name contains / in parents) y la descarga funcionan.
+- El conector devuelve 10 archivos por consulta: hay que paginar con nextPageToken.
+- Convenciones de nombre distintas: "QARA ROJO FRONT.png" (mayúsculas) y "Tika Beige Front.png" (mixto).
+
+## Ya procesado (fotos por color en assets/fotos-color/ y data/fotos_color.json)
+- QARA: rojo, rojo-beige, beige, beige-miel, miel-camel, camel-miel, miel, miel-beige, negro
+- QUILLA2NEW: cafe-miel, cafe
+- DRIVE: bronce, miel, negro-liso, cafe-encerado, cafe-liso, miel-puntos, negro-puntos2, negro-puntos
+
+## Pendiente
+- TIKA: vistas FRONT vistas en Drive: Beige, Camel, Naranja, Miel (y posiblemente más en otras páginas).
+- Resto de familias: QORI, SAM, KIREL, KILLARY, INTI, LOVER, KITTY, SHANTI, PRIMAVERA, YURAK, CANDY, MAKI, SÚA, COSMETIQUERA, NECESER, ALVIN, QULLQI, RAYMI, WASI, SUMAK, QUARZO, NINA, RUMI, ISA, LIA, MUNAY, WAYRA, KANTU, YAKU, IKARI, MISKI, correas, portacelulares, etc.
+- Interiores (INT / LAT / POST) no se usan en el bot todavía.
+
+## Cómo continuar
+1. Listar por familia: name contains '<FAMILIA>' and name contains 'FRONT', paginando nextPageToken.
+2. Descargar cada FRONT, revisar que el producto y el color coincidan, reducir a 900 px (JPG) en assets/fotos-color/<ref>-<color>.jpg.
+3. Agregar la entrada en data/fotos_color.json y, si el color no está en el catálogo, decidir si se agrega (los colores del catálogo se cambian solo con aprobación).
+4. Regenerar: python3 tools/build_catalog.py && python3 kapso/build.py && python3 kapso/deploy.py
