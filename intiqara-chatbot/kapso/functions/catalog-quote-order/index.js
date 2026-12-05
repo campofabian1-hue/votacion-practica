@@ -176,7 +176,12 @@ const CATALOG = [
   "material": null,
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png",
-  "fotos_color": {}
+  "fotos_color": {
+   "café": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-cafe.jpg",
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-rojo.jpg",
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-negro.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-gris.jpg"
+  }
  },
  {
   "ref": "SAM",

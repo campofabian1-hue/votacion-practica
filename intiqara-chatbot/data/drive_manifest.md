@@ -11,6 +11,7 @@ ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
 - QUILLA2NEW: cafe-miel, cafe
 - DRIVE: bronce, miel, negro-liso, cafe-encerado, cafe-liso, miel-puntos, negro-puntos2, negro-puntos
 - TIKA: beige, camel, naranja, miel (vistas FRONT; en Drive no hay TIKA negro)
+- QORI: café, rojo, negro, gris (una foto por color; Drive tiene 13 FRONT en total, con variantes Café2, Negro2-5, Camel, Camel2-3 y Gris2 que no se usan porque el catálogo no las distingue)
 
 ## Pendiente
 - Resto de familias: QORI, SAM, KIREL, KILLARY, INTI, LOVER, KITTY, SHANTI, PRIMAVERA, YURAK, CANDY, MAKI, SÚA, COSMETIQUERA, NECESER, ALVIN, QULLQI, RAYMI, WASI, SUMAK, QUARZO, NINA, RUMI, ISA, LIA, MUNAY, WAYRA, KANTU, YAKU, IKARI, MISKI, correas, portacelulares, etc.
