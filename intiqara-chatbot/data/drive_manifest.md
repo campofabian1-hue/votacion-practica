@@ -12,6 +12,7 @@ ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
 - DRIVE: bronce, miel, negro-liso, cafe-encerado, cafe-liso, miel-puntos, negro-puntos2, negro-puntos
 - TIKA: beige, camel, naranja, miel (vistas FRONT; en Drive no hay TIKA negro)
 - SAM: negro, miel, gris, rojo (una foto FRONT por color; Drive tiene 4 FRONT)
+- SHANTI (en Drive 'SHANTY'): negro, beige con mariposas, verde, rojo encerado. Pendiente: rojo con flores (ROJO2) y miel, camel 2/3 y otras variantes; el catálogo no tiene esos matices.
 - INTI: negro, rojo, camel con taupe. Drive tiene además azul, miel, camel-miel y negro-miel, que el catálogo no tiene: pendiente de aprobación.
 - KILLARY: cobre (bronce), café oscuro (café encerado), rojo, crema (beige), plateado (plata). Negro en Drive pero el catálogo no tiene negro para KILLARY: pendiente de aprobación.
 - YURAK: café, negro, beige, rojo (miel en Drive, pero el catálogo no tiene miel para YURAK: pendiente de aprobación)
