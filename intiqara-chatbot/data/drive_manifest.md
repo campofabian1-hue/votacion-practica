@@ -18,6 +18,7 @@ ID carpeta: 1qjfHrQ1hz2ASiUJaU9L6zO-Hm3vLB4He (más de 500 elementos)
 - QORI: café, rojo, negro, gris (una foto por color; Drive tiene 13 FRONT en total, con variantes Café2, Negro2-5, Camel, Camel2-3 y Gris2 que no se usan porque el catálogo no las distingue)
 
 ## Sin fotos en Drive
+- LOVER: ninguna foto en la carpeta de productos. Búsquedas 'LOVER' y 'Lover' en la carpeta y en Drive solo devuelven archivos de una canción ajena al producto. Las fotos de LOVER que usa el bot salen de intiqara.com.
 - KIREL: ninguna búsqueda encuentra archivos con 'KIREL' (ni en la carpeta ni en Drive). Verificado con name contains 'KIREL', 'Kirel' y 'Kir'. Las fotos de KIREL que usa el bot salen de intiqara.com (imagen principal, ya revisada). Para fotos por color hace falta que la marca las suba a Drive con ese nombre.
 
 ## Pendiente
