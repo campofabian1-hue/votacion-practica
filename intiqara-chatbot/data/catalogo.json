@@ -130,7 +130,12 @@
    "material": null,
    "colores_pendientes": false,
    "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png",
-   "fotos_color": {}
+   "fotos_color": {
+    "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-beige.jpg",
+    "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-camel.jpg",
+    "naranja": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-naranja.jpg",
+    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-miel.jpg"
+   }
   },
   {
    "ref": "INTI",
