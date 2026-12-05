@@ -44,7 +44,12 @@ const CATALOG = [
   "material": null,
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2026/07/YURAK-MOSTAZA-FRONT.png",
-  "fotos_color": {}
+  "fotos_color": {
+   "café": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/yurak-cafe.jpg",
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/yurak-negro.jpg",
+   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/yurak-beige.jpg",
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/yurak-rojo.jpg"
+  }
  },
  {
   "ref": "KILLARY",
@@ -133,10 +138,10 @@ const CATALOG = [
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png",
   "fotos_color": {
-   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-beige.jpg",
-   "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-camel.jpg",
-   "naranja": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-naranja.jpg",
-   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/tika-miel.jpg"
+   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/tika-beige.jpg",
+   "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/tika-camel.jpg",
+   "naranja": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/tika-naranja.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/tika-miel.jpg"
   }
  },
  {
@@ -179,10 +184,10 @@ const CATALOG = [
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png",
   "fotos_color": {
-   "café": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-cafe.jpg",
-   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-rojo.jpg",
-   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-negro.jpg",
-   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qori-gris.jpg"
+   "café": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qori-cafe.jpg",
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qori-rojo.jpg",
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qori-negro.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qori-gris.jpg"
   }
  },
  {
@@ -204,10 +209,10 @@ const CATALOG = [
   "colores_pendientes": false,
   "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png",
   "fotos_color": {
-   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/5aa91e253da936e0ad8c16a0cfc7a84cd8e09628/intiqara-chatbot/assets/fotos-color/sam-negro.jpg",
-   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-miel.jpg",
-   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-gris.jpg",
-   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/sam-rojo.jpg"
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/sam-negro.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/sam-miel.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/sam-gris.jpg",
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/sam-rojo.jpg"
   }
  },
  {
@@ -488,14 +493,14 @@ const CATALOG = [
   "colores_pendientes": true,
   "foto": "https://intiqara.com/wp-content/uploads/2026/11/DRIVE-TELA-CAFE-ENCERADO-FRONT.png",
   "fotos_color": {
-   "bronce": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-bronce.jpg",
-   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-miel.jpg",
-   "negro-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-liso.jpg",
-   "cafe-encerado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-cafe-encerado.jpg",
-   "cafe-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-cafe-liso.jpg",
-   "miel-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-miel-puntos.jpg",
-   "negro-puntos2": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-puntos2.jpg",
-   "negro-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/drive-negro-puntos.jpg"
+   "bronce": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-bronce.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-miel.jpg",
+   "negro-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-negro-liso.jpg",
+   "cafe-encerado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-cafe-encerado.jpg",
+   "cafe-liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-cafe-liso.jpg",
+   "miel-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-miel-puntos.jpg",
+   "negro-puntos2": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-negro-puntos2.jpg",
+   "negro-puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/drive-negro-puntos.jpg"
   }
  },
  {
@@ -512,8 +517,8 @@ const CATALOG = [
   "colores_pendientes": true,
   "foto": "https://intiqara.com/wp-content/uploads/2026/10/QUILLA2NEW-MIEL-FRONT.png",
   "fotos_color": {
-   "cafe-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/quilla-cafe-miel.jpg",
-   "cafe": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/quilla-cafe.jpg"
+   "cafe-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/quilla-cafe-miel.jpg",
+   "cafe": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/quilla-cafe.jpg"
   }
  },
  {
@@ -545,15 +550,15 @@ const CATALOG = [
   "colores_pendientes": true,
   "foto": "https://intiqara.com/wp-content/uploads/2026/11/QARA-CAMEL-MIEL-FRONT.png",
   "fotos_color": {
-   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-rojo.jpg",
-   "rojo-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-rojo-beige.jpg",
-   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-beige.jpg",
-   "beige-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-beige-miel.jpg",
-   "miel-camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel-camel.jpg",
-   "camel-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-camel-miel.jpg",
-   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel.jpg",
-   "miel-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-miel-beige.jpg",
-   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/fotos-color/qara-negro.jpg"
+   "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-rojo.jpg",
+   "rojo-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-rojo-beige.jpg",
+   "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-beige.jpg",
+   "beige-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-beige-miel.jpg",
+   "miel-camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-miel-camel.jpg",
+   "camel-miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-camel-miel.jpg",
+   "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-miel.jpg",
+   "miel-beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-miel-beige.jpg",
+   "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/6729345bb05c0fbfa759d20fd41fed64129d9669/intiqara-chatbot/assets/fotos-color/qara-negro.jpg"
   }
  },
  {
