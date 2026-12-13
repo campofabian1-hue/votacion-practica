@@ -7,7 +7,7 @@
 - Nombre del asesor virtual: **IntiQara**.
 - Alertas: sin número de asesor → las escaladas van a la **Inbox de Kapso** (`handoff_to_human`). Si luego hay número, agregar aviso por WhatsApp.
 - Pruebas: **Kapso Sandbox** (sin celulares fijos en el código).
-- Medios de pago: Bancolombia Ahorro a la Mano 03157861842 / 03166559737, Nequi 3005053172, Daviplata 3157240311. Pago por transferencia + comprobante por chat → handoff.
+- Medios de pago: Nequi 3165852506, Daviplata 3165852506, Bancolombia (Ahorros) 91239005280, llave Davivienda @davi3166559737, link de pago, Addi y Sistecredito, contraentrega (anticipo $25.000). Pago por transferencia + comprobante por chat → handoff.
 - Proyecto Kapso: **uno por cliente**, con su propia API key. La clave guardada en la sesión del 27-nov era del proyecto de La Huerta: NO se desplegó ahí.
 - Tratamiento: **usted**.
 - Mayorista: el bot **cotiza el precio por mayor del catálogo** y **escala a humano al cerrar** (asesor confirma mínimo, stock y pago). YURAK, MUNAY y LOVER no tienen precio por mayor → escalar.

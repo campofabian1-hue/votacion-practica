@@ -14,7 +14,7 @@ Modelo `claude-haiku-4-5`, temperatura 0.4, trato de *usted*. Decisiones: `memor
 | Workflow | `intiqara-sales-agent` | Start → Agente IntiQara (tools + botones/listas + handoff a Inbox) |
 | Trigger | inbound_message | Número **Sandbox WhatsApp** del proyecto |
 
-Medios de pago (en `src/catalog-create-order.js`): Bancolombia Ahorro a la Mano 03157861842 / 03166559737 · Nequi 3005053172 · Daviplata 3157240311.
+Medios de pago (en `src/catalog-create-order.js`): Nequi 3165852506 · Daviplata 3165852506 · Bancolombia (Ahorros) 91239005280 · Llave Davivienda @davi3166559737 · link de pago · Addi y Sistecredito · contraentrega (anticipo $25.000).
 
 > El plan gratuito de Kapso permite **5 functions**; por eso el alta de cliente vive dentro de `crear_pedido`.
 
