@@ -4,12 +4,13 @@
 // Si algún ítem es inválido responde 409 y NO crea el pedido. Devuelve los medios de pago oficiales.
 //__COMMON__
 const MEDIOS_DE_PAGO = [
-  { medio: "Bancolombia Ahorro a la Mano", tipo: "transferencia", numeros: ["03157861842", "03166559737"] },
-  { medio: "Nequi", tipo: "transferencia", numeros: ["3005053172"] },
-  { medio: "Daviplata", tipo: "transferencia", numeros: ["3157240311"] },
-  { medio: "Addi", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con Addi." },
-  { medio: "Sistecredito", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con Sistecredito." },
-  { medio: "Tarjeta débito o crédito", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con tarjeta." },
+  { medio: "Nequi", tipo: "transferencia", numeros: ["3165852506"], titular: "Franco Stiven Melo" },
+  { medio: "Daviplata", tipo: "transferencia", numeros: ["3165852506"], titular: "Natalia Melo" },
+  { medio: "Bancolombia (Ahorros)", tipo: "transferencia", numeros: ["91239005280"], titular: "Franco Stiven Melo" },
+  { medio: "Llave Davivienda", tipo: "transferencia", numeros: ["@davi3166559737"], titular: "Nathalia Melo" },
+  { medio: "Link de pago (tarjeta débito y crédito)", tipo: "enlace", instruccion: "Un asesor le envía el link de pago." },
+  { medio: "Addi y Sistecredito", tipo: "enlace", instruccion: "Un asesor le envía el enlace de pago con Addi o Sistecredito." },
+  { medio: "Contraentrega", tipo: "contraentrega", instruccion: "Debe enviar por anticipado $25.000 del valor del envío. El envío no está incluido en el valor de los productos." },
 ];
 
 function cleanId(s) { return String(s || "").replace(/[^0-9A-Za-z]/g, "").toUpperCase(); }

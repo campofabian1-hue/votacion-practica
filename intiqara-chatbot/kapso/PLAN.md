@@ -18,3 +18,6 @@
 
 ## Pendiente del negocio
 - Tabla de fletes (`TARIFAS` en `src/catalog-get-shipping-quote.js`), mínimo mayorista, garantía/devoluciones, términos de LOVER, colores de morrales.
+
+## Opciones guardadas para más adelante
+- **Mostrar productos con foto y botón (opción 2):** un mensaje por producto con su foto, precio y botón "Ver <REF>". Sirve para 2 o 3 productos a la vez. Maqueta: https://claude.ai/artifact/7kGLgiDz8LEbuvtGUy4yvv. No está activa; el bot usa la lista de texto.
