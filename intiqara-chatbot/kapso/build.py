@@ -5,8 +5,17 @@ import json, pathlib
 K = pathlib.Path(__file__).resolve().parent
 ROOT = K.parent
 cat = json.loads((ROOT / "data" / "catalogo.json").read_text(encoding="utf-8"))["productos"]
-compact = [{k: p[k] for k in ("ref", "categoria", "linea", "precio_detal", "precio_mayor", "medidas_cm", "colores",
-                              "notas", "slogan", "material", "colores_pendientes", "foto", "fotos_color")} for p in cat]
+# Inventario de intiqara.com (tools/sync_inventario.py): solo disponible/agotado, sin cantidades.
+_inv_path = ROOT / "data" / "inventario_web.json"
+INV = json.loads(_inv_path.read_text(encoding="utf-8")) if _inv_path.exists() else {"productos": {}, "colores": {}}
+compact = []
+for p in cat:
+    row = {k: p[k] for k in ("ref", "categoria", "linea", "precio_detal", "precio_mayor", "medidas_cm", "colores",
+                             "notas", "slogan", "material", "colores_pendientes", "foto", "fotos_color")}
+    en_sitio = INV["productos"].get(p["ref"], {}).get("en_sitio", True)
+    row["agotado"] = not en_sitio
+    row["colores_agotados"] = [c for c, e in INV["colores"].get(p["ref"], {}).items() if e == "agotado"]
+    compact.append(row)
 CAT = json.dumps(compact, ensure_ascii=False, indent=1)
 common = (K / "src" / "_common.js").read_text(encoding="utf-8")
 

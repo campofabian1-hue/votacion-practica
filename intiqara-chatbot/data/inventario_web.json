@@ -1,0 +1,145 @@
+{
+ "productos": {
+  "KIREL": {
+   "en_sitio": true
+  },
+  "YURAK": {
+   "en_sitio": true
+  },
+  "KILLARY": {
+   "en_sitio": true
+  },
+  "SHANTI": {
+   "en_sitio": true
+  },
+  "PRIMAVERA": {
+   "en_sitio": true
+  },
+  "TIKA": {
+   "en_sitio": true
+  },
+  "INTI": {
+   "en_sitio": true
+  },
+  "QORI": {
+   "en_sitio": true
+  },
+  "SAM": {
+   "en_sitio": true
+  },
+  "CANDY": {
+   "en_sitio": true
+  },
+  "KITTY": {
+   "en_sitio": true
+  },
+  "NECESER": {
+   "en_sitio": true
+  },
+  "COSMETIQUERA": {
+   "en_sitio": false
+  },
+  "LOVER": {
+   "en_sitio": true
+  },
+  "QULLQI": {
+   "en_sitio": true
+  },
+  "QULLQI LONA": {
+   "en_sitio": true
+  },
+  "MUNAY": {
+   "en_sitio": true
+  },
+  "ALVIN": {
+   "en_sitio": true
+  },
+  "ALVIN LONA": {
+   "en_sitio": true
+  },
+  "RAYMI": {
+   "en_sitio": true
+  },
+  "HUAYNA": {
+   "en_sitio": false
+  },
+  "SUMAK": {
+   "en_sitio": true
+  },
+  "WASI": {
+   "en_sitio": true
+  },
+  "QUARZO": {
+   "en_sitio": true
+  },
+  "DRIVE": {
+   "en_sitio": true
+  },
+  "QUILLA": {
+   "en_sitio": true
+  },
+  "NINA": {
+   "en_sitio": true
+  },
+  "QARA": {
+   "en_sitio": true
+  },
+  "RUMI": {
+   "en_sitio": true
+  },
+  "ISA": {
+   "en_sitio": true
+  },
+  "LIA": {
+   "en_sitio": true
+  },
+  "SÚA": {
+   "en_sitio": true
+  },
+  "MAKI": {
+   "en_sitio": true
+  }
+ },
+ "colores": {
+  "KIREL": {
+   "blanco": "disponible",
+   "negro": "disponible"
+  },
+  "YURAK": {
+   "café": "disponible",
+   "negro": "disponible",
+   "rojo": "disponible"
+  },
+  "KILLARY": {
+   "rojo": "disponible"
+  },
+  "PRIMAVERA": {
+   "negro": "disponible"
+  },
+  "TIKA": {
+   "camel": "disponible",
+   "negro": "disponible",
+   "rojo": "disponible"
+  },
+  "INTI": {
+   "rojo": "disponible"
+  },
+  "QORI": {
+   "rojo": "disponible"
+  },
+  "SAM": {
+   "rojo": "disponible"
+  },
+  "CANDY": {
+   "rojo": "disponible"
+  },
+  "KITTY": {
+   "rojo": "agotado"
+  },
+  "NECESER": {
+   "café": "disponible",
+   "camel": "disponible",
+   "negro": "disponible"
+  }
+ }
+}

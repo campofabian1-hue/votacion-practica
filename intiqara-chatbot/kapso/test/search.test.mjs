@@ -25,11 +25,11 @@ assert.ok(r.body.products.length <= 30);
 assert.equal(r.body.products[0].reference, "QUILLA");
 
 r = await call({ query: "cosmetiquera rosada" });
-assert.equal(r.body.products[0].reference, "COSMETIQUERA");
+assert.ok(!r.body.products.some(p => p.reference === "COSMETIQUERA"), "COSMETIQUERA no está en la tienda: no se ofrece");
 
 r = await call({ query: "tika" });
 const t = r.body.products[0];
-assert.equal(t.price, 138000); assert.equal(t.currency, "COP"); assert.equal(t.in_stock, null);
+assert.equal(t.price, 138000); assert.equal(t.currency, "COP"); assert.equal(t.in_stock, true);
 assert.ok(!("stock" in t) && !("quantity" in t));
 
 assert.equal((await call({})).status, 400);
@@ -37,6 +37,8 @@ assert.equal((await call({ query: "  " })).status, 400);
 r = await call({ query: "tika" });
 assert.match(r.body.products[0].image_url, /^https:\/\/intiqara\.com\/wp-content\/uploads\/.+\.(png|jpe?g|gif)$/i, "TIKA debe traer foto HTTPS");
 r = await call({ query: "huayna" });
+assert.ok(!r.body.products.some(p => p.reference === "HUAYNA"), "HUAYNA no está en la tienda: no se ofrece");
+r = await call({ query: "huayna", include_out_of_stock: true });
 assert.equal(r.body.products[0] && r.body.products[0].image_url, null, "sin foto -> null, nunca inventada");
 r = await call({ query: "qara" });
 assert.equal(r.body.products[0].fotos_por_color.negro.endsWith("/assets/fotos-color/qara-negro.jpg"), true, "QARA negro debe traer su foto");

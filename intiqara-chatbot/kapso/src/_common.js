@@ -12,6 +12,11 @@ function findProduct(ref) {
   return CATALOG.find(p => normalize(p.ref) === r) || null;
 }
 
+// Colores que el bot puede ofrecer: los del catálogo menos los agotados en la tienda.
+function coloresDisponibles(p) {
+  return (p.colores || []).filter(c => !(p.colores_agotados || []).includes(c));
+}
+
 // Desempaqueta el body de Kapso: {input, execution_context, whatsapp_context} o body plano.
 async function readBody(request) {
   const raw = await request.json().catch(() => null);
@@ -37,13 +42,15 @@ function quote(tipo, items) {
     const cantidad = parseInt(it && it.cantidad, 10);
     if (!p) { invalidos.push({ ref: it && it.ref, motivo: "referencia_no_existe" }); continue; }
     if (!(cantidad >= 1 && cantidad <= 500)) { invalidos.push({ ref: p.ref, motivo: "cantidad_invalida" }); continue; }
+    if (p.agotado) { invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: "producto no disponible por el momento" }); continue; }
     let color = String((it && it.color) || "").trim();
     let colorPorConfirmar = false;
     if (p.colores && p.colores.length) {
       const c = normalize(color);
       const match = c && (p.colores.find(x => normalize(x) === c)
         || p.colores.find(x => normalize(x).includes(c) || c.includes(normalize(x))));
-      if (!match) { invalidos.push({ ref: p.ref, motivo: color ? "color_no_disponible" : "color_requerido", colores_disponibles: p.colores }); continue; }
+      if (!match) { invalidos.push({ ref: p.ref, motivo: color ? "color_no_disponible" : "color_requerido", colores_disponibles: coloresDisponibles(p) }); continue; }
+      if ((p.colores_agotados || []).includes(match)) { invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: "producto no disponible por el momento", color: match }); continue; }
       color = match;
     } else {
       colorPorConfirmar = true; // morrales: colores sin cargar en el catálogo

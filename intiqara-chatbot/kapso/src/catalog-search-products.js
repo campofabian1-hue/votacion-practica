@@ -77,8 +77,8 @@ function toProduct(p) {
     price: p.precio_detal,
     price_wholesale: p.precio_mayor, // null = el catálogo no trae precio por mayor
     currency: "COP",
-    in_stock: null, // el catálogo no trae inventario: nunca se inventa stock
-    color: p.colores,
+    in_stock: !p.agotado, // según la tienda intiqara.com; nunca se envían cantidades
+    color: (p.colores || []).filter(c => !(p.colores_agotados || []).includes(c)), // sin colores agotados
     colors_pending: !!p.colores_pendientes,
     material: p.material,
     dimensions_cm: p.medidas_cm,
