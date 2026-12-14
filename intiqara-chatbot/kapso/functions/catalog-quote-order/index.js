@@ -730,10 +730,69 @@ const CATALOG = [
    "gris verdoso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-gris-verdoso.jpg",
    "azul acero": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-negro.jpg",
-   "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg"
+   "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg",
+   "azul": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
+   "celeste": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
+   "chocolate": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-cafe.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-gris-verdoso.jpg",
+   "palo de rosa": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-rosado.jpg",
+   "vinotinto": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg"
   },
-  "sitio": null,
-  "agotado": true
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 2951,
+     "disponible": false
+    },
+    {
+     "color": "beige",
+     "variation_id": 2952,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 2953,
+     "disponible": true
+    },
+    {
+     "color": "chocolate",
+     "variation_id": 2954,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 2955,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2956,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2957,
+     "disponible": true
+    },
+    {
+     "color": "palo de rosa",
+     "variation_id": 2958,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2959,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2960,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "LOVER",
@@ -1876,76 +1935,6 @@ const CATALOG = [
     {
      "color": "miel",
      "variation_id": 1516,
-     "disponible": true
-    }
-   ]
-  },
-  "agotado": false
- },
- {
-  "ref": "COSMETIQUERA IKARI",
-  "categoria": "Accesorios",
-  "linea": "",
-  "precio_detal": 75000,
-  "precio_mayor": null,
-  "medidas_cm": null,
-  "colores": [],
-  "notas": "",
-  "slogan": "",
-  "material": "",
-  "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png",
-  "fotos_color": {},
-  "sitio": {
-   "colores": [
-    {
-     "color": "azul",
-     "variation_id": 2951,
-     "disponible": false
-    },
-    {
-     "color": "beige",
-     "variation_id": 2952,
-     "disponible": true
-    },
-    {
-     "color": "celeste",
-     "variation_id": 2953,
-     "disponible": true
-    },
-    {
-     "color": "chocolate",
-     "variation_id": 2954,
-     "disponible": true
-    },
-    {
-     "color": "gris",
-     "variation_id": 2955,
-     "disponible": true
-    },
-    {
-     "color": "miel",
-     "variation_id": 2956,
-     "disponible": true
-    },
-    {
-     "color": "negro",
-     "variation_id": 2957,
-     "disponible": true
-    },
-    {
-     "color": "palo de rosa",
-     "variation_id": 2958,
-     "disponible": true
-    },
-    {
-     "color": "rojo",
-     "variation_id": 2959,
-     "disponible": true
-    },
-    {
-     "color": "vinotinto",
-     "variation_id": 2960,
      "disponible": true
     }
    ]

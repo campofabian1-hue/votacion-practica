@@ -94,7 +94,7 @@ function toProduct(p) {
   };
 }
 
-function search(query, limit, includeOutOfStock) {
+function search(query, limit) {
   const cap = Math.min(Math.max(parseInt(limit, 10) || DEFAULT_LIMIT, 1), MAX_LIMIT);
   const phrase = normalize(query);
   const tokens = tokenize(query);
@@ -115,16 +115,12 @@ function search(query, limit, includeOutOfStock) {
   if (!tokens.length && !phrase) scored = CATALOG.map(p => ({ p, score: 1, matched: 0 }));
 
   scored.sort((a, b) => b.score - a.score || a.p.precio_detal - b.p.precio_detal);
-  const all = scored.map(s => toProduct(s.p));
-  const inStock = all.filter(x => x.in_stock !== false);
-  const out = all.filter(x => x.in_stock === false);
-  const visible = includeOutOfStock ? all : inStock;
+  // Solo productos disponibles en la tienda: los agotados nunca llegan al modelo.
+  const inStock = scored.map(s => toProduct(s.p)).filter(x => x.in_stock !== false);
   return {
-    count: Math.min(visible.length, cap),
-    products: visible.slice(0, cap),
-    total_matches: all.length,
-    in_stock_count: inStock.length,
-    out_of_stock_count: out.length,
+    count: Math.min(inStock.length, cap),
+    products: inStock.slice(0, cap),
+    total_matches: inStock.length,
   };
 }
 
@@ -138,7 +134,7 @@ async function handler(request, env) {
     return Response.json({ error: "query_required" }, { status: 400 });
   }
   try {
-    return Response.json(search(body.query, body.limit, !!body.include_out_of_stock), { status: 200 });
+    return Response.json(search(body.query, body.limit), { status: 200 });
   } catch (e) {
     return Response.json({ error: "internal_error", message: String(e && e.message || e) }, { status: 500 });
   }

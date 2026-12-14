@@ -24,8 +24,10 @@ r = await call({ query: "morral para viaje", limit: 999 });
 assert.ok(r.body.products.length <= 30);
 assert.equal(r.body.products[0].reference, "QUILLA");
 
-r = await call({ query: "cosmetiquera rosada" });
-assert.ok(!r.body.products.some(p => p.reference === "COSMETIQUERA"), "COSMETIQUERA no está en la tienda: no se ofrece");
+r = await call({ query: "cosmetiquera" });
+const cq = r.body.products.find(p => p.reference === "COSMETIQUERA");
+assert.ok(cq, "COSMETIQUERA está en la tienda: debe ofrecerse");
+assert.equal(cq.in_stock, true); assert.ok(!cq.colors || cq.colors.every(c => c !== "rosada"), "rosada no está en la tienda");
 
 r = await call({ query: "tika" });
 const t = r.body.products[0];
@@ -38,8 +40,7 @@ r = await call({ query: "tika" });
 assert.match(r.body.products[0].image_url, /^https:\/\/intiqara\.com\/wp-content\/uploads\/.+\.(png|jpe?g|gif)$/i, "TIKA debe traer foto HTTPS");
 r = await call({ query: "huayna" });
 assert.ok(!r.body.products.some(p => p.reference === "HUAYNA"), "HUAYNA no está en la tienda: no se ofrece");
-r = await call({ query: "huayna", include_out_of_stock: true });
-assert.equal(r.body.products[0] && r.body.products[0].image_url, null, "sin foto -> null, nunca inventada");
+assert.ok(!("out_of_stock_count" in r.body), "no se exponen agotados al modelo");
 r = await call({ query: "qara" });
 assert.equal(r.body.products[0].fotos_por_color.negro.endsWith("/assets/fotos-color/qara-negro.jpg"), true, "QARA negro debe traer su foto");
 console.log("OK: todas las pruebas de catalog-search-products pasaron");

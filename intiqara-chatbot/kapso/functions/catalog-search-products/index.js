@@ -731,10 +731,69 @@ const CATALOG = [
    "gris verdoso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-gris-verdoso.jpg",
    "azul acero": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-negro.jpg",
-   "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg"
+   "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg",
+   "azul": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
+   "celeste": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-azul-acero.jpg",
+   "chocolate": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-cafe.jpg",
+   "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-gris-verdoso.jpg",
+   "palo de rosa": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-rosado.jpg",
+   "vinotinto": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg"
   },
-  "sitio": null,
-  "agotado": true
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 2951,
+     "disponible": false
+    },
+    {
+     "color": "beige",
+     "variation_id": 2952,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 2953,
+     "disponible": true
+    },
+    {
+     "color": "chocolate",
+     "variation_id": 2954,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 2955,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2956,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2957,
+     "disponible": true
+    },
+    {
+     "color": "palo de rosa",
+     "variation_id": 2958,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2959,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2960,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "LOVER",
@@ -1884,76 +1943,6 @@ const CATALOG = [
   "agotado": false
  },
  {
-  "ref": "COSMETIQUERA IKARI",
-  "categoria": "Accesorios",
-  "linea": "",
-  "precio_detal": 75000,
-  "precio_mayor": null,
-  "medidas_cm": null,
-  "colores": [],
-  "notas": "",
-  "slogan": "",
-  "material": "",
-  "colores_pendientes": false,
-  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png",
-  "fotos_color": {},
-  "sitio": {
-   "colores": [
-    {
-     "color": "azul",
-     "variation_id": 2951,
-     "disponible": false
-    },
-    {
-     "color": "beige",
-     "variation_id": 2952,
-     "disponible": true
-    },
-    {
-     "color": "celeste",
-     "variation_id": 2953,
-     "disponible": true
-    },
-    {
-     "color": "chocolate",
-     "variation_id": 2954,
-     "disponible": true
-    },
-    {
-     "color": "gris",
-     "variation_id": 2955,
-     "disponible": true
-    },
-    {
-     "color": "miel",
-     "variation_id": 2956,
-     "disponible": true
-    },
-    {
-     "color": "negro",
-     "variation_id": 2957,
-     "disponible": true
-    },
-    {
-     "color": "palo de rosa",
-     "variation_id": 2958,
-     "disponible": true
-    },
-    {
-     "color": "rojo",
-     "variation_id": 2959,
-     "disponible": true
-    },
-    {
-     "color": "vinotinto",
-     "variation_id": 2960,
-     "disponible": true
-    }
-   ]
-  },
-  "agotado": false
- },
- {
   "ref": "KANTU",
   "categoria": "Bolsos",
   "linea": "",
@@ -2195,7 +2184,7 @@ function toProduct(p) {
   };
 }
 
-function search(query, limit, includeOutOfStock) {
+function search(query, limit) {
   const cap = Math.min(Math.max(parseInt(limit, 10) || DEFAULT_LIMIT, 1), MAX_LIMIT);
   const phrase = normalize(query);
   const tokens = tokenize(query);
@@ -2216,16 +2205,12 @@ function search(query, limit, includeOutOfStock) {
   if (!tokens.length && !phrase) scored = CATALOG.map(p => ({ p, score: 1, matched: 0 }));
 
   scored.sort((a, b) => b.score - a.score || a.p.precio_detal - b.p.precio_detal);
-  const all = scored.map(s => toProduct(s.p));
-  const inStock = all.filter(x => x.in_stock !== false);
-  const out = all.filter(x => x.in_stock === false);
-  const visible = includeOutOfStock ? all : inStock;
+  // Solo productos disponibles en la tienda: los agotados nunca llegan al modelo.
+  const inStock = scored.map(s => toProduct(s.p)).filter(x => x.in_stock !== false);
   return {
-    count: Math.min(visible.length, cap),
-    products: visible.slice(0, cap),
-    total_matches: all.length,
-    in_stock_count: inStock.length,
-    out_of_stock_count: out.length,
+    count: Math.min(inStock.length, cap),
+    products: inStock.slice(0, cap),
+    total_matches: inStock.length,
   };
 }
 
@@ -2239,7 +2224,7 @@ async function handler(request, env) {
     return Response.json({ error: "query_required" }, { status: 400 });
   }
   try {
-    return Response.json(search(body.query, body.limit, !!body.include_out_of_stock), { status: 200 });
+    return Response.json(search(body.query, body.limit), { status: 200 });
   } catch (e) {
     return Response.json({ error: "internal_error", message: String(e && e.message || e) }, { status: 500 });
   }

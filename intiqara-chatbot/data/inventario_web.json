@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T16:40:13",
+ "generado": "2026-12-14T17:23:50",
  "productos": {
   "NECESER": {
    "product_id": 4253,
@@ -498,7 +498,7 @@
     }
    ]
   },
-  "COSMETIQUERA IKARI": {
+  "COSMETIQUERA": {
    "product_id": 2950,
    "nombre_sitio": "COSMETIQUERA IKARI",
    "categoria": "Accesorios",
@@ -1251,7 +1251,6 @@
  "solo_en_tienda": [
   "CORREA DAMA INTIQARA",
   "CORREA INTIQARA",
-  "COSMETIQUERA IKARI",
   "KANTU",
   "PORTACELULAR",
   "PORTACELULAR BROCHE",
@@ -1259,7 +1258,6 @@
   "YAKU"
  ],
  "sin_en_tienda": [
-  "COSMETIQUERA",
   "HUAYNA"
  ]
 }

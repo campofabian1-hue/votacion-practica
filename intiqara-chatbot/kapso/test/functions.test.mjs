@@ -113,4 +113,4 @@ globalThis.fetch = fetchOriginal;
 assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].mensaje, "producto no disponible por el momento"); ok("cantidad mayor al stock: no vende, sin mostrar cantidades");
 
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "COSMETIQUERA", color: "rosada", cantidad: 1 }] }));
-assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "producto_no_disponible"); ok("producto fuera de la tienda: no disponible");
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "color_no_disponible"); assert.ok(r.body.invalid_items[0].colores_disponibles.includes("rojo")); ok("color fuera de la tienda: no disponible, con alternativas");

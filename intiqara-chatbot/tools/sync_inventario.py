@@ -31,6 +31,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TIENDA = "https://intiqara.com"
 UA = {"User-Agent": "Mozilla/5.0 (IntiQara inventario)"}
 PREFIJOS = {"BOLSO", "MORRAL"}
+# Nombre en la tienda -> referencia del catálogo del bot (la misma cosmetiquera, nombre distinto en la web)
+ALIAS_TIENDA = {"COSMETIQUERA IKARI": "COSMETIQUERA"}
 
 
 def get_json(url):
@@ -86,7 +88,7 @@ def main():
 
     productos, solo_tienda = {}, []
     for p in productos_tienda():
-        ref = ref_de(p["name"])
+        ref = ALIAS_TIENDA.get(ref_de(p["name"]), ref_de(p["name"]))
         colores = colores_de(p) if p.get("type") == "variable" else []
         imagenes = p.get("images") or []
         precio = p.get("prices", {}).get("price")
