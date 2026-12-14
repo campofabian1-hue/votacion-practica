@@ -2205,8 +2205,12 @@ function search(query, limit) {
   if (!tokens.length && !phrase) scored = CATALOG.map(p => ({ p, score: 1, matched: 0 }));
 
   scored.sort((a, b) => b.score - a.score || a.p.precio_detal - b.p.precio_detal);
-  // Solo productos disponibles en la tienda: los agotados nunca llegan al modelo.
-  const inStock = scored.map(s => toProduct(s.p)).filter(x => x.in_stock !== false);
+  // Solo productos disponibles en la tienda. Un producto agotado o fuera de la tienda
+  // solo se devuelve (in_stock false, sin colores) si el cliente nombra su referencia exacta,
+  // para que el bot responda "producto no disponible por el momento".
+  const inStock = scored
+    .filter(s => s.p.agotado === false || s.p.agotado === undefined || (phrase && ` ${phrase} `.includes(` ${normalize(s.p.ref)} `)))
+    .map(s => toProduct(s.p));
   return {
     count: Math.min(inStock.length, cap),
     products: inStock.slice(0, cap),
