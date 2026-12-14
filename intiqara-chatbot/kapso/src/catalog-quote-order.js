@@ -5,7 +5,7 @@ async function handler(request, env) {
   try {
     const { body } = await readBody(request);
     if (!body) return Response.json({ error: "json_invalido" }, { status: 400 });
-    const r = quote(body.tipo, body.items);
+    const r = await quote(body.tipo, body.items);
     return Response.json(r.body, { status: r.status });
   } catch (e) {
     return Response.json({ error: "internal_error", detail: String(e && e.message || e) }, { status: 500 });

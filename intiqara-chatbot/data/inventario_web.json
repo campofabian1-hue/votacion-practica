@@ -1,145 +1,1265 @@
 {
+ "generado": "2026-12-14T16:40:13",
  "productos": {
-  "KIREL": {
-   "en_sitio": true
-  },
-  "YURAK": {
-   "en_sitio": true
-  },
-  "KILLARY": {
-   "en_sitio": true
-  },
-  "SHANTI": {
-   "en_sitio": true
-  },
-  "PRIMAVERA": {
-   "en_sitio": true
-  },
-  "TIKA": {
-   "en_sitio": true
-  },
-  "INTI": {
-   "en_sitio": true
-  },
-  "QORI": {
-   "en_sitio": true
-  },
-  "SAM": {
-   "en_sitio": true
-  },
-  "CANDY": {
-   "en_sitio": true
-  },
-  "KITTY": {
-   "en_sitio": true
-  },
   "NECESER": {
-   "en_sitio": true
-  },
-  "COSMETIQUERA": {
-   "en_sitio": false
-  },
-  "LOVER": {
-   "en_sitio": true
-  },
-  "QULLQI": {
-   "en_sitio": true
-  },
-  "QULLQI LONA": {
-   "en_sitio": true
-  },
-  "MUNAY": {
-   "en_sitio": true
-  },
-  "ALVIN": {
-   "en_sitio": true
-  },
-  "ALVIN LONA": {
-   "en_sitio": true
-  },
-  "RAYMI": {
-   "en_sitio": true
-  },
-  "HUAYNA": {
-   "en_sitio": false
-  },
-  "SUMAK": {
-   "en_sitio": true
-  },
-  "WASI": {
-   "en_sitio": true
-  },
-  "QUARZO": {
-   "en_sitio": true
-  },
-  "DRIVE": {
-   "en_sitio": true
-  },
-  "QUILLA": {
-   "en_sitio": true
-  },
-  "NINA": {
-   "en_sitio": true
-  },
-  "QARA": {
-   "en_sitio": true
-  },
-  "RUMI": {
-   "en_sitio": true
-  },
-  "ISA": {
-   "en_sitio": true
-  },
-  "LIA": {
-   "en_sitio": true
+   "product_id": 4253,
+   "nombre_sitio": "NECESER",
+   "categoria": "Accesorios Hombre",
+   "precio": 120000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/10/NECESER-CAMEL-CAFE-FRONT.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 4254,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4255,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 4256,
+     "disponible": true
+    },
+    {
+     "color": "camel cafe",
+     "variation_id": 4257,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4258,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4259,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 4260,
+     "disponible": true
+    }
+   ]
   },
   "SÚA": {
-   "en_sitio": true
-  },
-  "MAKI": {
-   "en_sitio": true
-  }
- },
- "colores": {
-  "KIREL": {
-   "blanco": "disponible",
-   "negro": "disponible"
-  },
-  "YURAK": {
-   "café": "disponible",
-   "negro": "disponible",
-   "rojo": "disponible"
+   "product_id": 4103,
+   "nombre_sitio": "BOLSO SÚA",
+   "categoria": "Bolsos",
+   "precio": 160000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/09/SUA-MIEL-ENCERADO-CLARO-FRONT.png",
+   "colores": [
+    {
+     "color": "miel",
+     "variation_id": 4104,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 4105,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4106,
+     "disponible": true
+    }
+   ]
   },
   "KILLARY": {
-   "rojo": "disponible"
+   "product_id": 4026,
+   "nombre_sitio": "BOLSO KILLARY",
+   "categoria": "Bolsos",
+   "precio": 150000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/07/KILLARY-CAFE-ENCERADO-FRONT.png",
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4028,
+     "disponible": true
+    },
+    {
+     "color": "bronce",
+     "variation_id": 4029,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 4030,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4031,
+     "disponible": true
+    },
+    {
+     "color": "plata",
+     "variation_id": 4032,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4033,
+     "disponible": true
+    }
+   ]
   },
-  "PRIMAVERA": {
-   "negro": "disponible"
+  "YURAK": {
+   "product_id": 4020,
+   "nombre_sitio": "BOLSO YURAK",
+   "categoria": "Bolsos",
+   "precio": 185000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/07/YURAK-MOSTAZA-FRONT.png",
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4021,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4022,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 4023,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4024,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4025,
+     "disponible": true
+    }
+   ]
   },
-  "TIKA": {
-   "camel": "disponible",
-   "negro": "disponible",
-   "rojo": "disponible"
+  "WASI": {
+   "product_id": 3977,
+   "nombre_sitio": "MORRAL WASI",
+   "categoria": "HOMBRE",
+   "precio": 260000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/07/WASI-NEGRO-FRONT.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3978,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 3980,
+     "disponible": false
+    },
+    {
+     "color": "miel",
+     "variation_id": 3982,
+     "disponible": true
+    }
+   ]
   },
-  "INTI": {
-   "rojo": "disponible"
+  "SUMAK": {
+   "product_id": 3935,
+   "nombre_sitio": "MORRAL SUMAK",
+   "categoria": "HOMBRE",
+   "precio": 255000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/07/SUMAK-NEGROLISO-FRONT.png",
+   "colores": [
+    {
+     "color": "miel placa puntos",
+     "variation_id": 3952,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 3939,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3936,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3940,
+     "disponible": false
+    },
+    {
+     "color": "rojo encerado",
+     "variation_id": 3941,
+     "disponible": true
+    }
+   ]
   },
-  "QORI": {
-   "rojo": "disponible"
+  "RAYMI": {
+   "product_id": 3755,
+   "nombre_sitio": "MORRAL RAYMI",
+   "categoria": "HOMBRE",
+   "precio": 290000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/10/RAYMI2-NEGRO-FRONT.png",
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 4212,
+     "disponible": true
+    },
+    {
+     "color": "verde encerado",
+     "variation_id": 4213,
+     "disponible": true
+    },
+    {
+     "color": "vino grabado mariposas 2",
+     "variation_id": 4214,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 4058,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 3758,
+     "disponible": true
+    }
+   ]
   },
-  "SAM": {
-   "rojo": "disponible"
+  "RUMI": {
+   "product_id": 3705,
+   "nombre_sitio": "MORRAL RUMI",
+   "categoria": "Morrales",
+   "precio": 185000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/05/RUMI-BRONCE-FRONT.png",
+   "colores": [
+    {
+     "color": "cafe",
+     "variation_id": 3708,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3709,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 3710,
+     "disponible": true
+    }
+   ]
   },
-  "CANDY": {
-   "rojo": "disponible"
+  "KIREL": {
+   "product_id": 3661,
+   "nombre_sitio": "BOLSO KIREL",
+   "categoria": "Bolsos",
+   "precio": 148000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/05/KIREL-VERDE-FRONT.png",
+   "colores": [
+    {
+     "color": "blanco",
+     "variation_id": 3662,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 3663,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3664,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3665,
+     "disponible": true
+    },
+    {
+     "color": "verde acid lime",
+     "variation_id": 3666,
+     "disponible": true
+    }
+   ]
+  },
+  "QUARZO": {
+   "product_id": 3618,
+   "nombre_sitio": "MORRAL QUARZO",
+   "categoria": "HOMBRE",
+   "precio": 245000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/04/QUARZO-M-E-C-PLACA-PUNTOS-FRONT.png",
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 3628,
+     "disponible": false
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3629,
+     "disponible": true
+    }
+   ]
+  },
+  "MUNAY": {
+   "product_id": 3611,
+   "nombre_sitio": "MORRAL MUNAY",
+   "categoria": "HOMBRE",
+   "precio": 280000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/04/Munay-Camel-Front.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3612,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 3614,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 3615,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 3616,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3617,
+     "disponible": true
+    }
+   ]
+  },
+  "QULLQI LONA": {
+   "product_id": 3475,
+   "nombre_sitio": "MORRAL QULLQI LONA",
+   "categoria": "Morral Lona Mujer",
+   "precio": 210000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Azul-Lona-Front.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3476,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 3477,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3478,
+     "disponible": true
+    }
+   ]
+  },
+  "QULLQI": {
+   "product_id": 3469,
+   "nombre_sitio": "MORRAL QULLQI",
+   "categoria": "Morrales",
+   "precio": 235000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/Qullki-Negro-Front.png",
+   "colores": [
+    {
+     "color": "azul petroleo",
+     "variation_id": 3479,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3472,
+     "disponible": true
+    }
+   ]
+  },
+  "PORTACELULAR BROCHE": {
+   "product_id": 3340,
+   "nombre_sitio": "PORTACELULAR BROCHE",
+   "categoria": "Accesorios",
+   "precio": 55000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/ACCESORIO-PORTACELULAR-2-MORADO-FRONT.png",
+   "colores": [
+    {
+     "color": "fucsia",
+     "variation_id": 3343,
+     "disponible": true
+    }
+   ]
+  },
+  "PORTACELULAR": {
+   "product_id": 3315,
+   "nombre_sitio": "PORTACELULAR",
+   "categoria": "Accesorios",
+   "precio": 55000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/ACCESORIO-PORTACELULAR-1-MORADO-POST.png",
+   "colores": [
+    {
+     "color": "fucsia",
+     "variation_id": 3332,
+     "disponible": true
+    }
+   ]
+  },
+  "LOVER": {
+   "product_id": 3306,
+   "nombre_sitio": "BOLSO LOVER",
+   "categoria": "Bolsos",
+   "precio": 65000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/LOVER-NEGRO-FRONT.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3349,
+     "disponible": true
+    },
+    {
+     "color": "blanco e figuras",
+     "variation_id": 3352,
+     "disponible": true
+    },
+    {
+     "color": "blanco e osos",
+     "variation_id": 3353,
+     "disponible": true
+    },
+    {
+     "color": "oro rosa e figuras",
+     "variation_id": 3359,
+     "disponible": true
+    },
+    {
+     "color": "rosa",
+     "variation_id": 3361,
+     "disponible": true
+    },
+    {
+     "color": "rosa e figuras",
+     "variation_id": 3362,
+     "disponible": false
+    }
+   ]
+  },
+  "ALVIN LONA": {
+   "product_id": 3188,
+   "nombre_sitio": "MORRAL ALVIN LONA",
+   "categoria": "HOMBRE",
+   "precio": 210000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/ALVIN-LONA-NEGRO-FRONT.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3189,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 3190,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3191,
+     "disponible": true
+    }
+   ]
   },
   "KITTY": {
-   "rojo": "agotado"
+   "product_id": 3011,
+   "nombre_sitio": "BOLSO KITTY",
+   "categoria": "Bolsos",
+   "precio": 105000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/02/MINIKITTY-NEW-AZUL-FRONT.png",
+   "colores": [
+    {
+     "color": "celeste",
+     "variation_id": 3041,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 3044,
+     "disponible": false
+    }
+   ]
   },
-  "NECESER": {
-   "café": "disponible",
-   "camel": "disponible",
-   "negro": "disponible"
+  "COSMETIQUERA IKARI": {
+   "product_id": 2950,
+   "nombre_sitio": "COSMETIQUERA IKARI",
+   "categoria": "Accesorios",
+   "precio": 75000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png",
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 2951,
+     "disponible": false
+    },
+    {
+     "color": "beige",
+     "variation_id": 2952,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 2953,
+     "disponible": true
+    },
+    {
+     "color": "chocolate",
+     "variation_id": 2954,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 2955,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2956,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2957,
+     "disponible": true
+    },
+    {
+     "color": "palo de rosa",
+     "variation_id": 2958,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2959,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2960,
+     "disponible": true
+    }
+   ]
+  },
+  "CORREA DAMA INTIQARA": {
+   "product_id": 2594,
+   "nombre_sitio": "CORREA DAMA INTIQARA",
+   "categoria": "Accesorios",
+   "precio": 80000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/11/DAMA-CORREA-Diseno-sin-titulo.gif",
+   "colores": [
+    {
+     "color": "cafe",
+     "variation_id": 2595,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2596,
+     "disponible": true
+    }
+   ]
+  },
+  "SAM": {
+   "product_id": 2428,
+   "nombre_sitio": "BOLSO SAM",
+   "categoria": "Accesorios",
+   "precio": 165000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/11/SAM-ROJO-CORREA.png",
+   "colores": [
+    {
+     "color": "rojo",
+     "variation_id": 2434,
+     "disponible": true
+    }
+   ]
+  },
+  "QORI": {
+   "product_id": 1949,
+   "nombre_sitio": "BOLSO QORI",
+   "categoria": "Bolsos",
+   "precio": 148000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/10/QORI-UVA.png",
+   "colores": [
+    {
+     "color": "cafe d 1",
+     "variation_id": 3495,
+     "disponible": true
+    },
+    {
+     "color": "cafe d 2",
+     "variation_id": 3496,
+     "disponible": true
+    },
+    {
+     "color": "gris d 2",
+     "variation_id": 3501,
+     "disponible": true
+    },
+    {
+     "color": "negro d 1",
+     "variation_id": 3502,
+     "disponible": true
+    },
+    {
+     "color": "negro d 2",
+     "variation_id": 3503,
+     "disponible": true
+    },
+    {
+     "color": "negro d 3",
+     "variation_id": 3504,
+     "disponible": true
+    },
+    {
+     "color": "negro d 5",
+     "variation_id": 3505,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 3507,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2854,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2855,
+     "disponible": true
+    },
+    {
+     "color": "negro d 5",
+     "variation_id": 3506,
+     "disponible": false
+    }
+   ]
+  },
+  "KANTU": {
+   "product_id": 1927,
+   "nombre_sitio": "BOLSO KANTU",
+   "categoria": "Bolsos",
+   "precio": 148000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/10/COOKED-NEGRO-1.png",
+   "colores": [
+    {
+     "color": "negro c rombos",
+     "variation_id": 2282,
+     "disponible": false
+    },
+    {
+     "color": "negro c flor",
+     "variation_id": 2283,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2284,
+     "disponible": true
+    }
+   ]
+  },
+  "ISA": {
+   "product_id": 1878,
+   "nombre_sitio": "MORRAL ISA",
+   "categoria": "Morrales",
+   "precio": 175000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/10/Isa-Gif.gif",
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 2797,
+     "disponible": true
+    },
+    {
+     "color": "blanco flor",
+     "variation_id": 2798,
+     "disponible": true
+    },
+    {
+     "color": "blanco patron",
+     "variation_id": 2799,
+     "disponible": true
+    },
+    {
+     "color": "negro encerado",
+     "variation_id": 2802,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 2803,
+     "disponible": true
+    }
+   ]
+  },
+  "LIA": {
+   "product_id": 1844,
+   "nombre_sitio": "MORRAL LIA",
+   "categoria": "Morrales",
+   "precio": 180000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/10/LIA-ROJO2-FRONT.png",
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 2189,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 2187,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2190,
+     "disponible": true
+    }
+   ]
+  },
+  "TIKA": {
+   "product_id": 1808,
+   "nombre_sitio": "BOLSO TIKA",
+   "categoria": "Bolsos",
+   "precio": 138000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/Tika-Miel-Front.png",
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 3480,
+     "disponible": true
+    },
+    {
+     "color": "naranja",
+     "variation_id": 3481,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3482,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 2201,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2202,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2203,
+     "disponible": true
+    }
+   ]
+  },
+  "INTI": {
+   "product_id": 1652,
+   "nombre_sitio": "BOLSO INTI",
+   "categoria": "Bolsos",
+   "precio": 150000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/10/INTI-NEGRO-FRONT.png",
+   "colores": [
+    {
+     "color": "miel camel",
+     "variation_id": 2853,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2327,
+     "disponible": true
+    }
+   ]
+  },
+  "SHANTI": {
+   "product_id": 1614,
+   "nombre_sitio": "BOLSO SHANTI",
+   "categoria": "Bolsos",
+   "precio": 165000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/02/SHANTY-NEW-ROJO2-FRONT.png",
+   "colores": [
+    {
+     "color": "rojo encerado e flores",
+     "variation_id": 3005,
+     "disponible": true
+    },
+    {
+     "color": "beige e mariposas",
+     "variation_id": 2935,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2937,
+     "disponible": true
+    },
+    {
+     "color": "miel e flores",
+     "variation_id": 2938,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2943,
+     "disponible": true
+    }
+   ]
+  },
+  "WAYRA": {
+   "product_id": 1543,
+   "nombre_sitio": "BOLSO WAYRA",
+   "categoria": "Bolsos",
+   "precio": 170000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/11/WAYRA-CAFE-FRONT-NEW.png",
+   "colores": [
+    {
+     "color": "marron",
+     "variation_id": 2582,
+     "disponible": true
+    }
+   ]
+  },
+  "CORREA INTIQARA": {
+   "product_id": 1512,
+   "nombre_sitio": "CORREA INTIQARA",
+   "categoria": "Accesorios",
+   "precio": 80000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/09/CORREAS-HOMBRE-Diseno-sin-titulo.gif",
+   "colores": [
+    {
+     "color": "miel",
+     "variation_id": 1516,
+     "disponible": true
+    }
+   ]
+  },
+  "MAKI": {
+   "product_id": 1461,
+   "nombre_sitio": "BOLSO MAKI",
+   "categoria": "Bolsos",
+   "precio": 165000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/09/MAKI-MIEL-CANADIENSE-BABILLA-FRONT.png",
+   "colores": [
+    {
+     "color": "miel encerado claro puntos",
+     "variation_id": 4115,
+     "disponible": true
+    },
+    {
+     "color": "gris placa puntos",
+     "variation_id": 4107,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro babilla",
+     "variation_id": 4108,
+     "disponible": true
+    },
+    {
+     "color": "miel placa babilla",
+     "variation_id": 4109,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 4110,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 4111,
+     "disponible": true
+    },
+    {
+     "color": "negro placa puntos",
+     "variation_id": 4112,
+     "disponible": true
+    }
+   ]
+  },
+  "ALVIN": {
+   "product_id": 1438,
+   "nombre_sitio": "MORRAL ALVIN",
+   "categoria": "HOMBRE",
+   "precio": 275000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/10/ALVIN-VERDE-ENCERADO-FRONT.png",
+   "colores": [
+    {
+     "color": "verde encerado",
+     "variation_id": 4210,
+     "disponible": true
+    },
+    {
+     "color": "azul encerado",
+     "variation_id": 4211,
+     "disponible": true
+    },
+    {
+     "color": "azul petroleo",
+     "variation_id": 3930,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3932,
+     "disponible": true
+    },
+    {
+     "color": "rojo encerado",
+     "variation_id": 3933,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 2772,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 2771,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2775,
+     "disponible": true
+    }
+   ]
+  },
+  "PRIMAVERA": {
+   "product_id": 1392,
+   "nombre_sitio": "BOLSO PRIMAVERA",
+   "categoria": "Bolsos",
+   "precio": 150000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/02/PRIMAVERA-NEW-ROJO-FRONT.png",
+   "colores": [
+    {
+     "color": "rojo encerado",
+     "variation_id": 2963,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2964,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2966,
+     "disponible": true
+    },
+    {
+     "color": "metalizado",
+     "variation_id": 2967,
+     "disponible": true
+    }
+   ]
+  },
+  "QUILLA": {
+   "product_id": 1362,
+   "nombre_sitio": "MORRAL QUILLA",
+   "categoria": "HOMBRE",
+   "precio": 275000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/10/QUILLA2NEW-MIEL-FRONT.png",
+   "colores": [
+    {
+     "color": "miel cafe",
+     "variation_id": 4217,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4218,
+     "disponible": true
+    },
+    {
+     "color": "camel azul",
+     "variation_id": 4220,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 4221,
+     "disponible": true
+    },
+    {
+     "color": "cafe miel",
+     "variation_id": 4222,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4223,
+     "disponible": true
+    },
+    {
+     "color": "azul camel",
+     "variation_id": 4225,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2745,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2748,
+     "disponible": true
+    }
+   ]
+  },
+  "CANDY": {
+   "product_id": 1050,
+   "nombre_sitio": "BOLSO CANDY",
+   "categoria": "Bolsos",
+   "precio": 150000,
+   "foto": "https://intiqara.com/wp-content/uploads/2025/07/CANDY-MIEL.png",
+   "colores": [
+    {
+     "color": "nude",
+     "variation_id": 2554,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2555,
+     "disponible": true
+    }
+   ]
+  },
+  "QARA": {
+   "product_id": 843,
+   "nombre_sitio": "MORRAL QARA",
+   "categoria": "Morrales",
+   "precio": 185000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/11/QARA-CAMEL-MIEL-FRONT.png",
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4300,
+     "disponible": false
+    },
+    {
+     "color": "beige miel",
+     "variation_id": 4301,
+     "disponible": true
+    },
+    {
+     "color": "camel miel",
+     "variation_id": 4302,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4303,
+     "disponible": true
+    },
+    {
+     "color": "miel beige",
+     "variation_id": 4304,
+     "disponible": true
+    },
+    {
+     "color": "miel camel",
+     "variation_id": 4305,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4306,
+     "disponible": true
+    },
+    {
+     "color": "rojo beige",
+     "variation_id": 4307,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2806,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2807,
+     "disponible": true
+    }
+   ]
+  },
+  "DRIVE": {
+   "product_id": 815,
+   "nombre_sitio": "MORRAL DRIVE",
+   "categoria": "HOMBRE",
+   "precio": 270000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/11/DRIVE-TELA-CAFE-ENCERADO-FRONT.png",
+   "colores": [
+    {
+     "color": "bronce",
+     "variation_id": 4404,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4405,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 4406,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4407,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 4408,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4409,
+     "disponible": true
+    },
+    {
+     "color": "negro 2",
+     "variation_id": 4410,
+     "disponible": true
+    },
+    {
+     "color": "negro placa puntos",
+     "variation_id": 4411,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3711,
+     "disponible": true
+    }
+   ]
+  },
+  "YAKU": {
+   "product_id": 794,
+   "nombre_sitio": "MORRAL YAKU",
+   "categoria": "Morrales",
+   "precio": 195000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/04/Yaku-Bronce-Placa-Puntos-Front.png",
+   "colores": [
+    {
+     "color": "bronce placa puntos",
+     "variation_id": 3635,
+     "disponible": false
+    },
+    {
+     "color": "cafe placa babilla",
+     "variation_id": 3636,
+     "disponible": false
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3639,
+     "disponible": true
+    },
+    {
+     "color": "vino grabado",
+     "variation_id": 3640,
+     "disponible": true
+    }
+   ]
+  },
+  "NINA": {
+   "product_id": 704,
+   "nombre_sitio": "MORRAL NINA",
+   "categoria": "Morrales",
+   "precio": 205000,
+   "foto": "https://intiqara.com/wp-content/uploads/2026/03/NINA-MIEL-FRONT.png",
+   "colores": [
+    {
+     "color": "rojo",
+     "variation_id": 3196,
+     "disponible": true
+    },
+    {
+     "color": "rojo grabado",
+     "variation_id": 3194,
+     "disponible": true
+    },
+    {
+     "color": "beige grabado",
+     "variation_id": 3195,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3182,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 3183,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3184,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 3185,
+     "disponible": false
+    },
+    {
+     "color": "negro",
+     "variation_id": 3186,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3187,
+     "disponible": false
+    }
+   ]
   }
- }
+ },
+ "solo_en_tienda": [
+  "CORREA DAMA INTIQARA",
+  "CORREA INTIQARA",
+  "COSMETIQUERA IKARI",
+  "KANTU",
+  "PORTACELULAR",
+  "PORTACELULAR BROCHE",
+  "WAYRA",
+  "YAKU"
+ ],
+ "sin_en_tienda": [
+  "COSMETIQUERA",
+  "HUAYNA"
+ ]
 }

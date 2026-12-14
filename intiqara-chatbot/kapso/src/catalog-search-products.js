@@ -69,6 +69,12 @@ function hasWord(hay, term) {
   return re.test(hay);
 }
 
+// Colores que la tienda muestra disponibles (según la última sincronización de tools/sync_inventario.py).
+function coloresDisponibles(p) {
+  if (!p.sitio) return [];
+  return p.sitio.colores.filter(c => c.disponible).map(c => c.color);
+}
+
 function toProduct(p) {
   return {
     id: p.ref,
@@ -77,9 +83,9 @@ function toProduct(p) {
     price: p.precio_detal,
     price_wholesale: p.precio_mayor, // null = el catálogo no trae precio por mayor
     currency: "COP",
-    in_stock: !p.agotado, // según la tienda intiqara.com; nunca se envían cantidades
-    color: (p.colores || []).filter(c => !(p.colores_agotados || []).includes(c)), // sin colores agotados
-    colors_pending: !!p.colores_pendientes,
+    in_stock: !p.agotado && coloresDisponibles(p).length > 0, // según la tienda; nunca se envían cantidades
+    color: coloresDisponibles(p), // solo colores disponibles en la tienda
+    colors_pending: false,
     material: p.material,
     dimensions_cm: p.medidas_cm,
     description: [p.slogan, p.notas].filter(Boolean).join(". "),

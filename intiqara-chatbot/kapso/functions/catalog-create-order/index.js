@@ -30,8 +30,36 @@ const CATALOG = [
    "lima": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/kirel-lima.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/kirel-negro.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "blanco",
+     "variation_id": 3662,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 3663,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3664,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3665,
+     "disponible": true
+    },
+    {
+     "color": "verde acid lime",
+     "variation_id": 3666,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "YURAK",
@@ -58,8 +86,36 @@ const CATALOG = [
    "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/yurak-beige.jpg",
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/yurak-rojo.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4021,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4022,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 4023,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4024,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4025,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "KILLARY",
@@ -88,8 +144,41 @@ const CATALOG = [
    "crema": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/killary-crema.jpg",
    "plateado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/killary-plateado.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4028,
+     "disponible": true
+    },
+    {
+     "color": "bronce",
+     "variation_id": 4029,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 4030,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4031,
+     "disponible": true
+    },
+    {
+     "color": "plata",
+     "variation_id": 4032,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4033,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "SHANTI",
@@ -118,8 +207,36 @@ const CATALOG = [
    "rojo envejecido": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/shanty-rojo-encerado.jpg",
    "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/shanti-camel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "rojo encerado e flores",
+     "variation_id": 3005,
+     "disponible": true
+    },
+    {
+     "color": "beige e mariposas",
+     "variation_id": 2935,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2937,
+     "disponible": true
+    },
+    {
+     "color": "miel e flores",
+     "variation_id": 2938,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2943,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "PRIMAVERA",
@@ -145,8 +262,31 @@ const CATALOG = [
    "crema": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/primavera-crema.jpg",
    "verde menta": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/primavera-verde-menta.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "rojo encerado",
+     "variation_id": 2963,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2964,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2966,
+     "disponible": true
+    },
+    {
+     "color": "metalizado",
+     "variation_id": 2967,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "TIKA",
@@ -176,8 +316,41 @@ const CATALOG = [
    "mostaza": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/tika-naranja.jpg",
    "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/tika-miel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 3480,
+     "disponible": true
+    },
+    {
+     "color": "naranja",
+     "variation_id": 3481,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3482,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 2201,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2202,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2203,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "INTI",
@@ -201,8 +374,21 @@ const CATALOG = [
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/inti-rojo.jpg",
    "camel con taupe": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/inti-camel-taupe.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel camel",
+     "variation_id": 2853,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2327,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QORI",
@@ -232,8 +418,66 @@ const CATALOG = [
    "verde menta": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qori-verde-menta.jpg",
    "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qori-vino.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "cafe d 1",
+     "variation_id": 3495,
+     "disponible": true
+    },
+    {
+     "color": "cafe d 2",
+     "variation_id": 3496,
+     "disponible": true
+    },
+    {
+     "color": "gris d 2",
+     "variation_id": 3501,
+     "disponible": true
+    },
+    {
+     "color": "negro d 1",
+     "variation_id": 3502,
+     "disponible": true
+    },
+    {
+     "color": "negro d 2",
+     "variation_id": 3503,
+     "disponible": true
+    },
+    {
+     "color": "negro d 3",
+     "variation_id": 3504,
+     "disponible": true
+    },
+    {
+     "color": "negro d 5",
+     "variation_id": 3505,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 3507,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2854,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2855,
+     "disponible": true
+    },
+    {
+     "color": "negro d 5",
+     "variation_id": 3506,
+     "disponible": false
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "SAM",
@@ -259,8 +503,16 @@ const CATALOG = [
    "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sam-gris.jpg",
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sam-rojo.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "rojo",
+     "variation_id": 2434,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "CANDY",
@@ -284,8 +536,21 @@ const CATALOG = [
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/candy-miel.jpg",
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/candy-rojo.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "nude",
+     "variation_id": 2554,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2555,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "KITTY",
@@ -314,10 +579,21 @@ const CATALOG = [
    "azul agua": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/kitty-azul-agua.jpg",
    "vino perforado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/kitty-vino-perforado.jpg"
   },
-  "agotado": false,
-  "colores_agotados": [
-   "rojo"
-  ]
+  "sitio": {
+   "colores": [
+    {
+     "color": "celeste",
+     "variation_id": 3041,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 3044,
+     "disponible": false
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "NECESER",
@@ -348,8 +624,46 @@ const CATALOG = [
    "verde militar": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/neceser-verde-militar.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/neceser-negro.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 4254,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4255,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 4256,
+     "disponible": true
+    },
+    {
+     "color": "camel cafe",
+     "variation_id": 4257,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4258,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4259,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 4260,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "COSMETIQUERA",
@@ -389,8 +703,8 @@ const CATALOG = [
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-negro.jpg",
    "vino": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/cosmetiquera-vino.jpg"
   },
-  "agotado": true,
-  "colores_agotados": []
+  "sitio": null,
+  "agotado": true
  },
  {
   "ref": "LOVER",
@@ -422,8 +736,41 @@ const CATALOG = [
    "rosado liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/lover-rosado-liso.jpg",
    "azul marino liso": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/lover-azul-marino-liso.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3349,
+     "disponible": true
+    },
+    {
+     "color": "blanco e figuras",
+     "variation_id": 3352,
+     "disponible": true
+    },
+    {
+     "color": "blanco e osos",
+     "variation_id": 3353,
+     "disponible": true
+    },
+    {
+     "color": "oro rosa e figuras",
+     "variation_id": 3359,
+     "disponible": true
+    },
+    {
+     "color": "rosa",
+     "variation_id": 3361,
+     "disponible": true
+    },
+    {
+     "color": "rosa e figuras",
+     "variation_id": 3362,
+     "disponible": false
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QULLQI",
@@ -446,8 +793,21 @@ const CATALOG = [
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qullqi-rojo.jpg",
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qullqi-miel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul petroleo",
+     "variation_id": 3479,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3472,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QULLQI LONA",
@@ -467,8 +827,26 @@ const CATALOG = [
    "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qullqi-lona-beige.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qullqi-lona-negro.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3476,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 3477,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3478,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "MUNAY",
@@ -491,8 +869,36 @@ const CATALOG = [
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/munay-miel.jpg",
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/munay-negro.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3612,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 3614,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 3615,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 3616,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3617,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "ALVIN",
@@ -514,8 +920,51 @@ const CATALOG = [
    "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/alvin-camel.jpg",
    "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/alvin-gris.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "verde encerado",
+     "variation_id": 4210,
+     "disponible": true
+    },
+    {
+     "color": "azul encerado",
+     "variation_id": 4211,
+     "disponible": true
+    },
+    {
+     "color": "azul petroleo",
+     "variation_id": 3930,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3932,
+     "disponible": true
+    },
+    {
+     "color": "rojo encerado",
+     "variation_id": 3933,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 2772,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 2771,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2775,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "ALVIN LONA",
@@ -535,8 +984,26 @@ const CATALOG = [
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/alvin-lona-negro.jpg",
    "gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/alvin-lona-gris.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3189,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 3190,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3191,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "RAYMI",
@@ -558,8 +1025,36 @@ const CATALOG = [
    "verde": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/raymi-verde.jpg",
    "terracota": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/raymi-terracota.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 4212,
+     "disponible": true
+    },
+    {
+     "color": "verde encerado",
+     "variation_id": 4213,
+     "disponible": true
+    },
+    {
+     "color": "vino grabado mariposas 2",
+     "variation_id": 4214,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 4058,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 3758,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "HUAYNA",
@@ -584,8 +1079,8 @@ const CATALOG = [
    "negro babilla": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/huayna-negro-babilla.jpg",
    "miel 2": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/huayna-miel2.jpg"
   },
-  "agotado": true,
-  "colores_agotados": []
+  "sitio": null,
+  "agotado": true
  },
  {
   "ref": "SUMAK",
@@ -606,8 +1101,36 @@ const CATALOG = [
    "azul": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sumak-azul.jpg",
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sumak-miel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel placa puntos",
+     "variation_id": 3952,
+     "disponible": true
+    },
+    {
+     "color": "mostaza",
+     "variation_id": 3939,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3936,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3940,
+     "disponible": false
+    },
+    {
+     "color": "rojo encerado",
+     "variation_id": 3941,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "WASI",
@@ -630,8 +1153,26 @@ const CATALOG = [
    "azul petróleo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/wasi-azul-petroleo.jpg",
    "café encerado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/wasi-cafe-encerado.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 3978,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 3980,
+     "disponible": false
+    },
+    {
+     "color": "miel",
+     "variation_id": 3982,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QUARZO",
@@ -654,8 +1195,21 @@ const CATALOG = [
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/quarzo-miel.jpg",
    "café miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/quarzo-cafe-miel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 3628,
+     "disponible": false
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3629,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "DRIVE",
@@ -687,8 +1241,56 @@ const CATALOG = [
    "gris azul": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/drive-gris-azul.jpg",
    "uva": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/drive-uva.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "bronce",
+     "variation_id": 4404,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4405,
+     "disponible": true
+    },
+    {
+     "color": "cafe encerado",
+     "variation_id": 4406,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4407,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 4408,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4409,
+     "disponible": true
+    },
+    {
+     "color": "negro 2",
+     "variation_id": 4410,
+     "disponible": true
+    },
+    {
+     "color": "negro placa puntos",
+     "variation_id": 4411,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3711,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QUILLA",
@@ -714,8 +1316,56 @@ const CATALOG = [
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/quilla-negro.jpg",
    "negro gris": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/quilla-negro-gris.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel cafe",
+     "variation_id": 4217,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4218,
+     "disponible": true
+    },
+    {
+     "color": "camel azul",
+     "variation_id": 4220,
+     "disponible": true
+    },
+    {
+     "color": "camel",
+     "variation_id": 4221,
+     "disponible": true
+    },
+    {
+     "color": "cafe miel",
+     "variation_id": 4222,
+     "disponible": true
+    },
+    {
+     "color": "cafe",
+     "variation_id": 4223,
+     "disponible": true
+    },
+    {
+     "color": "azul camel",
+     "variation_id": 4225,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2745,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2748,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "NINA",
@@ -737,8 +1387,56 @@ const CATALOG = [
    "beige": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/nina-beige.jpg",
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/nina-rojo.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "rojo",
+     "variation_id": 3196,
+     "disponible": true
+    },
+    {
+     "color": "rojo grabado",
+     "variation_id": 3194,
+     "disponible": true
+    },
+    {
+     "color": "beige grabado",
+     "variation_id": 3195,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 3182,
+     "disponible": true
+    },
+    {
+     "color": "beige",
+     "variation_id": 3183,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 3184,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 3185,
+     "disponible": false
+    },
+    {
+     "color": "negro",
+     "variation_id": 3186,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3187,
+     "disponible": false
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "QARA",
@@ -767,8 +1465,61 @@ const CATALOG = [
    "camel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qara-camel.jpg",
    "verde": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/qara-verde.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 4300,
+     "disponible": false
+    },
+    {
+     "color": "beige miel",
+     "variation_id": 4301,
+     "disponible": true
+    },
+    {
+     "color": "camel miel",
+     "variation_id": 4302,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 4303,
+     "disponible": true
+    },
+    {
+     "color": "miel beige",
+     "variation_id": 4304,
+     "disponible": true
+    },
+    {
+     "color": "miel camel",
+     "variation_id": 4305,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 4306,
+     "disponible": true
+    },
+    {
+     "color": "rojo beige",
+     "variation_id": 4307,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2806,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2807,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "RUMI",
@@ -790,8 +1541,26 @@ const CATALOG = [
    "negro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/rumi-negro.jpg",
    "café": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/rumi-cafe.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "cafe",
+     "variation_id": 3708,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 3709,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 3710,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "ISA",
@@ -816,8 +1585,36 @@ const CATALOG = [
    "dorado": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/isa-dorado.jpg",
    "rojo oscuro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/isa-rojo-oscuro.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "beige",
+     "variation_id": 2797,
+     "disponible": true
+    },
+    {
+     "color": "blanco flor",
+     "variation_id": 2798,
+     "disponible": true
+    },
+    {
+     "color": "blanco patron",
+     "variation_id": 2799,
+     "disponible": true
+    },
+    {
+     "color": "negro encerado",
+     "variation_id": 2802,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 2803,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "LIA",
@@ -838,8 +1635,26 @@ const CATALOG = [
    "rojo": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/lia-rojo.jpg",
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/lia-miel.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "negro",
+     "variation_id": 2189,
+     "disponible": true
+    },
+    {
+     "color": "azul",
+     "variation_id": 2187,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2190,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "SÚA",
@@ -859,8 +1674,26 @@ const CATALOG = [
    "miel": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sua-miel.jpg",
    "miel encerado claro": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/sua-miel-encerado.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel",
+     "variation_id": 4104,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro",
+     "variation_id": 4105,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 4106,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  },
  {
   "ref": "MAKI",
@@ -879,11 +1712,326 @@ const CATALOG = [
    "negro con puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/maki-negro-puntos.jpg",
    "gris con puntos": "https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/8c5043e9cda9f94281529907de88e181aa082c69/intiqara-chatbot/assets/fotos-color/maki-gris-puntos.jpg"
   },
-  "agotado": false,
-  "colores_agotados": []
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel encerado claro puntos",
+     "variation_id": 4115,
+     "disponible": true
+    },
+    {
+     "color": "gris placa puntos",
+     "variation_id": 4107,
+     "disponible": true
+    },
+    {
+     "color": "miel encerado claro babilla",
+     "variation_id": 4108,
+     "disponible": true
+    },
+    {
+     "color": "miel placa babilla",
+     "variation_id": 4109,
+     "disponible": true
+    },
+    {
+     "color": "miel placa puntos",
+     "variation_id": 4110,
+     "disponible": true
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 4111,
+     "disponible": true
+    },
+    {
+     "color": "negro placa puntos",
+     "variation_id": 4112,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "CORREA DAMA INTIQARA",
+  "categoria": "Accesorios",
+  "linea": "",
+  "precio_detal": 80000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/11/DAMA-CORREA-Diseno-sin-titulo.gif",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "cafe",
+     "variation_id": 2595,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2596,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "CORREA INTIQARA",
+  "categoria": "Accesorios",
+  "linea": "",
+  "precio_detal": 80000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/09/CORREAS-HOMBRE-Diseno-sin-titulo.gif",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "miel",
+     "variation_id": 1516,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "COSMETIQUERA IKARI",
+  "categoria": "Accesorios",
+  "linea": "",
+  "precio_detal": 75000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/02/Cosmetiquera-NUDE-FRONT.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "azul",
+     "variation_id": 2951,
+     "disponible": false
+    },
+    {
+     "color": "beige",
+     "variation_id": 2952,
+     "disponible": true
+    },
+    {
+     "color": "celeste",
+     "variation_id": 2953,
+     "disponible": true
+    },
+    {
+     "color": "chocolate",
+     "variation_id": 2954,
+     "disponible": true
+    },
+    {
+     "color": "gris",
+     "variation_id": 2955,
+     "disponible": true
+    },
+    {
+     "color": "miel",
+     "variation_id": 2956,
+     "disponible": true
+    },
+    {
+     "color": "negro",
+     "variation_id": 2957,
+     "disponible": true
+    },
+    {
+     "color": "palo de rosa",
+     "variation_id": 2958,
+     "disponible": true
+    },
+    {
+     "color": "rojo",
+     "variation_id": 2959,
+     "disponible": true
+    },
+    {
+     "color": "vinotinto",
+     "variation_id": 2960,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "KANTU",
+  "categoria": "Bolsos",
+  "linea": "",
+  "precio_detal": 148000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/10/COOKED-NEGRO-1.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "negro c rombos",
+     "variation_id": 2282,
+     "disponible": false
+    },
+    {
+     "color": "negro c flor",
+     "variation_id": 2283,
+     "disponible": true
+    },
+    {
+     "color": "verde",
+     "variation_id": 2284,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "PORTACELULAR",
+  "categoria": "Accesorios",
+  "linea": "",
+  "precio_detal": 55000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/ACCESORIO-PORTACELULAR-1-MORADO-POST.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "fucsia",
+     "variation_id": 3332,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "PORTACELULAR BROCHE",
+  "categoria": "Accesorios",
+  "linea": "",
+  "precio_detal": 55000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/03/ACCESORIO-PORTACELULAR-2-MORADO-FRONT.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "fucsia",
+     "variation_id": 3343,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "WAYRA",
+  "categoria": "Bolsos",
+  "linea": "",
+  "precio_detal": 170000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2025/11/WAYRA-CAFE-FRONT-NEW.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "marron",
+     "variation_id": 2582,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
+ },
+ {
+  "ref": "YAKU",
+  "categoria": "Morrales",
+  "linea": "",
+  "precio_detal": 195000,
+  "precio_mayor": null,
+  "medidas_cm": null,
+  "colores": [],
+  "notas": "",
+  "slogan": "",
+  "material": "",
+  "colores_pendientes": false,
+  "foto": "https://intiqara.com/wp-content/uploads/2026/04/Yaku-Bronce-Placa-Puntos-Front.png",
+  "fotos_color": {},
+  "sitio": {
+   "colores": [
+    {
+     "color": "bronce placa puntos",
+     "variation_id": 3635,
+     "disponible": false
+    },
+    {
+     "color": "cafe placa babilla",
+     "variation_id": 3636,
+     "disponible": false
+    },
+    {
+     "color": "negro placa babilla",
+     "variation_id": 3639,
+     "disponible": true
+    },
+    {
+     "color": "vino grabado",
+     "variation_id": 3640,
+     "disponible": true
+    }
+   ]
+  },
+  "agotado": false
  }
 ];
 const MONEDA = "COP";
+const TIENDA = "https://intiqara.com";
+const MSG_NO_DISPONIBLE = "producto no disponible por el momento";
 
 function normalize(s) {
   return String(s == null ? "" : s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
@@ -895,9 +2043,24 @@ function findProduct(ref) {
   return CATALOG.find(p => normalize(p.ref) === r) || null;
 }
 
-// Colores que el bot puede ofrecer: los del catálogo menos los agotados en la tienda.
+// Colores que el bot puede ofrecer: solo los que la tienda muestra disponibles (según la última sincronización).
 function coloresDisponibles(p) {
-  return (p.colores || []).filter(c => !(p.colores_agotados || []).includes(c));
+  if (!p.sitio) return [];
+  return p.sitio.colores.filter(c => c.disponible).map(c => c.color);
+}
+
+// Consulta en vivo la variación en la tienda. Si la tienda no responde, se considera NO disponible.
+async function stockEnVivo(variationId) {
+  try {
+    const r = await fetch(`${TIENDA}/wp-json/wc/store/v1/products/${variationId}`, { headers: { Accept: "application/json" } });
+    if (!r.ok) return { ok: false };
+    const d = await r.json();
+    const texto = (d && d.stock_availability && d.stock_availability.text) || "";
+    const m = /(\d+)/.exec(texto);
+    return { ok: true, disponible: !!(d && d.is_in_stock), cantidad: m ? parseInt(m[1], 10) : null };
+  } catch (e) {
+    return { ok: false };
+  }
 }
 
 // Desempaqueta el body de Kapso: {input, execution_context, whatsapp_context} o body plano.
@@ -915,8 +2078,8 @@ function contextPhone(raw) {
 
 function cop(n) { return "$" + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
 
-// Valida y cotiza ítems contra el catálogo. Nunca inventa stock (el catálogo no lo tiene).
-function quote(tipo, items) {
+// Valida y cotiza ítems. Disponibilidad: la tienda, consultada en vivo en cada cotización y en cada pedido.
+async function quote(tipo, items) {
   if (tipo !== "detal" && tipo !== "mayor") return { status: 400, body: { error: "tipo_invalido", detail: "tipo debe ser 'detal' o 'mayor'" } };
   if (!Array.isArray(items) || !items.length) return { status: 400, body: { error: "items_requeridos" } };
   const lineas = [], invalidos = [];
@@ -925,25 +2088,25 @@ function quote(tipo, items) {
     const cantidad = parseInt(it && it.cantidad, 10);
     if (!p) { invalidos.push({ ref: it && it.ref, motivo: "referencia_no_existe" }); continue; }
     if (!(cantidad >= 1 && cantidad <= 500)) { invalidos.push({ ref: p.ref, motivo: "cantidad_invalida" }); continue; }
-    if (p.agotado) { invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: "producto no disponible por el momento" }); continue; }
-    let color = String((it && it.color) || "").trim();
-    let colorPorConfirmar = false;
-    if (p.colores && p.colores.length) {
-      const c = normalize(color);
-      const match = c && (p.colores.find(x => normalize(x) === c)
-        || p.colores.find(x => normalize(x).includes(c) || c.includes(normalize(x))));
-      if (!match) { invalidos.push({ ref: p.ref, motivo: color ? "color_no_disponible" : "color_requerido", colores_disponibles: coloresDisponibles(p) }); continue; }
-      if ((p.colores_agotados || []).includes(match)) { invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: "producto no disponible por el momento", color: match }); continue; }
-      color = match;
-    } else {
-      colorPorConfirmar = true; // morrales: colores sin cargar en el catálogo
+    if (!p.sitio || p.agotado) { invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: MSG_NO_DISPONIBLE }); continue; }
+    const pedido = String((it && it.color) || "").trim();
+    if (!pedido) { invalidos.push({ ref: p.ref, motivo: "color_requerido", colores_disponibles: coloresDisponibles(p) }); continue; }
+    const c = normalize(pedido);
+    const variante = p.sitio.colores.find(x => normalize(x.color) === c);
+    if (!variante) { invalidos.push({ ref: p.ref, motivo: "color_no_disponible", colores_disponibles: coloresDisponibles(p) }); continue; }
+    // Validación en vivo: la tienda manda sobre la última sincronización.
+    const vivo = await stockEnVivo(variante.variation_id);
+    const hay = vivo.ok && vivo.disponible && (vivo.cantidad === null || vivo.cantidad >= cantidad);
+    if (!hay) {
+      invalidos.push({ ref: p.ref, motivo: "producto_no_disponible", mensaje: MSG_NO_DISPONIBLE, color: variante.color });
+      continue;
     }
     let unit = p.precio_detal;
     if (tipo === "mayor") {
       if (p.precio_mayor == null) { invalidos.push({ ref: p.ref, motivo: "sin_precio_mayor", detalle: "Un asesor define el precio por mayor de esta referencia." }); continue; }
       unit = p.precio_mayor;
     }
-    lineas.push({ id: p.ref, ref: p.ref, nombre: p.ref + " (" + p.categoria + ")", color, color_por_confirmar: colorPorConfirmar,
+    lineas.push({ id: p.ref, ref: p.ref, nombre: p.ref + " (" + p.categoria + ")", color: variante.color, color_por_confirmar: false,
       cantidad, precio_unitario: unit, subtotal: unit * cantidad });
   }
   if (invalidos.length) return { status: 409, body: { error: "items_invalidos", invalid_items: invalidos, valid_items: lineas } };
@@ -1005,7 +2168,7 @@ async function handler(request, env) {
     const faltan = ["name", "identification", "city", "address"].filter(k => !String(c[k] || "").trim());
     if (faltan.length) return Response.json({ error: "datos_cliente_incompletos", faltan }, { status: 400 });
 
-    const q = quote(body.tipo, body.items);
+    const q = await quote(body.tipo, body.items);
     if (q.status !== 200) return Response.json(q.body, { status: q.status });
 
     const phone = c.phone || contextPhone(raw);

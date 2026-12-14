@@ -50,7 +50,7 @@ async function handler(request, env) {
     const faltan = ["name", "identification", "city", "address"].filter(k => !String(c[k] || "").trim());
     if (faltan.length) return Response.json({ error: "datos_cliente_incompletos", faltan }, { status: 400 });
 
-    const q = quote(body.tipo, body.items);
+    const q = await quote(body.tipo, body.items);
     if (q.status !== 200) return Response.json(q.body, { status: q.status });
 
     const phone = c.phone || contextPhone(raw);

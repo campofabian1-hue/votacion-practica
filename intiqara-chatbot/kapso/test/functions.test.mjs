@@ -1,6 +1,13 @@
 // node kapso/test/functions.test.mjs — pruebas de todas las functions en runtime tipo Worker.
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
+// Tienda simulada: toda variación existe con 50 unidades, salvo las listadas en AGOTADAS.
+const AGOTADAS = new Set();
+globalThis.fetch = async (url) => {
+  const m = /\/products\/(\d+)$/.exec(String(url));
+  const id = m ? Number(m[1]) : 0;
+  return { ok: true, json: async () => ({ id, is_in_stock: !AGOTADAS.has(id), stock_availability: { text: "50 disponibles" } }) };
+};
 
 const load = (slug) => new Function(readFileSync(new URL(`../functions/${slug}/index.js`, import.meta.url), "utf8") + "; return handler;")();
 class FakeKV { constructor() { this.m = new Map(); }
@@ -17,19 +24,19 @@ let n = 0; const ok = (m) => { n++; console.log("  ✓", m); };
 
 // ---------- quote ----------
 const quote = load("catalog-quote-order");
-let r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "tika", color: "Camel", cantidad: 2 }, { ref: "NECESER", color: "azul marino", cantidad: 1 }] }));
+let r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "tika", color: "Camel", cantidad: 2 }, { ref: "NECESER", color: "azul", cantidad: 1 }] }));
 assert.equal(r.status, 200); assert.equal(r.body.total_productos, 2 * 138000 + 120000); assert.equal(r.body.total_texto, "$396.000");
 assert.equal(r.body.lineas[0].id, "TIKA"); ok("cotiza detal con total y formato COP");
-r = await call(quote, kapso({ tipo: "mayor", items: [{ ref: "QORI", color: "negro", cantidad: 6 }] }));
+r = await call(quote, kapso({ tipo: "mayor", items: [{ ref: "QORI", color: "rojo", cantidad: 6 }] }));
 assert.equal(r.body.total_productos, 6 * 120000); assert.equal(r.body.requiere_asesor, true); ok("cotiza mayor y marca requiere_asesor");
 r = await call(quote, kapso({ tipo: "mayor", items: [{ ref: "YURAK", color: "rojo", cantidad: 2 }, { ref: "TIKA", color: "negro", cantidad: 1 }] }));
 assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "sin_precio_mayor"); assert.equal(r.body.valid_items[0].ref, "TIKA"); ok("409 si la referencia no tiene precio mayor, con valid_items");
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "KIREL", color: "morado", cantidad: 1 }] }));
-assert.equal(r.status, 409); assert.ok(r.body.invalid_items[0].colores_disponibles.includes("lima")); ok("409 color no disponible + colores válidos");
+assert.equal(r.status, 409); assert.ok(r.body.invalid_items[0].colores_disponibles.includes("negro")); ok("409 color no disponible + colores válidos");
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "XYZ", cantidad: 1 }] }));
 assert.equal(r.status, 409); ok("409 referencia inexistente");
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "QUILLA", cantidad: 1 }] }));
-assert.equal(r.status, 200); assert.equal(r.body.lineas[0].color_por_confirmar, true); ok("morral sin colores cargados: color por confirmar");
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "color_requerido"); assert.ok(r.body.invalid_items[0].colores_disponibles.length > 0); ok("sin color: pide color y da los disponibles en la tienda");
 r = await call(quote, { tipo: "otro", items: [] }); assert.equal(r.status, 400);
 r = await call(quote, "no-json"); assert.equal(r.status, 400); ok("400 en entrada inválida");
 
@@ -82,3 +89,28 @@ assert.equal(r.status, 401); ok("401 con firma inválida");
 r = await call(cerrar, body, {}, {}); assert.equal(r.status, 500); ok("500 si faltan secretos");
 
 console.log(`\nOK: ${n} pruebas de functions pasaron`);
+
+// ---------- disponibilidad en vivo (la tienda manda sobre el archivo diario) ----------
+globalThis.fetch = async (url) => { const m = /\/products\/(\d+)$/.exec(String(url)); const id = m ? Number(m[1]) : 0;
+  return { ok: true, json: async () => ({ id, is_in_stock: !AGOTADAS.has(id), stock_availability: { text: "50 disponibles" } }) }; };
+const pedidoTika = { tipo: "detal", items: [{ ref: "TIKA", color: "camel", cantidad: 1 }] };
+r = await call(quote, kapso(pedidoTika));
+assert.equal(r.status, 200);
+AGOTADAS.add(2201); // se vendió después de la última sincronización
+r = await call(quote, kapso(pedidoTika));
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].mensaje, "producto no disponible por el momento");
+AGOTADAS.delete(2201); ok("agotado en vivo: bloquea aunque el archivo diario diga disponible");
+
+const fetchOriginal = globalThis.fetch;
+globalThis.fetch = async () => { throw new Error("tienda caída"); };
+r = await call(quote, kapso(pedidoTika));
+globalThis.fetch = fetchOriginal;
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "producto_no_disponible"); ok("tienda caída: no vende (falla cerrada)");
+
+globalThis.fetch = async () => ({ ok: true, json: async () => ({ id: 2201, is_in_stock: true, stock_availability: { text: "2 disponibles" } }) });
+r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "TIKA", color: "camel", cantidad: 3 }] }));
+globalThis.fetch = fetchOriginal;
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].mensaje, "producto no disponible por el momento"); ok("cantidad mayor al stock: no vende, sin mostrar cantidades");
+
+r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "COSMETIQUERA", color: "rosada", cantidad: 1 }] }));
+assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "producto_no_disponible"); ok("producto fuera de la tienda: no disponible");

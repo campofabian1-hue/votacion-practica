@@ -1,15 +1,26 @@
-"""Lee el inventario de intiqara.com y guarda SOLO disponible/agotado (sin cantidades).
+"""Sincroniza el catálogo del bot con intiqara.com (WooCommerce Store API, pública).
 
+Fuente de verdad para productos, colores y disponibilidad: la tienda.
 Salida: data/inventario_web.json
-  {"productos": {REF: {"en_sitio": bool}},
-   "colores":   {REF: {"<color del catálogo>": "disponible" | "agotado"}}}
+  {
+    "generado": "<fecha ISO>",
+    "productos": {
+      "<REF>": {
+        "product_id": int, "nombre_sitio": str, "categoria": str,
+        "precio": int, "foto": str|null,
+        "colores": [{"color": str, "variation_id": int, "disponible": bool}]
+      }
+    },
+    "solo_en_tienda": [REF, ...],       # productos de la tienda que no estaban en el catálogo
+    "sin_en_tienda": [REF, ...]         # productos del catálogo que no están en la tienda
+  }
 
-El bot nunca recibe cantidades. Un producto que no aparece en la tienda queda como no disponible.
-Un color solo se marca si coincide exactamente con un color del catálogo; los demás se listan en el reporte.
+El bot valida en vivo (consulta la variación en la tienda) al cotizar y al crear el pedido.
+Este archivo solo sirve para mostrar opciones; nunca se envían cantidades al cliente.
 
 Uso: python3 tools/sync_inventario.py
 """
-import html
+import datetime
 import json
 import pathlib
 import re
@@ -19,12 +30,13 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TIENDA = "https://intiqara.com"
 UA = {"User-Agent": "Mozilla/5.0 (IntiQara inventario)"}
+PREFIJOS = {"BOLSO", "MORRAL"}
 
 
-def get(url):
+def get_json(url):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "ignore")
+        return json.loads(r.read().decode("utf-8", "ignore"))
 
 
 def norm(s):
@@ -33,10 +45,21 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
+def ref_de(nombre):
+    partes = nombre.split(" ", 1)
+    if len(partes) == 2 and partes[0].upper() in PREFIJOS:
+        return partes[1].strip().upper()
+    return nombre.strip().upper()
+
+
+def nombre_color(slug):
+    return str(slug or "").replace("-", " ").strip().lower()
+
+
 def productos_tienda():
     items, page = [], 1
     while True:
-        data = json.loads(get(f"{TIENDA}/wp-json/wc/store/v1/products?per_page=100&page={page}"))
+        data = get_json(f"{TIENDA}/wp-json/wc/store/v1/products?per_page=100&page={page}")
         if not data:
             break
         items += data
@@ -44,56 +67,56 @@ def productos_tienda():
     return items
 
 
-def variaciones(permalink):
-    raw = get(permalink)
-    m = re.search(r'data-product_variations="([^"]*)"', raw)
-    if not m:
-        return []
-    rows = []
-    for v in json.loads(html.unescape(m.group(1))):
-        attrs = " ".join(str(x) for x in v.get("attributes", {}).values())
-        rows.append({"color": attrs, "disponible": bool(v.get("is_in_stock"))})
-    return rows
+def colores_de(producto):
+    """Lee cada variación (color) con su disponibilidad actual en la tienda."""
+    out = []
+    for v in producto.get("variations", []) or []:
+        vid = v.get("id")
+        attrs = v.get("attributes", []) or []
+        valor = attrs[0].get("value") if attrs else ""
+        detalle = get_json(f"{TIENDA}/wp-json/wc/store/v1/products/{vid}")
+        out.append({"color": nombre_color(valor), "variation_id": vid,
+                    "disponible": bool(detalle.get("is_in_stock"))})
+    return out
 
 
 def main():
     catalogo = json.loads((ROOT / "data" / "catalogo.json").read_text(encoding="utf-8"))["productos"]
-    por_nombre = {}
+    refs_catalogo = {c["ref"].upper(): c for c in catalogo}
+
+    productos, solo_tienda = {}, []
     for p in productos_tienda():
-        nombre = p["name"]
-        resto = nombre.split(" ", 1)[1] if " " in nombre else nombre
-        por_nombre[norm(resto)] = p
+        ref = ref_de(p["name"])
+        colores = colores_de(p) if p.get("type") == "variable" else []
+        imagenes = p.get("images") or []
+        precio = p.get("prices", {}).get("price")
+        productos[ref] = {
+            "product_id": p["id"],
+            "nombre_sitio": p["name"],
+            "categoria": ", ".join(c["name"] for c in p.get("categories", [])[:1]),
+            "precio": int(precio) if precio and str(precio).isdigit() else None,
+            "foto": imagenes[0]["src"] if imagenes else None,
+            "colores": colores,
+        }
+        if ref not in refs_catalogo:
+            solo_tienda.append(ref)
 
-    productos, colores, sin_mapa = {}, {}, []
-    for c in catalogo:
-        ref = c["ref"]
-        p = por_nombre.get(norm(ref))
-        productos[ref] = {"en_sitio": p is not None and bool(p.get("is_in_stock", True))}
-        if p is None:
-            continue
-        mapa = {}
-        for v in variaciones(p["permalink"]):
-            estado = "disponible" if v["disponible"] else "agotado"
-            # Solo coincidencia exacta con un color del catálogo.
-            match = next((x for x in c.get("colores", []) if norm(x) == norm(v["color"])), None)
-            if match:
-                mapa[match] = estado
-            else:
-                sin_mapa.append(f"{ref}: sitio '{v['color']}' ({estado}) sin color igual en catálogo")
-        if mapa:
-            colores[ref] = mapa
-
-    salida = {"productos": productos, "colores": colores}
+    sin_tienda = [r for r in refs_catalogo if r not in productos]
+    salida = {
+        "generado": datetime.datetime.now().isoformat(timespec="seconds"),
+        "productos": productos,
+        "solo_en_tienda": sorted(solo_tienda),
+        "sin_en_tienda": sorted(sin_tienda),
+    }
     (ROOT / "data" / "inventario_web.json").write_text(
         json.dumps(salida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-    print("Productos en catálogo sin inventario en la tienda:",
-          [r for r, v in productos.items() if not v["en_sitio"]])
-    print("Colores agotados (catálogo):",
-          [f"{r} {c}" for r, m in colores.items() for c, e in m.items() if e == "agotado"])
-    print(f"Colores de la tienda sin coincidencia exacta: {len(sin_mapa)}")
-    for linea in sin_mapa:
-        print("  -", linea)
+    disponibles = sum(1 for p in productos.values() for c in p["colores"] if c["disponible"])
+    agotados = sum(1 for p in productos.values() for c in p["colores"] if not c["disponible"])
+    print(f"Productos en tienda: {len(productos)}")
+    print(f"Colores disponibles: {disponibles} · agotados: {agotados}")
+    print("Solo en tienda (no estaban en el catálogo):", sorted(solo_tienda))
+    print("En catálogo pero no en tienda:", sorted(sin_tienda))
 
 
 if __name__ == "__main__":
