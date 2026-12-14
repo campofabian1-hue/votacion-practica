@@ -120,7 +120,7 @@ const CATALOG = [
   },
   "descripcion_tienda": "El Bolso Ejecutivo Yurak está elaborado en cuero genuino 100% garantizado, diseñado para brindar comodidad, organización y un estilo ejecutivo. Cuenta con un compartimento principal con espacio para un portátil de hasta 14 pulgadas y un compartimento independiente para mantenerlo protegido. Además, incorpora múltiples bolsillos que permiten llevar documentos, agenda, celular y accesorios bien organizados. Sus cremalleras metálicas ofrecen mayor durabilidad, mientras que su diseño permite llevarlo cómodamente al hombro, siendo el aliado ideal para el trabajo, la oficina o la universidad. ✅️ Medidas – Ancho: 40 cm – Alto: 25 cm – Fondo: 13 cm",
   "agotado": false,
-  "para_portatil": false
+  "para_portatil": true
  },
  {
   "ref": "KILLARY",
@@ -932,7 +932,7 @@ const CATALOG = [
   },
   "descripcion_tienda": "Morral Qullqi | Cuero 100% genuino El Morral Qullqi nace para acompañar el ritmo de quienes buscan una pieza funcional sin renunciar al carácter del cuero 100% genuino. Su diseño de líneas sobrias y proporciones equilibradas combina una presencia elegante con la practicidad necesaria para moverte con todo lo que necesitas durante el día. Su distribución permite llevar computador de hasta 16 pulgadas, documentos y objetos personales de manera organizada, con accesos estratégicos que facilitan el uso cotidiano. Los dos bolsillos delanteros y el bolsillo lateral ajustable mantienen a la mano aquello que necesitas con mayor frecuencia, mientras el bolsillo posterior de seguridad ofrece un espacio adicional para tus pertenencias. Las manijas permiten llevarlo cómodamente en la mano y sus correas ergonómicas y graduables se adaptan al cuerpo. Además, incorpora una correa o asa para sujetarlo a una maleta, convirtiéndolo en un aliado práctico para viajes, trabajo y desplazamientos. Características: Cuero 100% genuino. 2 bolsillos delanteros. 1 compartimento principal. Espacio para computador de hasta 16 pulgadas. División inteligente para documentos o computador. Bolsillo interno. Bolsill",
   "agotado": false,
-  "para_portatil": false
+  "para_portatil": true
  },
  {
   "ref": "QULLQI LONA",
@@ -973,7 +973,7 @@ const CATALOG = [
   },
   "descripcion_tienda": "Morral Qullqi | Lona El Morral Qullqi en lona combina la personalidad de este diseño con el carácter distintivo de sus detalles en cuero. Su propuesta mezcla la textura de la lona con acabados en cuero 100% genuino, creando una pieza versátil de estética contemporánea y funcional para acompañar diferentes momentos del día. Su distribución está pensada para mantener tus pertenencias organizadas, con dos bolsillos delanteros y un espacio destinado para computador de hasta 16 pulgadas, acompañado de una división inteligente para documentos o dispositivos. El bolsillo interno, el bolsillo posterior de seguridad y el bolsillo lateral ajustable aportan opciones adicionales para distribuir tus objetos de forma práctica. Las manijas permiten llevarlo cómodamente en la mano, mientras que sus correas ergonómicas y graduables ofrecen un ajuste adecuado al llevarlo sobre los hombros. Además, incorpora una correa o asa que permite sujetarlo a una maleta, facilitando su uso durante viajes y desplazamientos. Características: Lona con detalles en cuero 100% genuino. 2 bolsillos delanteros. 1 compartimento principal. Espacio para computador de hasta 16 pulgadas. División inteligente para documentos",
   "agotado": false,
-  "para_portatil": false
+  "para_portatil": true
  },
  {
   "ref": "MUNAY",
@@ -1142,7 +1142,7 @@ const CATALOG = [
   },
   "descripcion_tienda": "Morral Alvin | Lona El Morral Alvin en lona combina funcionalidad, comodidad y un diseño versátil para acompañarte en el día a día. Su confección en lona le aporta una estética práctica y contemporánea, manteniendo la misma distribución funcional del modelo Alvin para facilitar la organización de tus esenciales. Cuenta con dos compartimentos amplios, dos bolsillos delanteros y un compartimiento especialmente diseñado para computador de hasta 16 pulgadas. Sus correas ergonómicas y graduables permiten llevarlo cómodamente, mientras que el bolsillo posterior de seguridad ofrece un espacio adicional para guardar objetos personales. Además, incorpora una correa o asa que permite ajustarlo a una maleta, ideal para facilitar tus desplazamientos. Características: Elaborado en lona. 2 bolsillos delanteros. 2 compartimentos amplios. Compartimiento para computador de hasta 16 pulgadas. Bolsillo interno. Bolsillo posterior de seguridad. Correas ergonómicas y graduables. Correa o asa ajustable para sujetarlo a una maleta. Herrajes tipo brush o latón viejo. Diseño funcional y versátil. Medidas: 42 cm de alto × 30 cm de largo × 15 cm de ancho.",
   "agotado": false,
-  "para_portatil": false
+  "para_portatil": true
  },
  {
   "ref": "RAYMI",
@@ -2169,7 +2169,7 @@ const CATALOG = [
   },
   "descripcion_tienda": "Material: 100% Cuero Genuino de Máxima Calidad. Diseño: Elegante y funcional con solapa frontal vertical y bolsillo lateral texturizado/estampado. Cierre principal: Cremallera superior segura. Interior: Amplio compartimento con bolsillos organizadores Exterior: Un bolsillo lateral abierto para fácil acceso. Bolsillo trasero secreto con cremallera. Correas: Dos correas de hombro ajustables para mayor confort. Herrajes: Metálicos en tono dorado pulido. Dimensiones aproximadas: Alto 36 cm Largo: 28 cm Ancho: 13 cm Uso: Ideal para el día a día, trabajo, estudio, viajes cortos, capacidad para portátil de 14 pulgadas Morral Yaku | Cuero 100% genuino El Morral Yaku es una pieza pensada para quienes prefieren llevar lo esencial con estilo, comodidad y libertad de movimiento. Elaborado en cuero 100% genuino, su formato compacto combina una estética sobria con una distribución funcional que se adapta fácilmente al trabajo, el estudio y los planes de cada día. Su tamaño permite transportar cómodamente un computador de hasta 13 pulgadas, junto con documentos y objetos personales. El bolsillo delantero y los dos laterales facilitan el acceso a lo que necesitas durante la jornada, mientras que e",
   "agotado": false,
-  "para_portatil": false
+  "para_portatil": true
  }
 ];
 const MONEDA = "COP";
