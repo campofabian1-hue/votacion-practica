@@ -14,6 +14,7 @@ for p in cat:
                              "notas", "slogan", "material", "colores_pendientes", "foto", "fotos_color")}
     sitio = INV["productos"].get(p["ref"])
     row["sitio"] = {"colores": sitio["colores"]} if sitio else None
+    row["descripcion_tienda"] = sitio.get("descripcion", "") if sitio else ""
     row["agotado"] = not (sitio and any(c["disponible"] for c in sitio["colores"]))
     compact.append(row)
 # Productos que se venden en la tienda pero no estaban en el catálogo del bot (se agregan desde la tienda).
@@ -22,8 +23,12 @@ for ref in INV.get("solo_en_tienda", []):
     compact.append({"ref": ref, "categoria": s.get("categoria") or "producto", "linea": "", "precio_detal": s.get("precio") or 0,
                     "precio_mayor": None, "medidas_cm": None, "colores": [], "notas": "", "slogan": "", "material": "",
                     "colores_pendientes": False, "foto": s.get("foto"), "fotos_color": {},
-                    "sitio": {"colores": s["colores"]},
+                    "sitio": {"colores": s["colores"]}, "descripcion_tienda": s.get("descripcion", ""),
                     "agotado": not any(c["disponible"] for c in s["colores"])})
+# Referencias con compartimento para computador portátil (data/portatil.json, confirmadas por IntiQara).
+PORTATIL = set(json.loads((ROOT / "data" / "portatil.json").read_text(encoding="utf-8"))["refs"])
+for row in compact:
+    row["para_portatil"] = row["ref"] in PORTATIL
 CAT = json.dumps(compact, ensure_ascii=False, indent=1)
 common = (K / "src" / "_common.js").read_text(encoding="utf-8")
 

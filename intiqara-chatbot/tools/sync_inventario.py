@@ -21,6 +21,7 @@ Este archivo solo sirve para mostrar opciones; nunca se envían cantidades al cl
 Uso: python3 tools/sync_inventario.py
 """
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -69,6 +70,13 @@ def productos_tienda():
     return items
 
 
+def descripcion_de(producto):
+    """Texto de la ficha del producto en la tienda (sin HTML), para responder preguntas (medidas, portátil, etc.)."""
+    texto = " ".join([producto.get("short_description") or "", producto.get("description") or ""])
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", texto))
+    return re.sub(r"\s+", " ", texto).strip()[:1200]
+
+
 def colores_de(producto):
     """Lee cada variación (color) con su disponibilidad actual en la tienda."""
     out = []
@@ -98,6 +106,7 @@ def main():
             "categoria": ", ".join(c["name"] for c in p.get("categories", [])[:1]),
             "precio": int(precio) if precio and str(precio).isdigit() else None,
             "foto": imagenes[0]["src"] if imagenes else None,
+            "descripcion": descripcion_de(p),
             "colores": colores,
         }
         if ref not in refs_catalogo:

@@ -34,6 +34,7 @@ const SYNONYM_GROUPS = [
   ["beige","crema","arena","topo","taupe"],
   ["hombre","caballero"],
   ["viaje","travel","maleta"],
+  ["portatil","laptop","notebook","computador","computadora","pc"],
 ];
 
 function normalize(s) {
@@ -89,6 +90,8 @@ function toProduct(p) {
     material: p.material,
     dimensions_cm: p.medidas_cm,
     description: [p.slogan, p.notas].filter(Boolean).join(". "),
+    para_portatil: p.para_portatil === true, // confirmado: compartimento para computador portátil
+    descripcion_tienda: p.descripcion_tienda || "", // ficha de intiqara.com: medidas, capacidad de computador, etc.
     image_url: p.foto || null, // foto principal en intiqara.com (HTTPS)
     fotos_por_color: p.fotos_color || {}, // foto frontal por color, cuando existe
   };
@@ -118,6 +121,12 @@ function search(query, limit) {
   // Solo productos disponibles en la tienda. Un producto agotado o fuera de la tienda
   // solo se devuelve (in_stock false, sin colores) si el cliente nombra su referencia exacta,
   // para que el bot responda "producto no disponible por el momento".
+  // Si piden morral/bolso para portátil o computador, solo las referencias confirmadas (para_portatil).
+  if (tokens.some(t => expandTerm(t).includes("portatil")) || (phrase && / portatil | computador | laptop /.test(` ${phrase} `))) {
+    const ya = new Set(scored.map(s => s.p.ref));
+    scored = scored.filter(s => s.p.para_portatil === true)
+      .concat(CATALOG.filter(p => p.para_portatil === true && !ya.has(p.ref)).map(p => ({ p, score: 1, matched: 0 })));
+  }
   const inStock = scored
     .filter(s => s.p.agotado === false || s.p.agotado === undefined || (phrase && ` ${phrase} `.includes(` ${normalize(s.p.ref)} `)))
     .map(s => toProduct(s.p));
