@@ -2237,7 +2237,7 @@ async function quote(tipo, items) {
     const pedido = String((it && it.color) || "").trim();
     if (!pedido) { invalidos.push({ ref: p.ref, motivo: "color_requerido", colores_disponibles: coloresDisponibles(p) }); continue; }
     const c = normalize(pedido);
-    const variante = p.sitio.colores.find(x => normalize(x.color) === c);
+    const variante = p.sitio.colores.find(x => normalize(x.color) === c && x.disponible) || p.sitio.colores.find(x => normalize(x.color) === c);
     if (!variante) { invalidos.push({ ref: p.ref, motivo: "color_no_disponible", colores_disponibles: coloresDisponibles(p) }); continue; }
     // Validación en vivo: la tienda manda sobre la última sincronización.
     const vivo = await stockEnVivo(variante.variation_id);
