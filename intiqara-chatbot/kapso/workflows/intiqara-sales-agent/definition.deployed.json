@@ -49,7 +49,7 @@
      "flow_agent_function_tools": [
       {
        "name": "buscar_productos",
-       "description": "Busca en el catálogo real de IntiQara (bolsos, manos libres, morrales, accesorios) con sinónimos: crossbody=bandolera=manos libres, mochila=morral, riñonera, colores, materiales, usos. Devuelve reference, precio detal (price), precio por mayor (price_wholesale), medidas, colores. Úsala SIEMPRE antes de mencionar un producto o precio.",
+       "description": "Busca en el catálogo real de IntiQara (bolsos, manos libres, morrales, accesorios) con sinónimos: crossbody=bandolera=manos libres, mochila=morral, riñonera, colores, materiales, usos. Devuelve reference, precio (price, el de intiqara.com), medidas, colores. Úsala SIEMPRE antes de mencionar un producto o precio.",
        "function_id": "b4d01a62-da50-4e45-846d-a1cdaf391902",
        "function_name": "IntiQara · Buscar productos",
        "input_schema": {

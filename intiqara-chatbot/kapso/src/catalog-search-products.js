@@ -82,7 +82,6 @@ function toProduct(p) {
     name: p.ref + " (" + p.categoria + ")",
     reference: p.ref,
     price: p.precio_detal,
-    price_wholesale: p.precio_mayor, // null = el catálogo no trae precio por mayor
     currency: "COP",
     in_stock: !p.agotado && coloresDisponibles(p).length > 0, // según la tienda; nunca se envían cantidades
     color: coloresDisponibles(p), // solo colores disponibles en la tienda

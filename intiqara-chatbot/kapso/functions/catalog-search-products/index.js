@@ -7,7 +7,7 @@ const CATALOG = [
   "ref": "KIREL",
   "categoria": "bolso de hombro",
   "linea": "bolsos",
-  "precio_detal": 150000,
+  "precio_detal": 148000,
   "precio_mayor": 130000,
   "medidas_cm": "14 x 27 x 8",
   "colores": [
@@ -382,7 +382,7 @@ const CATALOG = [
   "ref": "INTI",
   "categoria": "manos libres",
   "linea": "bolsos",
-  "precio_detal": 155000,
+  "precio_detal": 150000,
   "precio_mayor": 125000,
   "medidas_cm": "20 x 19 x 9",
   "colores": [
@@ -1108,7 +1108,7 @@ const CATALOG = [
   "ref": "ALVIN LONA",
   "categoria": "morral",
   "linea": "morrales",
-  "precio_detal": 255000,
+  "precio_detal": 210000,
   "precio_mayor": 195000,
   "medidas_cm": "44 / 30 / 15",
   "colores": [],
@@ -1369,7 +1369,7 @@ const CATALOG = [
   "ref": "DRIVE",
   "categoria": "morral",
   "linea": "morrales",
-  "precio_detal": 245000,
+  "precio_detal": 270000,
   "precio_mayor": 185000,
   "medidas_cm": "38 / 27 / 11",
   "colores": [],
@@ -2252,7 +2252,6 @@ function toProduct(p) {
     name: p.ref + " (" + p.categoria + ")",
     reference: p.ref,
     price: p.precio_detal,
-    price_wholesale: p.precio_mayor, // null = el catálogo no trae precio por mayor
     currency: "COP",
     in_stock: !p.agotado && coloresDisponibles(p).length > 0, // según la tienda; nunca se envían cantidades
     color: coloresDisponibles(p), // solo colores disponibles en la tienda

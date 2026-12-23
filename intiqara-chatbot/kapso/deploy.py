@@ -109,7 +109,7 @@ def deploy_function(existing, slug, code, public=False):
 
 TOOLS = {
     "catalog-search-products": ("buscar_productos",
-        "Busca en el catálogo real de IntiQara (bolsos, manos libres, morrales, accesorios) con sinónimos: crossbody=bandolera=manos libres, mochila=morral, riñonera, colores, materiales, usos. Devuelve reference, precio detal (price), precio por mayor (price_wholesale), medidas, colores. Úsala SIEMPRE antes de mencionar un producto o precio.",
+        "Busca en el catálogo real de IntiQara (bolsos, manos libres, morrales, accesorios) con sinónimos: crossbody=bandolera=manos libres, mochila=morral, riñonera, colores, materiales, usos. Devuelve reference, precio (price, el de intiqara.com), medidas, colores. Úsala SIEMPRE antes de mencionar un producto o precio.",
         {"type": "object", "required": ["query"], "properties": {
             "query": {"type": "string", "description": "Lo que busca el cliente o una referencia exacta, ej. 'crossbody negro', 'morral viaje', 'TIKA'."},
             "limit": {"type": "integer", "description": "Máximo de resultados (por defecto 8, máximo 30)."}}}),

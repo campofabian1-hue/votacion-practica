@@ -14,6 +14,9 @@ for p in cat:
                              "notas", "slogan", "material", "colores_pendientes", "foto", "fotos_color")}
     sitio = INV["productos"].get(p["ref"])
     row["sitio"] = {"colores": sitio["colores"]} if sitio else None
+    # Precio detal: siempre el de intiqara.com cuando el producto está en la tienda.
+    if sitio and sitio.get("precio"):
+        row["precio_detal"] = sitio["precio"]
     row["descripcion_tienda"] = sitio.get("descripcion", "") if sitio else ""
     row["agotado"] = not (sitio and any(c["disponible"] for c in sitio["colores"]))
     compact.append(row)
