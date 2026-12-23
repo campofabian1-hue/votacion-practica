@@ -14,6 +14,9 @@ for p in cat:
                              "notas", "slogan", "material", "colores_pendientes", "foto", "fotos_color")}
     sitio = INV["productos"].get(p["ref"])
     row["sitio"] = {"colores": sitio["colores"]} if sitio else None
+    # Fotos por color: solo las de la variación en la tienda (sin mezclar fotos de otro color).
+    if sitio:
+        row["fotos_color"] = {c["color"]: c["foto"] for c in sitio["colores"] if c.get("foto")}
     # Precio detal: siempre el de intiqara.com cuando el producto está en la tienda.
     if sitio and sitio.get("precio"):
         row["precio_detal"] = sitio["precio"]
@@ -25,7 +28,8 @@ for ref in INV.get("solo_en_tienda", []):
     s = INV["productos"][ref]
     compact.append({"ref": ref, "categoria": s.get("categoria") or "producto", "linea": "", "precio_detal": s.get("precio") or 0,
                     "precio_mayor": None, "medidas_cm": None, "colores": [], "notas": "", "slogan": "", "material": "",
-                    "colores_pendientes": False, "foto": s.get("foto"), "fotos_color": {},
+                    "colores_pendientes": False, "foto": s.get("foto"),
+                    "fotos_color": {c["color"]: c["foto"] for c in s["colores"] if c.get("foto")},
                     "sitio": {"colores": s["colores"]}, "descripcion_tienda": s.get("descripcion", ""),
                     "agotado": not any(c["disponible"] for c in s["colores"])})
 # Referencias con compartimento para computador portátil (data/portatil.json, confirmadas por IntiQara).

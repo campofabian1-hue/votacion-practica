@@ -85,8 +85,10 @@ def colores_de(producto):
         attrs = v.get("attributes", []) or []
         valor = attrs[0].get("value") if attrs else ""
         detalle = get_json(f"{TIENDA}/wp-json/wc/store/v1/products/{vid}")
+        imgs = detalle.get("images") or []
         out.append({"color": nombre_color(valor), "variation_id": vid,
-                    "disponible": bool(detalle.get("is_in_stock"))})
+                    "disponible": bool(detalle.get("is_in_stock")),
+                    "foto": imgs[0]["src"] if imgs else None})
     return out
 
 

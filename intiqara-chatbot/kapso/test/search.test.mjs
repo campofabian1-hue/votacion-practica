@@ -46,5 +46,5 @@ r = await call({ query: "cosmetiquera rosada" });
 assert.ok(!r.body.products.some(p => p.reference === "HUAYNA"), "no aparece en búsquedas no relacionadas");
 assert.ok(!("out_of_stock_count" in r.body), "no se exponen agotados al modelo");
 r = await call({ query: "qara" });
-assert.equal(r.body.products[0].fotos_por_color.negro.endsWith("/assets/fotos-color/qara-negro.jpg"), true, "QARA negro debe traer su foto");
+assert.equal(r.body.products[0].fotos_por_color.negro.startsWith("https://intiqara.com/wp-content/"), true, "QARA negro debe traer su foto de la tienda");
 console.log("OK: todas las pruebas de catalog-search-products pasaron");
