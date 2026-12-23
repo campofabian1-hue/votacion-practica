@@ -2224,6 +2224,8 @@ function cop(n) { return "$" + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d
 
 // Valida y cotiza ítems. Disponibilidad: la tienda, consultada en vivo en cada cotización y en cada pedido.
 async function quote(tipo, items) {
+  // Precio por mayor: lo define un asesor. El bot no cotiza por mayor.
+  if (tipo === "mayor") return { status: 409, body: { error: "por_mayor_asesor", mensaje: "El precio por mayor lo confirma un asesor." } };
   if (tipo !== "detal" && tipo !== "mayor") return { status: 400, body: { error: "tipo_invalido", detail: "tipo debe ser 'detal' o 'mayor'" } };
   if (!Array.isArray(items) || !items.length) return { status: 400, body: { error: "items_requeridos" } };
   const lineas = [], invalidos = [];

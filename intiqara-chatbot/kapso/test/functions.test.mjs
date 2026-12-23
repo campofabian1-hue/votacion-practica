@@ -28,9 +28,7 @@ let r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "tika", color: "
 assert.equal(r.status, 200); assert.equal(r.body.total_productos, 2 * 138000 + 120000); assert.equal(r.body.total_texto, "$396.000");
 assert.equal(r.body.lineas[0].id, "TIKA"); ok("cotiza detal con total y formato COP");
 r = await call(quote, kapso({ tipo: "mayor", items: [{ ref: "QORI", color: "rojo", cantidad: 6 }] }));
-assert.equal(r.body.total_productos, 6 * 120000); assert.equal(r.body.requiere_asesor, true); ok("cotiza mayor y marca requiere_asesor");
-r = await call(quote, kapso({ tipo: "mayor", items: [{ ref: "YURAK", color: "rojo", cantidad: 2 }, { ref: "TIKA", color: "negro", cantidad: 1 }] }));
-assert.equal(r.status, 409); assert.equal(r.body.invalid_items[0].motivo, "sin_precio_mayor"); assert.equal(r.body.valid_items[0].ref, "TIKA"); ok("409 si la referencia no tiene precio mayor, con valid_items");
+assert.equal(r.status, 409); assert.equal(r.body.error, "por_mayor_asesor"); ok("precio por mayor lo confirma un asesor (sin cotizar)");
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "KIREL", color: "morado", cantidad: 1 }] }));
 assert.equal(r.status, 409); assert.ok(r.body.invalid_items[0].colores_disponibles.includes("negro")); ok("409 color no disponible + colores válidos");
 r = await call(quote, kapso({ tipo: "detal", items: [{ ref: "XYZ", cantidad: 1 }] }));
