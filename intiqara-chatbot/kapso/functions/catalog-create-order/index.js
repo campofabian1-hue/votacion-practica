@@ -2276,6 +2276,23 @@ const MEDIOS_DE_PAGO = [
   { medio: "Contraentrega", tipo: "contraentrega", instruccion: "Debe enviar por anticipado $25.000 del valor del envío. El envío no está incluido en el valor de los productos." },
 ];
 
+// Aviso al asesor por WhatsApp cuando entra un pedido nuevo (el cliente pasa a asesor para el pago).
+const ASESOR_WA = "573166559737";
+const WA_PHONE_NUMBER_ID = "597907523413541"; // número de WhatsApp que envía los mensajes
+async function avisarAsesor(env, order) {
+  if (!env.KAPSO_API_KEY) return "no_configurado"; // falta el secreto KAPSO_API_KEY en esta función
+  const lineas = (order.lineas || []).map(l => `${l.reference} ${l.color || ""} x${l.cantidad}`).join(", ");
+  const texto = `Nuevo pedido ${order.number}\nCliente: ${order.customer.name} (${order.customer.phone})\nCiudad: ${order.customer.city}\nProductos: ${lineas}\nTotal: ${order.total_texto || order.total_productos}\nRevisar y atender por Kapso Inbox.`;
+  try {
+    const r = await fetch(`https://api.kapso.ai/meta/whatsapp/v24.0/${WA_PHONE_NUMBER_ID}/messages`, {
+      method: "POST",
+      headers: { "X-API-Key": env.KAPSO_API_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ messaging_product: "whatsapp", to: ASESOR_WA, type: "text", text: { body: texto.slice(0, 4000) } }),
+    });
+    return r.ok ? "enviado" : "error_" + r.status;
+  } catch (e) { return "error_red"; }
+}
+
 function cleanId(s) { return String(s || "").replace(/[^0-9A-Za-z]/g, "").toUpperCase(); }
 function cleanPhone(s) { return String(s || "").replace(/\D/g, ""); }
 
@@ -2330,13 +2347,14 @@ async function handler(request, env) {
       notes: body.notes || "",
     };
     await env.KV.put("order:" + number, JSON.stringify(order));
+    const aviso_asesor = await avisarAsesor(env, order);
     const idx = (await env.KV.get("orders:index", { type: "json" })) || [];
     idx.unshift(number); await env.KV.put("orders:index", JSON.stringify(idx.slice(0, 1000)));
 
     return Response.json({
       order_id: number, number, customer_id: cust.customer_id, customer_matched_by: cust.matched_by, customer_created: cust.created, total: q.body.total_productos, total_texto: q.body.total_texto, currency: MONEDA,
       lineas: q.body.lineas, envio: q.body.envio, requiere_asesor: q.body.requiere_asesor,
-      status: order.status, public_url: null, payment_link: null,
+      status: order.status, public_url: null, payment_link: null, aviso_asesor,
       medios_de_pago: MEDIOS_DE_PAGO,
       instrucciones_pago: "Transferir el valor de los productos a uno de los medios de pago y enviar el comprobante por este chat. El costo de envío lo confirma un asesor.",
     }, { status: 201 });
