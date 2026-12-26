@@ -2357,9 +2357,14 @@ const MEDIOS_DE_PAGO = [
 const ASESOR_WA = "573166559737";
 const WA_PHONE_NUMBER_ID = "597907523413541"; // número de WhatsApp que envía los mensajes
 async function avisarAsesor(env, order) {
-  if (!env.KAPSO_API_KEY) return "no_configurado"; // falta el secreto KAPSO_API_KEY en esta función
   const lineas = (order.lineas || []).map(l => `${l.reference} ${l.color || ""} x${l.cantidad}`).join(", ");
   const texto = `Nuevo pedido ${order.number}\nCliente: ${order.customer.name} (${order.customer.phone})\nCiudad: ${order.customer.city}\nProductos: ${lineas}\nTotal: ${order.total_texto || order.total_productos}\nRevisar y atender por Kapso Inbox.`;
+  return enviarAsesor(env, texto);
+}
+
+// Aviso de traspaso (Addi, Sistecredito, enlace): solo resumen, no crea pedido.
+async function enviarAsesor(env, texto) {
+  if (!env.KAPSO_API_KEY) return "no_configurado"; // falta el secreto KAPSO_API_KEY en esta función
   try {
     const r = await fetch(`https://api.kapso.ai/meta/whatsapp/v24.0/${WA_PHONE_NUMBER_ID}/messages`, {
       method: "POST",
@@ -2400,9 +2405,15 @@ function orderNumber() {
 
 async function handler(request, env) {
   try {
-    if (!env.KV) return Response.json({ error: "kv_no_disponible" }, { status: 500 });
     const { raw, body } = await readBody(request);
     if (!body) return Response.json({ error: "json_invalido" }, { status: 400 });
+    if (body.accion === "avisar_asesor") {
+      const tel = contextPhone(raw) || "desconocido";
+      const resumen = String(body.resumen || "Sin resumen").slice(0, 1500);
+      const aviso = await enviarAsesor(env, `Traspaso desde WhatsApp\nCliente: +${tel}\nResumen: ${resumen}\nAtender por Kapso Inbox.`);
+      return Response.json({ aviso_asesor: aviso });
+    }
+    if (!env.KV) return Response.json({ error: "kv_no_disponible" }, { status: 500 });
     const c = body.customer || {};
     const faltan = ["name", "identification", "city", "address"].filter(k => !String(c[k] || "").trim());
     if (faltan.length) return Response.json({ error: "datos_cliente_incompletos", faltan }, { status: 400 });

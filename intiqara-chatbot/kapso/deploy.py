@@ -150,9 +150,21 @@ UI_SKILLS = [
 ]
 
 
+# Herramientas extra sobre una función ya desplegada (el plan gratuito permite 5 funciones).
+EXTRA_TOOLS = {
+    "avisar_asesor": ("catalog-create-order",
+        "Avisa por WhatsApp al asesor con un resumen cuando el cliente pasa a Addi, Sistecredito o enlace de pago. No crea pedido. Llámala después de enviar el texto de la sección G y antes de handoff_to_human.",
+        {"type": "object", "required": ["resumen"], "properties": {
+            "resumen": {"type": "string", "description": "Resumen en una línea: producto, referencia, color, cantidad, ciudad, total cotizado y medio de pago (Addi o Sistecredito)."}}}),
+}
+
+
 def workflow_definition(model_id, fn_ids, prompt):
     tools = [{"name": TOOLS[s][0], "description": TOOLS[s][1], "function_id": fn_ids[s],
               "function_name": build.FUNCIONES[s][0], "input_schema": TOOLS[s][2]} for s in TOOLS]
+    for nombre, (slug, desc, schema) in EXTRA_TOOLS.items():
+        tools.append({"name": nombre, "description": desc, "function_id": fn_ids[slug],
+                      "function_name": build.FUNCIONES[slug][0], "input_schema": schema})
     agent = {"id": "ai-agent", "type": "flow-node", "position": {"x": 420, "y": 180}, "data": {
         "node_type": "agent", "display_name": "IntiQara", "config": {
             "system_prompt": prompt, "provider_model_id": model_id, "provider_model_name": MODEL_NAME,
