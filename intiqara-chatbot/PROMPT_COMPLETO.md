@@ -2,7 +2,7 @@
 
 Actúa como desarrollador. Construye y despliega un bot de ventas para IntiQara (bolsos, morrales y accesorios en cuero, Nariño, Colombia) con TODO lo que describe este documento. No cambies precios, colores, productos ni textos sin confirmación del dueño. Las claves van solo en los secretos de la plataforma, nunca en el chat, el código ni los archivos.
 
-Archivos de datos que debes recibir junto con este documento: `data/catalogo.json`, `data/inventario_web.json`, `data/portatil.json` y `assets/logo-intiqara-1990.png`.
+Archivos de datos que debes recibir junto con este documento: `data/catalogo.json`, `data/inventario_web.json`, `data/portatil.json` y `assets/logo-intiqara-chat.png`.
 
 ## 1. Plataforma
 - Kapso: un workflow con dos nodos (Start -> Agente), disparado por mensaje entrante de WhatsApp.
@@ -364,7 +364,7 @@ Avisa por WhatsApp al asesor con un resumen cuando el cliente pasa a Addi, Siste
 
 ## 9. Componentes visuales de WhatsApp
 
-- **Logo IntiQara** (image): Solo en el primer mensaje de la conversación, ANTES del saludo, envía el logo de la marca con image_url exactamente https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/logo-intiqara-1990.png y sin caption. Nunca cambies esa URL.
+- **Logo IntiQara** (image): Solo en el primer mensaje de la conversación, ANTES del saludo, envía el logo de la marca con image_url exactamente https://raw.githubusercontent.com/campofabian1-hue/votacion-practica/claude/quirky-shannon-wj39e0/intiqara-chatbot/assets/logo-intiqara-chat.png y sin caption. Nunca cambies esa URL.
 - **Botones de respuesta** (interactive_reply_buttons): Úsalo para preguntas con 2 o 3 opciones cortas (máximo 20 caracteres cada una). Para el menú inicial usa exactamente: '👜 Bolsos' (id bolsos), '🎒 Morrales' (id morrales), '👛 Accesorios' (id accesorios). Para detal o por mayor y para confirmar pedido (Sí, continuar / Cambiar algo) usa ids estables en minúsculas.
 - **Foto del producto** (image): Cuando el cliente pida ver un producto o le cotices uno, envía su foto. Si nombró un color, SOLO `fotos_por_color[color]`; sin color, `image_url`. Caption: nombre y precio detal en COP. Nunca escribas una URL tú. Si no hay foto, no envíes nada.
 - **Lista de opciones** (interactive_list): Úsalo para ofrecer de 4 a 10 opciones: productos devueltos por buscar_productos (id = reference, título = referencia + color si aplica, descripción = precio en COP y medidas, máximo 72 caracteres), colores de un producto o medios de pago (Bancolombia, Nequi, Daviplata). No inventes productos ni precios.
