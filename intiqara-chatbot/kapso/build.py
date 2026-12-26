@@ -47,11 +47,22 @@ FUNCIONES = {  # slug -> (nombre visible, descripción)
     "cerrar-inactivas": ("IntiQara · Cerrar conversaciones inactivas", "Cierra conversaciones a los 8 minutos de inactividad."),
 }
 
-def build():
+SANDBOX_PHONE_NUMBER_ID = "597907523413541"
+
+
+def numero_desplegado():
+    estado = K / "deploy.state.json"
+    if estado.exists():
+        return json.loads(estado.read_text(encoding="utf-8")).get("phone_number_id") or SANDBOX_PHONE_NUMBER_ID
+    return SANDBOX_PHONE_NUMBER_ID
+
+
+def build(phone_number_id=None):
     out = {}
     for slug in FUNCIONES:
         code = (K / "src" / f"{slug}.js").read_text(encoding="utf-8")
         code = code.replace("//__COMMON__", common)
+        code = code.replace("__WA_PHONE_NUMBER_ID__", phone_number_id or numero_desplegado())
         code = code.replace("/*__CATALOG__*/[]", CAT)
         d = K / "functions" / slug
         d.mkdir(parents=True, exist_ok=True)

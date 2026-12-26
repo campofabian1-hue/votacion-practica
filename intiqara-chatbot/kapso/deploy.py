@@ -75,12 +75,21 @@ def resolve_model():
     return m[0]["id"]
 
 
-def sandbox_number():
+def target_number(pedido=None):
+    """Número donde atiende el bot: --numero; si no, el ya desplegado; si no, el sandbox.
+    Pasar al número real es explícito: el bot empieza a responder a clientes."""
     nums = all_pages("/whatsapp/phone_numbers")
+    ids = {n["phone_number_id"]: n for n in nums}
+    if pedido:
+        if pedido not in ids:
+            raise SystemExit(f"El número {pedido} no está conectado en este proyecto de Kapso. Conectados: {sorted(ids)}")
+        return ids[pedido]
+    if build.numero_desplegado() in ids:
+        return ids[build.numero_desplegado()]
     sb = [n for n in nums if n.get("kind") == "sandbox"] or nums
     if not sb:
         raise SystemExit("El proyecto no tiene número de WhatsApp. Active el Sandbox en WhatsApp → Sandbox.")
-    return sb[0]["phone_number_id"]
+    return sb[0]
 
 
 def deploy_function(existing, slug, code, public=False):
@@ -186,13 +195,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--allow-foreign-project", action="store_true")
+    ap.add_argument("--numero", help="phone_number_id donde debe atender el bot (salir en vivo)")
     a = ap.parse_args()
 
-    codes = build.build()
     fns, wfs = guard(a.allow_foreign_project)
     model_id = resolve_model()
-    pnid = sandbox_number()
-    print(f"Modelo {MODEL_NAME}: {model_id} · Número sandbox: {pnid}")
+    numero = target_number(a.numero)
+    pnid = numero["phone_number_id"]
+    codes = build.build(pnid)
+    print(f"Modelo {MODEL_NAME}: {model_id} · Número: {numero.get('display_phone_number')} ({numero.get('kind')}, {pnid})")
     if a.check:
         print("CHECK OK (no se modificó nada)")
         return
@@ -221,9 +232,10 @@ def main():
     print(f"  ✓ workflow {WF_SLUG} ({wf_id})")
 
     _, trg = api("GET", f"/workflows/{wf_id}/triggers")
-    if not any(t.get("trigger_type") == "inbound_message" for t in trg.get("data", [])):
+    if not any(t.get("trigger_type") == "inbound_message" and (t.get("triggerable") or {}).get("phone_number_id") == pnid
+               for t in trg.get("data", [])):
         api("POST", f"/workflows/{wf_id}/triggers", {"trigger": {"trigger_type": "inbound_message", "phone_number_id": pnid, "active": True}})
-    print("  ✓ trigger WhatsApp sandbox")
+    print("  ✓ trigger WhatsApp")
     _, d = api("GET", f"/workflows/{wf_id}")
     if d["data"]["status"] != "active":
         api("PATCH", f"/workflows/{wf_id}", {"workflow": {"status": "active", "lock_version": d["data"]["lock_version"]}})
@@ -238,6 +250,7 @@ def main():
         api("POST", f"/whatsapp/phone_numbers/{pnid}/webhooks", {"whatsapp_webhook": {
             "url": url, "events": ["whatsapp.conversation.inactive"], "inactivity_minutes": INACTIVITY_MIN,
             "secret_key": secret, "active": True}})
+        api("DELETE", f"/functions/{cf['id']}/secrets/WEBHOOK_SECRET", ok=(200, 202, 204, 404))  # reemplaza el anterior
         api("POST", f"/functions/{cf['id']}/secrets", {"secret": {"name": "WEBHOOK_SECRET", "value": secret}})
         print(f"  ✓ webhook de inactividad ({INACTIVITY_MIN} min) + secreto WEBHOOK_SECRET")
     real_key = os.environ.get("KAPSO_API_KEY_FOR_SECRET")
