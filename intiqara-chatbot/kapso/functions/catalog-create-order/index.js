@@ -2355,7 +2355,7 @@ const MEDIOS_DE_PAGO = [
 
 // Aviso al asesor por WhatsApp cuando entra un pedido nuevo (el cliente pasa a asesor para el pago).
 const ASESOR_WA = "573166559737";
-const WA_PHONE_NUMBER_ID = "597907523413541"; // número de WhatsApp del bot (lo pone build.py)
+const WA_PHONE_NUMBER_ID = "103559025737241"; // número de WhatsApp del bot (lo pone build.py)
 async function avisarAsesor(env, order) {
   const lineas = (order.lineas || []).map(l => `${l.reference} ${l.color || ""} x${l.cantidad}`).join(", ");
   const texto = `Nuevo pedido ${order.number}\nCliente: ${order.customer.name} (${order.customer.phone})\nCiudad: ${order.customer.city}\nProductos: ${lineas}\nTotal: ${order.total_texto || order.total_productos}\nRevisar y atender por Kapso Inbox.`;

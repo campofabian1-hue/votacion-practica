@@ -1,4 +1,6 @@
-// Cierra conversaciones de WhatsApp inactivas para que el bot vuelva a atender a ese cliente.
+// Cierra conversaciones de WhatsApp inactivas para que el bot vuelva a atender a ese cliente,
+// y pausa el bot (handoff) cuando el equipo escribe desde la app WhatsApp Business
+// (evento whatsapp.message.sent con origin business_app).
 // IntiQara (adaptado del patrón validado en La Huerta).
 // La llama Kapso con el webhook whatsapp.conversation.inactive a los 8 minutos sin mensajes
 // (function pública, firmada con WEBHOOK_SECRET).
@@ -27,15 +29,31 @@ function iguales(a, b) {
   return diff === 0;
 }
 
-async function estadoDelBot(env, conversationId) {
+async function ejecucionActiva(env, conversationId) {
   const url = new URL(`${KAPSO_BASE}/workflows/${WORKFLOW_ID}/executions`);
   url.searchParams.set("whatsapp_conversation_id", conversationId);
   url.searchParams.set("limit", "10");
   const resp = await fetch(url, { headers: { "X-API-Key": env.KAPSO_API_KEY, Accept: "application/json" } });
   if (!resp.ok) throw new Error(`executions_${resp.status}`);
   const { data = [] } = await resp.json();
-  const activa = data.find((e) => ["running", "waiting", "handoff"].includes(e.status));
+  return data.find((e) => ["running", "waiting", "handoff"].includes(e.status)) || null;
+}
+
+async function estadoDelBot(env, conversationId) {
+  const activa = await ejecucionActiva(env, conversationId);
   return activa ? activa.status : "sin_ejecucion_activa";
+}
+
+async function pausarBot(env, conversationId) {
+  const activa = await ejecucionActiva(env, conversationId);
+  if (!activa) return "sin_ejecucion_activa";
+  if (activa.status === "handoff") return "ya_en_handoff";
+  const resp = await fetch(`${KAPSO_BASE}/workflow_executions/${activa.id}`, {
+    method: "PATCH",
+    headers: { "X-API-Key": env.KAPSO_API_KEY, "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ workflow_execution: { status: "handoff" } })
+  });
+  return resp.ok ? "pausado" : `error_al_pausar_${resp.status}`;
 }
 
 async function cerrar(env, conversationId) {
@@ -75,6 +93,20 @@ async function handler(request, env) {
   const resultados = [];
   for (const ev of eventos) {
     const conv = ev.conversation || {};
+    const origen = ev.message?.kapso?.origin;
+    if (origen && !ev.inactivity) {
+      // Mensaje enviado: solo interesa el que escribió una persona desde el celular.
+      if (origen !== "business_app" || !conv.id) {
+        resultados.push({ id: conv.id || null, accion: "omitida" });
+        continue;
+      }
+      try {
+        resultados.push({ id: conv.id, accion: await pausarBot(env, conv.id) });
+      } catch (err) {
+        resultados.push({ id: conv.id, accion: "error", detalle: String(err).slice(0, 200) });
+      }
+      continue;
+    }
     const minutos = Number(ev.inactivity?.minutes) || 0;
     if (!conv.id || conv.status === "ended") {
       resultados.push({ id: conv.id || null, accion: "omitida" });

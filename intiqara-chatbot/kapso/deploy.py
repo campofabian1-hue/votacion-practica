@@ -248,7 +248,7 @@ def main():
     if not any(h.get("url") == url for h in hooks.get("data", [])):
         secret = secrets.token_hex(24)
         api("POST", f"/whatsapp/phone_numbers/{pnid}/webhooks", {"whatsapp_webhook": {
-            "url": url, "events": ["whatsapp.conversation.inactive"], "inactivity_minutes": INACTIVITY_MIN,
+            "url": url, "events": ["whatsapp.conversation.inactive", "whatsapp.message.sent"], "inactivity_minutes": INACTIVITY_MIN,
             "secret_key": secret, "active": True}})
         api("DELETE", f"/functions/{cf['id']}/secrets/WEBHOOK_SECRET", ok=(200, 202, 204, 404))  # reemplaza el anterior
         api("POST", f"/functions/{cf['id']}/secrets", {"secret": {"name": "WEBHOOK_SECRET", "value": secret}})
