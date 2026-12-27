@@ -31,6 +31,16 @@ async function enviarWhatsApp(env, mensaje) {
   });
 }
 
+// Atención del asesor: lunes a sábado de 8 a. m. a 6 p. m., hora Colombia (no contempla festivos).
+function horarioAsesor(ahora = Date.now()) {
+  const d = new Date(ahora - 5 * 3600 * 1000);
+  const dia = d.getUTCDay(), hora = d.getUTCHours(); // 0 = domingo
+  if (dia !== 0 && hora >= 8 && hora < 18) return { en_horario: true };
+  const cuando = dia !== 0 && hora < 8 ? "hoy"
+    : (dia === 6 || dia === 0) ? (dia === 0 ? "mañana" : "el lunes") : "mañana";
+  return { en_horario: false, mensaje_cliente: `¡Gracias por escribirnos! 🤎 Nuestro equipo descansa en este momento y le responderá ${cuando} desde las 8:00 a. m. en este chat. Mientras tanto, puedo mostrarle diseños y dejar listo su pedido.` };
+}
+
 // El teléfono ya va en su propia línea del aviso: se quita si el resumen lo repite.
 function quitarTelefono(resumen) {
   return String(resumen || "")
@@ -85,7 +95,9 @@ async function handler(request, env) {
     const { raw, body } = await readBody(request);
     if (!body) return Response.json({ error: "json_invalido" }, { status: 400 });
     if (body.accion === "avisar_asesor") {
-      return Response.json({ aviso_asesor: await enviarAsesor(env, contextPhone(raw), body.resumen) });
+      const horario = horarioAsesor();
+      const resumen = horario.en_horario ? body.resumen : "(Fuera de horario) " + (body.resumen || "");
+      return Response.json({ aviso_asesor: await enviarAsesor(env, contextPhone(raw), resumen), ...horario });
     }
     if (!env.KV) return Response.json({ error: "kv_no_disponible" }, { status: 500 });
     const c = body.customer || {};

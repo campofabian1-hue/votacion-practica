@@ -162,7 +162,7 @@ UI_SKILLS = [
 # Herramientas extra sobre una función ya desplegada (el plan gratuito permite 5 funciones).
 EXTRA_TOOLS = {
     "avisar_asesor": ("catalog-create-order",
-        "Envía por WhatsApp al asesor el teléfono del cliente y un resumen. Úsala en TODO traspaso de un cliente (ayuda, asesor, por mayor, pagos, comprobante, reclamos, personalización), antes de handoff_to_human. No la uses para temas ajenos a ventas. No crea pedido.",
+        "Envía por WhatsApp al asesor el teléfono del cliente y un resumen. Úsala en TODO traspaso de un cliente (ayuda, asesor, por mayor, pagos, comprobante, reclamos, personalización), antes de handoff_to_human. Responde en_horario: si es false, no hagas handoff, envía mensaje_cliente y sigue atendiendo. No la uses para temas ajenos a ventas. No crea pedido.",
         {"type": "object", "required": ["accion", "resumen"], "properties": {
             "accion": {"type": "string", "enum": ["avisar_asesor"]},
             "resumen": {"type": "string", "description": "Resumen en una línea: qué pide el cliente, producto, referencia, color, cantidad, ciudad, total y medio de pago si existen. No incluyas el teléfono: el aviso ya lo lleva."}}}),
