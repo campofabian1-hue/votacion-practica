@@ -21,4 +21,15 @@ r = await avisar({ KAPSO_API_KEY: "k" }, [404, 200]);
 assert.equal(r.aviso, "enviado_texto");
 r = await avisar({}, []);
 assert.equal(r.aviso, "no_configurado");
+r = await avisar({ KAPSO_API_KEY: "k" }, [200]);
+for (const [entra, sale] of [
+  ["Quiere asesor. Interesado en morral grande. Teléfono: 573165852506", "Quiere asesor. Interesado en morral grande."],
+  ["Cliente +57 316 585 2506 pide TIKA por 138.000", null],
+  ["Pide TIKA, celular del cliente: 316-585-2506. Pasto", "Pide TIKA, Pasto"],
+]) {
+  globalThis.fetch = async (u, o) => { r = JSON.parse(o.body); return new Response("{}"); };
+  await handler(new Request("https://x", { method: "POST", body: JSON.stringify({ input: { accion: "avisar_asesor", resumen: entra }, whatsapp_context: { conversation: { phone_number: "573165852506" } } }) }), { KAPSO_API_KEY: "k" });
+  const texto = r.template.components[0].parameters[1].text;
+  if (sale) assert.equal(texto.replace(/\s+/g, " "), sale); else assert.ok(texto.includes("138.000"));
+}
 console.log("OK: aviso al asesor");

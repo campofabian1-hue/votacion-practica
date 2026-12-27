@@ -234,7 +234,7 @@
          },
          "resumen": {
           "type": "string",
-          "description": "Resumen en una línea: qué pide el cliente, producto, referencia, color, cantidad, ciudad, total y medio de pago si existen."
+          "description": "Resumen en una línea: qué pide el cliente, producto, referencia, color, cantidad, ciudad, total y medio de pago si existen. No incluyas el teléfono: el aviso ya lo lleva."
          }
         }
        }

@@ -31,11 +31,18 @@ async function enviarWhatsApp(env, mensaje) {
   });
 }
 
+// El teléfono ya va en su propia línea del aviso: se quita si el resumen lo repite.
+function quitarTelefono(resumen) {
+  return String(resumen || "")
+    .replace(/\s*(tel[eé]fono|celular|whatsapp|n[uú]mero)( del cliente)?\s*:?\s*\+?(57[\s-]?)?3\d{2}[\s-]?\d{3}[\s-]?\d{4}\.?/gi, "")
+    .replace(/\s*\+?(57)?3\d{9}\b\.?/g, "");
+}
+
 // Primero la plantilla; si Meta aún no la aprueba, texto libre (solo llega dentro de la ventana de 24 h).
 async function enviarAsesor(env, telefono, resumen) {
   if (!env.KAPSO_API_KEY) return "no_configurado"; // falta el secreto KAPSO_API_KEY en esta función
   const tel = cleanPhone(telefono) || "desconocido";
-  const linea = String(resumen || "Sin resumen").replace(/\s+/g, " ").trim().slice(0, 700);
+  const linea = quitarTelefono(resumen).replace(/\s+/g, " ").trim().slice(0, 700) || "Sin resumen";
   try {
     let r = await enviarWhatsApp(env, { type: "template", template: { name: PLANTILLA_ASESOR, language: { code: "es" },
       components: [{ type: "body", parameters: [{ type: "text", text: tel }, { type: "text", text: linea }] }] } });
