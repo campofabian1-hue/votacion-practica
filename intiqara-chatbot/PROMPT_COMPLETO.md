@@ -33,7 +33,7 @@ Archivos de datos que debes recibir junto con este documento: `data/catalogo.jso
 ## 4. Traspaso al asesor y pausas
 - Antes de traspasar, enviar el texto de la sección G y dejar un resumen (tipo, producto, referencia, color, cantidad, ciudad, total, qué espera). Después del traspaso el bot no responde.
 - Addi/Sistecredito/enlace y pedidos nuevos envían aviso por WhatsApp al asesor. El asesor debe ser un número DISTINTO al del bot (un número no se escribe a sí mismo).
-- Webhook `whatsapp.message.sent`: si el origen es `business_app` (alguien escribió desde el celular), la ejecución activa pasa a `handoff`.
+- Webhook `whatsapp.message.sent`: si el origen es `business_app` (alguien escribió desde el celular), la ejecución activa pasa a `handoff`. Ignorar los enviados 5 segundos o menos después del mensaje del cliente (automáticos de la app).
 - Webhook `whatsapp.conversation.inactive` a los 8 minutos: se cierra la conversación en handoff, sin ejecución o esperando al cliente; si el bot está respondiendo, no se toca. Validar la firma HMAC del webhook.
 
 ## 5. Límites conocidos (decidir o resolver)

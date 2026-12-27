@@ -14,6 +14,15 @@ const WORKFLOW_ID = "__WORKFLOW_ID__"; // lo reemplaza deploy.py con el workflow
 const MINUTOS_TRAS_HANDOFF = 8;
 const MINUTOS_PEDIDO_EN_CURSO = 8;
 
+// Los mensajes automáticos de la app (bienvenida, ausencia) salen pegados al mensaje del cliente.
+const SEGUNDOS_AUTOMATICO = 5;
+
+function esAutomatico(ev, conv) {
+  const enviado = Number(ev.message?.timestamp);
+  const recibido = Date.parse(conv.kapso?.last_inbound_at || "") / 1000;
+  return Number.isFinite(enviado) && Number.isFinite(recibido) && enviado - recibido >= -1 && enviado - recibido <= SEGUNDOS_AUTOMATICO;
+}
+
 async function hmacHex(secreto, datos) {
   const enc = new TextEncoder();
   const key = await crypto.subtle.importKey("raw", enc.encode(secreto), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
@@ -96,7 +105,7 @@ async function handler(request, env) {
     const origen = ev.message?.kapso?.origin;
     if (origen && !ev.inactivity) {
       // Mensaje enviado: solo interesa el que escribió una persona desde el celular.
-      if (origen !== "business_app" || !conv.id) {
+      if (origen !== "business_app" || !conv.id || esAutomatico(ev, conv)) {
         resultados.push({ id: conv.id || null, accion: "omitida" });
         continue;
       }
