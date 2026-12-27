@@ -2353,25 +2353,35 @@ const MEDIOS_DE_PAGO = [
   { medio: "Contraentrega", tipo: "contraentrega", instruccion: "Debe enviar por anticipado $25.000 del valor del envío. El envío no está incluido en el valor de los productos." },
 ];
 
-// Aviso al asesor por WhatsApp cuando entra un pedido nuevo (el cliente pasa a asesor para el pago).
-const ASESOR_WA = "573166559737";
+// Aviso al asesor por WhatsApp (pedido nuevo o traspaso). El asesor es un número distinto al del bot.
+const ASESOR_WA = "573216808914";
+const PLANTILLA_ASESOR = "traspaso_asesor"; // plantilla de utilidad: llega aunque el asesor no haya escrito en 24 h
 const WA_PHONE_NUMBER_ID = "103559025737241"; // número de WhatsApp del bot (lo pone build.py)
 async function avisarAsesor(env, order) {
-  const lineas = (order.lineas || []).map(l => `${l.reference} ${l.color || ""} x${l.cantidad}`).join(", ");
-  const texto = `Nuevo pedido ${order.number}\nCliente: ${order.customer.name} (${order.customer.phone})\nCiudad: ${order.customer.city}\nProductos: ${lineas}\nTotal: ${order.total_texto || order.total_productos}\nRevisar y atender por Kapso Inbox.`;
-  return enviarAsesor(env, texto);
+  const lineas = (order.lineas || []).map(l => `${l.ref} ${l.color || ""} x${l.cantidad}`).join(", ");
+  const resumen = `Pedido nuevo ${order.number} de ${order.customer.name}, ciudad ${order.customer.city}. Productos: ${lineas}. Total: ${order.total_texto || order.total_productos}`;
+  return enviarAsesor(env, order.whatsapp || order.customer.phone, resumen);
 }
 
-// Aviso de traspaso (Addi, Sistecredito, enlace): solo resumen, no crea pedido.
-async function enviarAsesor(env, texto) {
+async function enviarWhatsApp(env, mensaje) {
+  return fetch(`https://api.kapso.ai/meta/whatsapp/v24.0/${WA_PHONE_NUMBER_ID}/messages`, {
+    method: "POST",
+    headers: { "X-API-Key": env.KAPSO_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({ messaging_product: "whatsapp", to: ASESOR_WA, ...mensaje }),
+  });
+}
+
+// Primero la plantilla; si Meta aún no la aprueba, texto libre (solo llega dentro de la ventana de 24 h).
+async function enviarAsesor(env, telefono, resumen) {
   if (!env.KAPSO_API_KEY) return "no_configurado"; // falta el secreto KAPSO_API_KEY en esta función
+  const tel = cleanPhone(telefono) || "desconocido";
+  const linea = String(resumen || "Sin resumen").replace(/\s+/g, " ").trim().slice(0, 700);
   try {
-    const r = await fetch(`https://api.kapso.ai/meta/whatsapp/v24.0/${WA_PHONE_NUMBER_ID}/messages`, {
-      method: "POST",
-      headers: { "X-API-Key": env.KAPSO_API_KEY, "Content-Type": "application/json" },
-      body: JSON.stringify({ messaging_product: "whatsapp", to: ASESOR_WA, type: "text", text: { body: texto.slice(0, 4000) } }),
-    });
-    return r.ok ? "enviado" : "error_" + r.status;
+    let r = await enviarWhatsApp(env, { type: "template", template: { name: PLANTILLA_ASESOR, language: { code: "es" },
+      components: [{ type: "body", parameters: [{ type: "text", text: tel }, { type: "text", text: linea }] }] } });
+    if (r.ok) return "enviado";
+    r = await enviarWhatsApp(env, { type: "text", text: { body: `Un cliente necesita un asesor.\nTeléfono: +${tel}\nResumen: ${linea}` } });
+    return r.ok ? "enviado_texto" : "error_" + r.status;
   } catch (e) { return "error_red"; }
 }
 
@@ -2408,10 +2418,7 @@ async function handler(request, env) {
     const { raw, body } = await readBody(request);
     if (!body) return Response.json({ error: "json_invalido" }, { status: 400 });
     if (body.accion === "avisar_asesor") {
-      const tel = contextPhone(raw) || "desconocido";
-      const resumen = String(body.resumen || "Sin resumen").slice(0, 1500);
-      const aviso = await enviarAsesor(env, `Traspaso desde WhatsApp\nCliente: +${tel}\nResumen: ${resumen}\nAtender por Kapso Inbox.`);
-      return Response.json({ aviso_asesor: aviso });
+      return Response.json({ aviso_asesor: await enviarAsesor(env, contextPhone(raw), body.resumen) });
     }
     if (!env.KV) return Response.json({ error: "kv_no_disponible" }, { status: 500 });
     const c = body.customer || {};

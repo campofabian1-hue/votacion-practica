@@ -1,0 +1,24 @@
+// El aviso al asesor usa la plantilla y cae a texto si Meta la rechaza.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const src = readFileSync(new URL("../functions/catalog-create-order/index.js", import.meta.url), "utf-8");
+const handler = new Function(`${src}\nreturn handler;`)();
+
+async function avisar(env, estados) {
+  const enviados = [];
+  globalThis.fetch = async (url, opts) => { enviados.push(JSON.parse(opts.body)); return new Response("{}", { status: estados.shift() }); };
+  const body = { input: { accion: "avisar_asesor", resumen: "TIKA negro\nx1" }, whatsapp_context: { conversation: { phone_number: "573001112233" } } };
+  const res = await handler(new Request("https://x", { method: "POST", body: JSON.stringify(body) }), env);
+  return { enviados, aviso: (await res.json()).aviso_asesor };
+}
+
+let r = await avisar({ KAPSO_API_KEY: "k" }, [200]);
+assert.equal(r.aviso, "enviado");
+assert.equal(r.enviados[0].to, "573216808914");
+assert.deepEqual(r.enviados[0].template.components[0].parameters.map(p => p.text), ["573001112233", "TIKA negro x1"]);
+r = await avisar({ KAPSO_API_KEY: "k" }, [404, 200]);
+assert.equal(r.aviso, "enviado_texto");
+r = await avisar({}, []);
+assert.equal(r.aviso, "no_configurado");
+console.log("OK: aviso al asesor");

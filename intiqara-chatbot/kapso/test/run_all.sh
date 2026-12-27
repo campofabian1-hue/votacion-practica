@@ -6,4 +6,5 @@ python3 build.py >/dev/null
 node test/search.test.mjs
 node test/functions.test.mjs
 node test/pausa.test.mjs
+node test/aviso.test.mjs
 python3 test/test_definition.py
